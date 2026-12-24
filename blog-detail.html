@@ -11,317 +11,682 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Insights & Publications | Vybtek</title>
-  <meta name="description" content="Read the latest insights and expert articles from the Vybtek team.">
-  <link rel="canonical" href="https://vybtek.com/blog-detail.html">
-  <meta property="og:title" content="Insights & Publications | Vybtek">
-  <meta property="og:description" content="Read the latest insights and expert articles from the Vybtek team.">
+  <meta name="robots" content="noindex, follow">
+  <title>Insights &amp; Publications | Vybtek</title>
+  <meta name="description" content="Read Vybtek insights, field playbooks, and case breakdowns on digital marketing, SEO/AEO/GEO authority, brand strategy, and scalable software growth.">
+  <link rel="canonical" href="https://vybtek.com/blog-detail" />
+  <meta property="og:image" content="https://vybtek.com/images/og-image.png" />
+  <meta name="twitter:image" content="https://vybtek.com/images/og-image.png" />
+  <meta property="og:title" content="Insights &amp; Publications | Vybtek">
+  <meta property="og:description" content="Read Vybtek insights, field playbooks, and case breakdowns on digital marketing, SEO/AEO/GEO authority, brand strategy, and scalable software growth.">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Insights & Publications | Vybtek">
-  <meta name="twitter:description" content="Read the latest insights and expert articles from the Vybtek team.">
-
-  <link rel="icon" type="image/png" href="images/favicon.png" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link href="style.css" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
-  <script defer src="headerFooter.js"></script>
-
-  <style>
+  <meta name="twitter:title" content="Insights &amp; Publications | Vybtek">
+  <meta name="twitter:description" content="Read Vybtek insights, field playbooks, and case breakdowns on digital marketing, SEO/AEO/GEO authority, brand strategy, and scalable software growth.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+<style>
     @keyframes subtleZoom {
-      from { transform: scale(1.05); }
-      to { transform: scale(1.12); }
+      from { transform: scale(1.03); }
+      to { transform: scale(1.09); }
     }
-    .blog-prose p { margin-bottom: 1.75rem; color: #475569; line-height: 1.9; font-size: 1.0625rem; }
-    .blog-prose h2 { color: #0D1B3E; font-weight: 900; font-size: 1.75rem; margin-top: 3rem; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.75rem; }
-    .blog-prose h2::before { content: ""; display: block; width: 0.4rem; height: 1.6rem; background: linear-gradient(to bottom, #007CC3, #1044C8); border-radius: 999px; flex-shrink: 0; }
-    .blog-prose h3 { color: #1e293b; font-weight: 800; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 1rem; }
-    .blog-prose strong { color: #0D1B3E; font-weight: 800; }
-    .blog-prose blockquote { margin: 2.5rem 0; padding: 1.5rem 2rem; background: linear-gradient(135deg, #F4F7FA, #FFFFFF); border-left: 4px solid #007CC3; border-radius: 0 1.5rem 1.5rem 0; font-style: italic; font-weight: 600; color: #0D1B3E; box-shadow: 0 4px 24px rgba(0,124,195,0.08); }
-    .blog-prose ul, .blog-prose ol { padding-left: 1.5rem; margin-bottom: 1.75rem; }
-    .blog-prose li { color: #475569; margin-bottom: 0.6rem; line-height: 1.7; }
-    .blog-prose ul li::marker { color: #007CC3; }
-    .blog-prose a { color: #007CC3; text-decoration: underline; }
-    .share-bar a { transition: all 0.2s ease; }
-    .share-bar a:hover { transform: scale(1.15); }
+    #vt-reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 120;
+      background: linear-gradient(90deg, #FF4D2E 0%, #2563EB 55%, #00D2FF 100%);
+      transition: width 0.08s linear;
+    }
+    .blog-prose p { margin-bottom: 1.6rem; color: #334155; line-height: 1.85; font-size: 1.0625rem; }
+    .blog-prose h2 { font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif; color: #0B0F19; font-weight: 800; font-size: 1.65rem; line-height: 1.2; margin-top: 2.75rem; margin-bottom: 1.15rem; display: flex; align-items: center; gap: 0.75rem; scroll-margin-top: 110px; }
+    .blog-prose h2::before { content: ""; display: block; width: 0.35rem; height: 1.5rem; background: linear-gradient(to bottom, #FF4D2E, #2563EB); border-radius: 999px; flex-shrink: 0; }
+    .blog-prose h3 { font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif; color: #0B0F19; font-weight: 800; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.85rem; }
+    .blog-prose strong { color: #0B0F19; font-weight: 800; }
+    .blog-prose blockquote { margin: 2.25rem 0; padding: 1.5rem 1.75rem; background: #FAF8F5; border-left: 4px solid #FF4D2E; border-radius: 0 1.25rem 1.25rem 0; font-style: italic; font-weight: 600; color: #0B0F19; box-shadow: 0 8px 24px rgba(10,12,18,0.05); }
+    .blog-prose ul, .blog-prose ol { padding-left: 1.5rem; margin-bottom: 1.6rem; list-style: disc; }
+    .blog-prose ol { list-style: decimal; }
+    .blog-prose li { color: #334155; margin-bottom: 0.6rem; line-height: 1.75; }
+    .blog-prose ul li::marker { color: #FF4D2E; }
+    .blog-prose a { color: #2563EB; text-decoration: underline; font-weight: 600; }
+    .blog-prose code { font-family: 'JetBrains Mono', monospace; font-size: 0.875em; background: #FAF8F5; border: 1px solid rgba(10,12,18,0.1); padding: 0.15rem 0.4rem; border-radius: 0.375rem; color: #C82B11; }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://vybtek.com/blog-detail#webpage",
+        "url": "https://vybtek.com/blog-detail",
+        "name": "Insights & Publications | Vybtek",
+        "description": "Read the latest technical insights, GEO/AEO research, and brand engineering articles from the Vybtek team.",
+        "isPartOf": {
+          "@id": "https://vybtek.com/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vybtek.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Insights Journal",
+            "item": "https://vybtek.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Article Reader",
+            "item": "https://vybtek.com/blog-detail"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <script>window.VYBTEK_API=((location.hostname==="localhost"||location.hostname==="127.0.0.1")?"http://localhost:7001":"https://api.vybtek.com")+"/api/vybtek";</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0A0C12" />
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/whatsapp.css" />
+  <script defer src="/headerFooter.js"></script>
+  <script defer src="/whatsapp.js"></script>
+  <script defer src="/animations.js"></script>
 </head>
-<body class="bg-mesh overflow-x-hidden min-h-screen flex flex-col text-slate-800 selection:bg-[#007CC3]/30">
+<body class="bg-[#FAF8F5] text-[#0B0F19] overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-[#2563EB]/30">
+  <div id="vt-reading-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3BXLS28"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
   <div class="grain-overlay"></div>
-  <header><special-header></special-header></header>
-
-  <main class="pt-28 pb-24 flex-1">
-    <div class="vt-container max-w-7xl">
-      <div id="loading-skeleton" class="animate-pulse space-y-8 max-w-4xl mx-auto">
-        <div class="h-[480px] bg-slate-200 rounded-[40px] w-full"></div>
-        <div class="h-12 bg-slate-200 rounded-2xl w-3/4"></div>
-        <div class="h-5 bg-slate-200 rounded-xl w-full"></div>
-        <div class="h-5 bg-slate-200 rounded-xl w-5/6"></div>
-        <div class="h-5 bg-slate-200 rounded-xl w-full"></div>
-      </div>
-
-      <div id="blog-content-wrapper" class="hidden">
-        <article class="bg-white rounded-[40px] shadow-2xl border border-slate-100 overflow-hidden reveal-up relative">
-          
-          <!-- Cinematic Hero -->
-          <div class="relative h-[500px] w-full bg-slate-900 overflow-hidden">
-            <img id="blog-hero-image" src="" class="w-full h-full object-cover opacity-60 scale-105" alt="Blog Image" style="transform-origin: center; animation: subtleZoom 20s infinite alternate;">
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#0D1B3E]/40 to-[#0A0F1C]"></div>
-            
-            <div class="absolute bottom-0 left-0 w-full p-6 md:p-12 lg:p-16 text-white z-10 flex flex-col justify-end">
-               <a href="blog.html" class="text-white/60 hover:text-white mb-6 inline-flex items-center text-[10px] uppercase font-black tracking-widest transition-colors"><i class="fas fa-arrow-left mr-2"></i> Back to Insights Hub</a>
-               
-               <div class="flex items-center gap-3 mb-6">
-                  <span id="blog-category" class="px-4 py-1.5 rounded-full bg-[#007CC3] text-white text-[10px] font-black uppercase tracking-widest shadow-lg"></span>
-                  <span id="blog-date" class="text-white/50 text-[10px] font-bold uppercase tracking-widest"><i class="far fa-calendar-alt mr-1"></i></span>
-               </div>
-               
-               <h1 id="blog-title" class="text-3xl md:text-5xl lg:text-6xl font-black leading-[1.1] max-w-4xl tracking-tight text-white mb-8" style="text-shadow: 0 10px 30px rgba(0,0,0,0.5);"></h1>
-               
-               <div class="flex items-center gap-4">
-                  <div id="blog-author-initial" class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-[#0D1B3E] text-lg font-black shadow-lg"></div>
-                  <div>
-                    <p class="text-[9px] font-black text-white/50 uppercase tracking-widest mb-0.5">Author</p>
-                    <p id="blog-author-name" class="font-bold text-white text-sm"></p>
-                  </div>
-               </div>
+  <special-header>
+  <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center shrink-0 bg-white px-3 py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
+        <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-6 md:h-7 w-auto object-contain" />
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden text-[#FAF8F5] hover:text-[#FF4D2E] text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 shrink-0">
+        <ul class="flex gap-5 lg:gap-6 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/services" class="block px-3.5 py-2.5 rounded-xl text-[#FF4D2E] font-extrabold text-xs uppercase">All Services Hub</a>
+              <a href="/services/branding" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Branding &amp; Creative Studio</a>
+              <a href="/services/digital-marketing" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Digital Marketing &amp; GEO</a>
+              <a href="/services/ai-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">AI Agents &amp; Automation</a>
+              <a href="/services/website-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Website Engineering</a>
+              <a href="/services/app-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Mobile Apps</a>
+              <a href="/services/software-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Custom ERP &amp; Software</a>
+              <a href="/products" class="block px-3.5 py-2.5 rounded-xl text-[#00D2FF] font-extrabold text-xs uppercase">Vybtek Products</a>
             </div>
-          </div>
-          
-          <!-- Content Area with Sticky Share Sidebar -->
-          <div class="p-6 md:p-12 lg:p-24 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-16 relative">
-             <!-- Sticky Share -->
-             <div class="hidden lg:block lg:col-span-2">
-                <div class="sticky top-40 flex flex-col items-center gap-6 p-6 rounded-3xl bg-slate-50 border border-slate-100">
-                   <span class="text-[9px] font-black uppercase tracking-widest text-slate-400 text-center">Share<br>Article</span>
-                   <div class="w-8 h-[1px] bg-slate-200"></div>
-                   <a href="#" class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-400 hover:text-[#007CC3] hover:border-[#007CC3] transition-all hover:scale-110 shadow-sm"><i class="fab fa-linkedin-in"></i></a>
-                   <a href="#" class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-400 transition-all hover:scale-110 shadow-sm"><i class="fab fa-twitter"></i></a>
-                   <a href="#" class="w-10 h-10 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-400 hover:text-emerald-500 hover:border-emerald-500 transition-all hover:scale-110 shadow-sm"><i class="fas fa-link"></i></a>
-                </div>
-             </div>
-             
-             <!-- Main Content Body -->
-             <div class="lg:col-span-10 prose prose-lg prose-slate max-w-4xl blog-prose" id="blog-body">
-                <!-- Content injected here -->
-             </div>
-          </div>
-          
-          <!-- Newsletter Subscription Box -->
-          <div class="mx-6 md:mx-16 lg:mx-24 mb-16 p-8 md:p-10 bg-gradient-to-r from-[#0D1B3E] to-[#1044C8] rounded-[32px] text-white flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
-            <div class="relative z-10 max-w-md">
-              <h3 class="text-3xl font-black mb-3">Never Miss an Insight</h3>
-              <p class="text-blue-100 font-medium text-sm">Join our newsletter to get the latest strategies on AI, design, and engineering delivered straight to your inbox.</p>
+          </li>
+          <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/about" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/about" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">About Us</a>
+              <a href="/portfolio" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Case Work</a>
+              <a href="/careers" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Careers</a>
+              <a href="/contact" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Contact Us</a>
             </div>
-            <div class="relative z-10 w-full md:w-auto flex-1 max-w-sm">
-              <form id="newsletter-form" class="flex gap-2 bg-white/10 p-1.5 rounded-full backdrop-blur-md border border-white/20">
-                <input type="email" id="newsletter-email" required placeholder="Enter your email address" class="bg-transparent border-none text-white px-4 py-2 w-full focus:outline-none placeholder:text-blue-200 text-sm">
-                <button type="submit" id="newsletter-btn" class="bg-white text-[#0D1B3E] px-6 py-2.5 rounded-full font-bold text-sm hover:bg-blue-50 transition-colors whitespace-nowrap">Subscribe</button>
-              </form>
-              <p id="newsletter-msg" class="text-xs mt-2 hidden"></p>
+          </li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/resources" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/blog" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Insights Journal</a>
+              <a href="/resources" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Guides &amp; Playbooks</a>
+              <a href="/faq" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">FAQ</a>
             </div>
-          </div>
-          
-        </article>
-
-        <!-- Dynamic FAQ Section -->
-        <div class="mt-24 max-w-4xl mx-auto">
-          <div class="text-center mb-12">
-            <div class="vt-section-label !pl-0 !before:hidden">Reader Q&A</div>
-            <h2 class="vt-section-heading">Article <span class="text-[#007CC3]">FAQs</span></h2>
-          </div>
-          <div id="dynamic-faq-list" class="space-y-4">
-             <div class="text-center text-gray-400 py-10"><i class="fas fa-spinner fa-spin mr-2"></i> Loading FAQs...</div>
-          </div>
-        </div>
-
-        <!-- Recent Blogs Section -->
-        <div class="mt-24">
-          <div class="flex justify-between items-end mb-10 border-b border-slate-200 pb-4">
-            <h2 class="text-3xl font-black text-[#0D1B3E]">Recent Insights</h2>
-            <a href="blog.html" class="text-sm font-bold text-[#007CC3] hover:underline uppercase tracking-wide">View All</a>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="recent-blogs-grid">
-             <!-- Recent blogs injected here -->
-          </div>
-        </div>
-      </div>
-      
+          </li>
+          <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+          <li class="shrink-0"><a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
+</special-header>
+
+  <main id="main-content" class="flex-1">
+
+    <!-- Skeleton Loader (Obsidian Editorial Stage) -->
+    <div id="loading-skeleton" class="bg-[#0A0C12] text-[#FAF8F5] pt-28 md:pt-36 pb-20">
+      <div class="max-w-5xl mx-auto px-5 md:px-10 animate-pulse space-y-6">
+        <div class="h-5 bg-white/10 rounded-full w-48"></div>
+        <div class="h-12 bg-white/10 rounded-2xl w-4/5"></div>
+        <div class="h-[360px] bg-[#121622] border border-white/10 rounded-[28px] w-full"></div>
+        <div class="h-5 bg-white/10 rounded-xl w-3/4"></div>
+      </div>
+    </div>
+
+    <div id="blog-content-wrapper" class="hidden">
+      <article>
+        <!-- 1. OBSIDIAN EDITORIAL HERO -->
+        <section class="relative bg-[#0A0C12] text-[#FAF8F5] pt-28 md:pt-36 pb-16 md:pb-20 overflow-hidden">
+          <div class="absolute inset-0 vt-grid-dark pointer-events-none"></div>
+          <div class="absolute -top-32 right-0 w-[520px] h-[520px] rounded-full blur-[140px] opacity-25 pointer-events-none" style="background:radial-gradient(circle,#FF4D2E 0%,transparent 70%);"></div>
+          <div class="absolute bottom-0 -left-24 w-[480px] h-[480px] rounded-full blur-[140px] opacity-20 pointer-events-none" style="background:radial-gradient(circle,#2563EB 0%,transparent 70%);"></div>
+
+          <div class="max-w-5xl mx-auto px-5 md:px-10 relative z-10 space-y-6">
+            <nav aria-label="Breadcrumb" class="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              <a href="/" class="hover:text-[#FF4D2E] transition-colors">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="/blog" class="hover:text-[#FF4D2E] transition-colors">Insights Journal</a>
+              <span aria-hidden="true">/</span>
+              <span class="text-[#00D2FF]" aria-current="page">Publication</span>
+            </nav>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <span id="blog-category" class="vt-index-chip bg-[#FF4D2E] text-white shadow-lg">Insights</span>
+              <span id="blog-date" class="vt-index-chip bg-white/5 border border-white/15 text-slate-200"><i class="far fa-calendar-alt mr-1.5" aria-hidden="true"></i></span>
+              <span id="blog-read-time" class="vt-index-chip bg-[#00D2FF]/15 border border-[#00D2FF]/30 text-[#00D2FF]">5 Min Read</span>
+            </div>
+
+            <h1 id="blog-title" class="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.06] max-w-4xl tracking-tight text-white">Vybtek Insights &amp; Growth Publications</h1>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <div class="flex items-center gap-3.5">
+                <div id="blog-author-initial" class="w-11 h-11 bg-white rounded-full flex items-center justify-center text-[#0A0C12] text-base font-display font-extrabold shadow-lg">V</div>
+                <div>
+                  <p class="font-mono text-[10px] font-bold text-slate-400 uppercase tracking-widest">Author</p>
+                  <p id="blog-author-name" class="font-bold text-white text-sm">Vybtek Core Team</p>
+                </div>
+              </div>
+              <a href="/blog" class="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-slate-300 hover:text-[#FF4D2E] transition-colors min-h-[44px]">
+                <i class="fas fa-arrow-left text-[10px]" aria-hidden="true"></i>
+                <span>All Dispatches</span>
+              </a>
+            </div>
+
+            <div class="relative rounded-[28px] overflow-hidden border border-white/15 bg-[#121622] aspect-[21/9] max-h-[440px]">
+              <img id="blog-hero-image" src="/images/about3.avif" width="1200" height="600" class="w-full h-full object-cover opacity-85" alt="Vybtek Insights Feature Cover" style="transform-origin: center; animation: subtleZoom 20s infinite alternate;" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0A0C12]/60 via-transparent to-transparent"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. WARM IVORY ARTICLE WORKSPACE -->
+        <section class="bg-[#FAF8F5] py-16 md:py-20">
+          <div class="max-w-6xl mx-auto px-5 md:px-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+              <!-- Main Reading Column -->
+              <div class="lg:col-span-8 space-y-8">
+                <div class="vt-bento-card p-6 sm:p-10 md:p-12">
+                  <div class="prose prose-lg prose-slate max-w-4xl blog-prose" id="blog-body">
+                    <!-- Dynamic content injected here -->
+                  </div>
+                </div>
+
+                <!-- Newsletter Subscription Box (Obsidian) -->
+                <div class="bg-[#0A0C12] text-[#FAF8F5] rounded-[32px] p-7 sm:p-10 border border-white/15 relative overflow-hidden">
+                  <div class="absolute inset-0 vt-grid-dark pointer-events-none"></div>
+                  <div class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+                    <div class="max-w-md space-y-2">
+                      <span class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] block">Weekly Dispatch</span>
+                      <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Never Miss an Insight</h2>
+                      <p class="text-slate-300 text-sm leading-relaxed">Join our engineering &amp; brand strategy briefing for playbooks on GEO search, AI systems, and conversion architecture.</p>
+                    </div>
+                    <div class="w-full md:w-auto flex-1 max-w-sm">
+                      <form id="newsletter-form" class="flex gap-2 bg-white/10 p-1.5 rounded-full backdrop-blur-md border border-white/20">
+                        <label for="newsletter-email" class="sr-only">Email address</label>
+                        <input type="email" id="newsletter-email" required placeholder="Work email address" class="bg-transparent border-none text-white px-4 py-2.5 w-full focus:outline-none placeholder:text-slate-400 text-sm min-w-0" />
+                        <button type="submit" id="newsletter-btn" class="bg-[#FF4D2E] text-white px-6 py-2.5 rounded-full font-mono font-bold text-xs uppercase tracking-wider hover:bg-[#2563EB] transition-colors whitespace-nowrap min-h-[44px]">Subscribe</button>
+                      </form>
+                      <p id="newsletter-msg" class="text-xs mt-2 hidden" aria-live="polite"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sticky Editorial Sidebar -->
+              <aside class="lg:col-span-4 space-y-6 sticky top-24">
+                <!-- Dynamic TOC -->
+                <div id="blog-toc-card" class="vt-bento-card p-6 hidden">
+                  <div class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#C82B11] mb-4">In This Dispatch</div>
+                  <nav aria-label="Article table of contents">
+                    <ul id="blog-toc-list" class="space-y-2.5 text-sm font-semibold text-slate-700"></ul>
+                  </nav>
+                </div>
+
+                <!-- Share Bar -->
+                <div class="vt-bento-card p-6">
+                  <div class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#2563EB] mb-4">Share Publication</div>
+                  <div class="flex items-center gap-3">
+                    <a id="share-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https://vybtek.com/blog-detail" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn" class="w-11 h-11 rounded-full bg-[#FAF8F5] border border-[#0A0C12]/10 flex items-center justify-center text-[#0B0F19] hover:bg-[#2563EB] hover:text-white transition-all"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a id="share-twitter" href="https://twitter.com/intent/tweet?url=https://vybtek.com/blog-detail" target="_blank" rel="noopener noreferrer" aria-label="Share on X" class="w-11 h-11 rounded-full bg-[#FAF8F5] border border-[#0A0C12]/10 flex items-center justify-center text-[#0B0F19] hover:bg-[#0A0C12] hover:text-white transition-all"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                    <button id="copy-article-link" type="button" aria-label="Copy link" class="flex-1 h-11 px-4 rounded-full bg-[#FAF8F5] border border-[#0A0C12]/10 flex items-center justify-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-all cursor-pointer">
+                      <i class="fas fa-link" aria-hidden="true"></i>
+                      <span>Copy Link</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Obsidian Sprint CTA -->
+                <div class="bg-[#0A0C12] text-[#FAF8F5] rounded-[28px] p-6 border border-[#0A0C12] space-y-4">
+                  <span class="vt-index-chip bg-[#FF4D2E]/15 border border-[#FF4D2E]/35 text-[#FF4D2E]">Growth &amp; AI Audit</span>
+                  <h2 class="font-display text-xl font-extrabold text-white leading-snug">Want Vybtek to Deploy This Stack?</h2>
+                  <p class="text-xs text-slate-300 leading-relaxed">Book a 30-minute architecture &amp; brand conversion review with our senior team.</p>
+                  <a href="/contact#consultation" class="inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full bg-[#FF4D2E] text-white font-mono text-[11px] font-bold uppercase tracking-wider hover:bg-[#2563EB] transition-colors min-h-[44px]">
+                    <span>Book Free Strategy Call</span>
+                    <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </aside>
+            </div>
+
+            <!-- Dynamic FAQ Section -->
+            <div class="mt-20 max-w-4xl mx-auto">
+              <div class="text-center mb-12">
+                <span class="vt-section-label">Reader Q&amp;A</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B0F19]">Article <span class="text-[#2563EB]">FAQs</span></h2>
+              </div>
+              <div id="dynamic-faq-list" class="space-y-4">
+                <div class="text-center text-slate-500 py-10 font-mono text-xs uppercase tracking-wider"><i class="fas fa-spinner fa-spin mr-2" aria-hidden="true"></i> Loading FAQs...</div>
+              </div>
+            </div>
+
+            <!-- Recent Blogs Section -->
+            <div class="mt-20 pt-14 border-t border-[#0A0C12]/10">
+              <div class="flex flex-wrap justify-between items-end gap-4 mb-10">
+                <div>
+                  <span class="vt-section-label">Continue Reading</span>
+                  <h2 class="font-display text-3xl font-extrabold text-[#0B0F19]">Recent Insights</h2>
+                </div>
+                <a href="/blog" class="font-mono text-xs font-bold text-[#C82B11] hover:text-[#2563EB] uppercase tracking-wider inline-flex items-center gap-2">
+                  <span>View All Dispatches</span>
+                  <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="recent-blogs-grid">
+                <!-- Recent blogs injected here -->
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+
   </main>
 
-  <footer><special-footer></special-footer></footer>
-  <script src="animations.js"></script>
+  <special-footer>
+  <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20">
+      <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15">
+        <div class="text-center md:text-left">
+          <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+          <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search and paid pipeline.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Book Free Strategy Call</a>
+          <a href="/contact#quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Request Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-y-14 gap-x-8 pb-16">
+      <div class="lg:col-span-4 space-y-4">
+        <a href="/" class="inline-block bg-white px-4 py-2 rounded-xl" aria-label="Vybtek Home"><img src="/images/logo.png" alt="Vybtek IT Solutions" width="150" height="29" class="h-7 w-auto object-contain" /></a>
+        <p class="text-slate-300 text-sm leading-relaxed">319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001 · <a href="mailto:support@vybtek.com">support@vybtek.com</a> · <a href="tel:+918000530501">+91 80005 30501</a></p>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-xs">
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Agency</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/projects">Case Studies</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Services</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/services/branding">Branding Studio</a></li>
+            <li><a href="/services/digital-marketing">Marketing &amp; GEO</a></li>
+            <li><a href="/services/ai-development">AI Development</a></li>
+            <li><a href="/services/website-development">Web Design &amp; Dev</a></li>
+            <li><a href="/services/app-development">App Development</a></li>
+            <li><a href="/services/software-development">Custom Software</a></li>
+            <li><a href="/services/ui-ux">UI/UX Systems</a></li>
+            <li><a href="/services/cloud-infrastructure">Cloud DevOps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Products</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/products/erp">VybCore ERP</a></li>
+            <li><a href="/products/crm">Enterprise CRM</a></li>
+            <li><a href="/products/ai-chatbot">AI Chatbots</a></li>
+            <li><a href="/products/ai-transcription">AI Transcription</a></li>
+            <li><a href="https://sargam.vybtek.com" target="_blank" rel="noopener">Sargam (Song Studio)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Industries</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/industries#healthcare">Healthcare</a></li>
+            <li><a href="/industries#education">Education</a></li>
+            <li><a href="/industries#real-estate">Real Estate</a></li>
+            <li><a href="/industries#ecommerce">E-Commerce</a></li>
+            <li><a href="/industries#manufacturing">Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Resources</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/blog">Insights Journal</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/resources">Guides &amp; Playbooks</a></li>
+            <li><a href="/consultation">Consultation</a></li>
+            <li><a href="/sitemap">Site Directory</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 bg-black/30 text-center font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Vybtek IT Solutions. All Rights Reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/legal/privacy">Privacy</a>
+          <a href="/legal/terms">Terms</a>
+          <a href="/legal/refund">Refund Policy</a>
+          <a href="/legal/cookie">Cookie Policy</a>
+          <a href="/legal/disclaimer">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</special-footer>
 
   <script>
-    document.addEventListener("DOMContentLoaded", async () => {
-      const urlParams = new URLSearchParams(window.location.search);
-      const slug = urlParams.get('s');
-      
-      if (!slug) {
-        window.location.href = "blog.html";
-        return;
+    const FALLBACK_ARTICLES = [
+      {
+        slug: "mastering-digital-visual-identity-ai",
+        title: "Mastering Digital Visual Identity in the Age of AI",
+        category: "Visual Design",
+        author_name: "Vybtek Creative Studio Desk",
+        created_at: "2024-01-15T00:00:00Z",
+        image: "/images/about3.avif",
+        content: "<p>Your website and campaign visuals usually reach buyers before your sales team ever does. Within five seconds of landing on a page, visitors decide whether a business looks established enough to trust with a deposit or contract.</p><h2>Why Color &amp; Type Restraint Beats Flashy Gimmicks</h2><p>Rushed template sites show mismatched fonts, low-contrast buttons, and stock photography that could belong to any competitor. When our studio rebuilt <a href='/project-tashmeh'>Tashmeh Luxury Eyewear</a>, stripping away noisy badges in favor of clean editorial spacing and legible contrast lifted digital brand reach to 4.2x.</p><blockquote>\"A clear design system is not decoration—it removes doubt so buyers move forward without second-guessing your quality.\"</blockquote><h2>Speed &amp; Motion That Respect the Reader</h2><p>Subtle scroll cues should guide attention to real proof and pricing clarity without blocking first paint or hurting mobile battery life.</p>"
+      },
+      {
+        slug: "geo-aeo-enterprise-search-frontier",
+        title: "GEO & AEO: The Next Frontier of Enterprise Search",
+        category: "Search Engineering",
+        author_name: "Vybtek Search & Growth Desk",
+        created_at: "2024-05-01T00:00:00Z",
+        image: "/images/digitalmarketing.avif",
+        content: "<p>Buyers no longer stop at clicking blue search links—many ask Google AI Overviews, ChatGPT Search, or Perplexity to shortlist agencies before checking a single website. That shift rewards clear, well-sourced websites backed by clean structured data.</p><h2>Answer Real Buyer Questions Directly</h2><p>When we expanded local SEO and AI visibility for <a href='/project-sattvayoga'>Sattva Yoga Udaipur</a> and <a href='/project-patientxpress'>PatientXpress</a>, leading with concrete service scopes, verified locations, and real numbers consistently outperformed vague keyword fluff.</p><h2>Consistent Business Details Everywhere</h2><p>Keeping one canonical organization profile, honest review summaries, and clean HTML navigation helps both search crawlers and human prospects trust what they read.</p>"
+      },
+      {
+        slug: "why-strategic-branding-critical-2026",
+        title: "Why Strategic Branding is Critical in 2026",
+        category: "Branding Strategy",
+        author_name: "Vybtek Brand & Growth Desk",
+        created_at: "2026-03-22T00:00:00Z",
+        image: "/images/webdesign.webp",
+        content: "<p>Anyone can spin up a generic website and run ad templates in an afternoon. That ease has flooded every category with near-identical pitches, making recognizable brand identity one of the few durable advantages left.</p><h2>How Buyers Judge Credibility Before Talking to Sales</h2><p>On projects like <a href='/project-manuplast'>Manuplast</a> and <a href='/project-addins'>Addins Education</a>, tightening brand positioning, packaging visuals, and landing clarity shortened buyer hesitation far more than pouring extra budget into noisy ads.</p><blockquote>\"Your brand is what buyers remember when comparing three tabs side by side—clear positioning turns ad spend into lasting equity.\"</blockquote><h2>Connecting Brand Guidelines to Daily Campaigns</h2><p>The best brand work sits inside live social ads, product sheets, sales decks, and search snippets—not forgotten in an unread PDF.</p>"
+      }
+    ];
+
+    function normalizeImagePath(src) {
+      if (!src) return "/images/about3.avif";
+      if (/^https?:\/\//i.test(src) || src.startsWith("/")) return src;
+      return "/" + src.replace(/^\/+/, "");
+    }
+
+    function updateReadingProgress() {
+      const bar = document.getElementById("vt-reading-progress");
+      if (!bar) return;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      bar.style.width = pct.toFixed(1) + "%";
+    }
+    window.addEventListener("scroll", updateReadingProgress, { passive: true });
+
+    function populateArticle(blog) {
+      document.title = `${blog.title} | Vybtek Insights`;
+      const imgEl = document.getElementById("blog-hero-image");
+      if (imgEl) {
+        imgEl.src = normalizeImagePath(blog.image);
+        imgEl.alt = blog.title;
+      }
+      document.getElementById("blog-category").innerText = blog.category || "Insights";
+      document.getElementById("blog-date").innerHTML = `<i class="far fa-calendar-alt mr-1.5" aria-hidden="true"></i> ${new Date(blog.created_at || Date.now()).toLocaleDateString()}`;
+      document.getElementById("blog-title").innerText = blog.title;
+      document.getElementById("blog-author-initial").innerText = (blog.author_name || "V").charAt(0);
+      document.getElementById("blog-author-name").innerText = blog.author_name || "Vybtek Core Team";
+
+      const bodyEl = document.getElementById("blog-body");
+      bodyEl.innerHTML = blog.content || "";
+
+      const words = (bodyEl.innerText || "").trim().split(/\s+/).filter(Boolean).length;
+      const mins = Math.max(2, Math.round(words / 180));
+      const readTimeEl = document.getElementById("blog-read-time");
+      if (readTimeEl) readTimeEl.textContent = `${mins} Min Read`;
+
+      // Build TOC from h2 headings
+      const headings = bodyEl.querySelectorAll("h2");
+      const tocCard = document.getElementById("blog-toc-card");
+      const tocList = document.getElementById("blog-toc-list");
+      if (headings.length > 0 && tocCard && tocList) {
+        tocList.innerHTML = Array.from(headings).map((h, idx) => {
+          const id = h.id || `article-sec-${idx + 1}`;
+          h.id = id;
+          return `<li><a href="#${id}" class="flex items-center gap-2.5 py-1 hover:text-[#FF4D2E] transition-colors"><span class="font-mono text-[10px] font-bold text-[#C82B11]">0${idx + 1}</span><span>${h.textContent}</span></a></li>`;
+        }).join("");
+        tocCard.classList.remove("hidden");
       }
 
+      // Update Share Links
+      const currentUrl = encodeURIComponent(window.location.href);
+      const currentTitle = encodeURIComponent(blog.title);
+      const li = document.getElementById("share-linkedin");
+      const tw = document.getElementById("share-twitter");
+      if (li) li.href = `https://www.linkedin.com/sharing/share-offsite/?url=${currentUrl}`;
+      if (tw) tw.href = `https://twitter.com/intent/tweet?url=${currentUrl}&text=${currentTitle}`;
+
+      document.getElementById("loading-skeleton").style.display = "none";
+      document.getElementById("blog-content-wrapper").classList.remove("hidden");
+      updateReadingProgress();
+    }
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const slug = urlParams.get("s") || FALLBACK_ARTICLES[0].slug;
+
+      let loadedBlog = null;
       try {
-        // Fetch specific blog details
-        const blogRes = await fetch(`${window.VYBTEK_API}/blogs/slug/${slug}`);
+        const blogRes = await fetch(`${window.VYBTEK_API}/blogs/slug/${encodeURIComponent(slug)}`);
         if (!blogRes.ok) throw new Error("Blog not found");
         const blogData = await blogRes.json();
-        const blog = blogData.data;
-
-        // Populate Article UI
-        document.title = `${blog.title} | VybTek Insights`;
-        document.getElementById("blog-hero-image").src = blog.image || 'images/favicon.png';
-        document.getElementById("blog-category").innerText = blog.category || 'Insights';
-        document.getElementById("blog-date").innerHTML = `<i class="far fa-calendar-alt mr-1"></i> ${new Date(blog.created_at).toLocaleDateString()}`;
-        document.getElementById("blog-title").innerText = blog.title;
-        document.getElementById("blog-author-initial").innerText = (blog.author_name || 'V').charAt(0);
-        document.getElementById("blog-author-name").innerText = blog.author_name || 'Vybtek Team';
-        
-        // Handle Content - If Quill is used, HTML is saved. 
-        document.getElementById("blog-body").innerHTML = blog.content;
-
-        // Switch out skeleton
-        document.getElementById("loading-skeleton").style.display = "none";
-        document.getElementById("blog-content-wrapper").classList.remove("hidden");
-
-        // Fetch Recent Blogs
-        fetchRecentBlogs(slug);
-        
-        // Fetch FAQs
-        fetchFaqs();
-
+        loadedBlog = blogData.data;
       } catch (err) {
-        console.error("Error loading blog:", err);
-        document.getElementById("loading-skeleton").innerHTML = `<div class="text-center text-red-500 py-20 font-bold">Failed to load article. It may have been removed.</div>`;
+        loadedBlog = FALLBACK_ARTICLES.find((a) => a.slug === slug) || (!urlParams.get("s") ? FALLBACK_ARTICLES[0] : null);
+      }
+
+      if (loadedBlog) {
+        populateArticle(loadedBlog);
+        fetchRecentBlogs(loadedBlog.slug);
+        fetchFaqs();
+      } else {
+        document.getElementById("loading-skeleton").innerHTML = `<div class="max-w-2xl mx-auto text-center py-20 space-y-4"><h2 class="font-display text-3xl font-extrabold text-white">Article Not Found</h2><p class="text-slate-300 text-sm">This publication may have moved or been archived.</p><a href="/blog" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FF4D2E] text-white font-mono text-xs font-bold uppercase tracking-wider">Return to Insights Journal</a></div>`;
+      }
+
+      const copyBtn = document.getElementById("copy-article-link");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          if (navigator.clipboard) navigator.clipboard.writeText(window.location.href);
+          const span = copyBtn.querySelector("span");
+          if (span) {
+            span.textContent = "Copied!";
+            setTimeout(() => { span.textContent = "Copy Link"; }, 1800);
+          }
+        });
       }
     });
 
     async function fetchRecentBlogs(currentSlug) {
+      let recentBlogs = [];
       try {
         const res = await fetch(window.VYBTEK_API + "/blogs");
         const data = await res.json();
-        
         if (data.data) {
-          const recentBlogs = data.data
-            .filter(b => b.status === 'Published' && b.slug !== currentSlug)
-            .slice(0, 3);
-            
-          document.getElementById("recent-blogs-grid").innerHTML = recentBlogs.map(blog => `
-             <a href="blog-detail.html?s=${blog.slug}" class="glass-card rounded-[32px] overflow-hidden group hover:-translate-y-2 transition-all shadow-md hover:shadow-xl bg-white/70 border border-slate-100/50 flex flex-col justify-between min-h-[380px]">
-                <div class="aspect-video bg-blue-50/50 flex items-center justify-center relative overflow-hidden border-b border-slate-100/50">
-                   ${blog.image ? `<img src="${blog.image}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">` : `<i class="fas fa-newspaper text-5xl text-blue-200"></i>`}
-                </div>
-                <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
-                   <div>
-                      <div class="text-[9px] font-black uppercase tracking-widest text-[#007CC3] mb-3">${blog.category || 'Insights'} • ${new Date(blog.created_at).toLocaleDateString()}</div>
-                      <h3 class="text-lg font-black text-[#0D1B3E] mb-4 group-hover:text-[#007CC3] transition-colors line-clamp-2">${blog.title}</h3>
-                   </div>
-                   <div class="mt-6 pt-4 border-t border-slate-50 flex items-center justify-between text-xs font-black text-[#0D1B3E] group-hover:text-[#007CC3] transition-colors">
-                      <span>Read Publication</span>
-                      <i class="fas fa-arrow-right group-hover:translate-x-1.5 transition-transform"></i>
-                   </div>
-                </div>
-             </a>
-          `).join('');
+          recentBlogs = data.data.filter(b => b.status === "Published" && b.slug !== currentSlug).slice(0, 3);
         }
       } catch (e) {
-        console.error("Failed to load recents", e);
+        recentBlogs = FALLBACK_ARTICLES.filter(b => b.slug !== currentSlug).slice(0, 3);
+      }
+
+      if (!recentBlogs.length) {
+        recentBlogs = FALLBACK_ARTICLES.filter(b => b.slug !== currentSlug).slice(0, 3);
+      }
+
+      const recentGrid = document.getElementById("recent-blogs-grid");
+      if (recentGrid) {
+        recentGrid.innerHTML = recentBlogs.map(blog => `
+           <a href="/blog-detail?s=${blog.slug}" class="vt-bento-card overflow-hidden group flex flex-col justify-between min-h-[380px]">
+              <div class="aspect-video bg-[#0A0C12] flex items-center justify-center relative overflow-hidden border-b border-[#0A0C12]/10">
+                 ${blog.image ? `<img loading="lazy" decoding="async" src="${normalizeImagePath(blog.image)}" alt="${blog.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />` : `<i class="fas fa-newspaper text-5xl text-slate-400" aria-hidden="true"></i>`}
+              </div>
+              <div class="p-6 md:p-8 flex-1 flex flex-col justify-between">
+                 <div>
+                    <div class="font-mono text-[10px] font-bold uppercase tracking-wider text-[#2563EB] mb-3">${blog.category || "Insights"} &middot; ${new Date(blog.created_at).toLocaleDateString()}</div>
+                    <h3 class="font-display text-lg font-extrabold text-[#0B0F19] mb-4 group-hover:text-[#FF4D2E] transition-colors line-clamp-2">${blog.title}</h3>
+                 </div>
+                 <div class="mt-6 pt-4 border-t border-[#0A0C12]/10 flex items-center justify-between font-mono text-[11px] font-bold uppercase tracking-wider text-[#C82B11] group-hover:text-[#2563EB] transition-colors">
+                    <span>Read Publication</span>
+                    <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform" aria-hidden="true"></i>
+                 </div>
+              </div>
+           </a>
+        `).join("");
       }
     }
 
     async function fetchFaqs() {
+      let faqs = [];
       try {
         const res = await fetch(window.VYBTEK_API + "/faqs?category=Blogs");
         const data = await res.json();
-        
-        const faqList = document.getElementById("dynamic-faq-list");
-        
-        if (data.data && data.data.length > 0) {
-          faqList.innerHTML = data.data.map((faq, i) => `
-            <div class="glass-card !bg-white/70 border border-slate-100/50 rounded-3xl overflow-hidden shadow-sm">
-               <button onclick="toggleFaq(${i})" class="w-full p-8 flex justify-between items-center text-left hover:bg-slate-50/50 transition-colors group">
-                  <span class="text-base font-black text-slate-800 group-hover:text-[#007CC3] transition-colors">${faq.question}</span>
-                  <i id="faq-icon-${i}" class="fas fa-plus text-slate-400 group-hover:text-[#007CC3] transition-transform faq-icon w-8 h-8 rounded-full border border-slate-100 flex items-center justify-center text-xs"></i>
-               </button>
-               <div id="faq-ans-${i}" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out blog-prose">
-                  <div class="p-6 md:p-8 pt-0 text-sm text-gray-500 leading-relaxed border-t border-slate-50/50 mt-2">
-                     ${faq.answer}
-                  </div>
-               </div>
-            </div>
-          `).join('');
-        } else {
-          faqList.innerHTML = '<div class="text-center text-gray-400 py-10">No FAQs available at the moment.</div>';
-        }
+        if (data.data && data.data.length > 0) faqs = data.data;
       } catch (e) {
-        console.error("Failed to load FAQs", e);
+        // Fallback below
+      }
+
+      if (!faqs.length) {
+        faqs = [
+          {
+            question: "What is Generative Engine Optimization (GEO)?",
+            answer: "GEO is the technical discipline of structuring content, answer-first summaries, and JSON-LD entity schemas so generative engines like Google Gemini, ChatGPT, and Perplexity cite your brand accurately."
+          },
+          {
+            question: "How does Vybtek integrate branding with software architecture?",
+            answer: "Our design studio and engineering team share unified CSS token libraries, typography systems, and component patterns so brand identity translates cleanly into production web and mobile apps."
+          }
+        ];
+      }
+
+      const faqList = document.getElementById("dynamic-faq-list");
+      if (faqList) {
+        faqList.innerHTML = faqs.map((faq, i) => `
+          <div class="vt-bento-card overflow-hidden">
+             <button type="button" onclick="toggleFaq(${i})" aria-expanded="false" id="faq-btn-${i}" class="w-full p-6 sm:p-8 flex justify-between items-center text-left hover:bg-[#FAF8F5] transition-colors group gap-4">
+                <span class="font-display text-base sm:text-lg font-extrabold text-[#0B0F19] group-hover:text-[#FF4D2E] transition-colors">${faq.question}</span>
+                <i id="faq-icon-${i}" class="fas fa-plus text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 group-hover:border-[#FF4D2E] transition-transform faq-icon w-8 h-8 rounded-full flex items-center justify-center text-xs shrink-0" aria-hidden="true"></i>
+             </button>
+             <div id="faq-ans-${i}" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out blog-prose">
+                <div class="px-6 sm:px-8 pb-6 pt-4 text-sm text-slate-600 leading-relaxed border-t border-[#0A0C12]/10">
+                   ${faq.answer}
+                </div>
+             </div>
+          </div>
+        `).join("");
       }
     }
 
     function toggleFaq(i) {
       const ans = document.getElementById(`faq-ans-${i}`);
       const icon = document.getElementById(`faq-icon-${i}`);
+      const btn = document.getElementById(`faq-btn-${i}`);
       if (ans.style.maxHeight && ans.style.maxHeight !== "0px") {
         ans.style.maxHeight = "0px";
-        icon.style.transform = 'rotate(0deg)';
-        icon.style.color = '';
+        icon.style.transform = "rotate(0deg)";
+        icon.style.color = "";
+        if (btn) btn.setAttribute("aria-expanded", "false");
       } else {
         ans.style.maxHeight = ans.scrollHeight + "px";
-        icon.style.transform = 'rotate(45deg)';
-        icon.style.color = '#007CC3';
+        icon.style.transform = "rotate(45deg)";
+        icon.style.color = "#FF4D2E";
+        if (btn) btn.setAttribute("aria-expanded", "true");
       }
     }
 
-    // Handle Newsletter Form Submission
-    document.getElementById("newsletter-form").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const email = document.getElementById("newsletter-email").value;
-      const btn = document.getElementById("newsletter-btn");
-      const msg = document.getElementById("newsletter-msg");
-      
-      const originalText = btn.innerText;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
-      btn.disabled = true;
-      msg.classList.add("hidden");
+    const newsletterForm = document.getElementById("newsletter-form");
+    if (newsletterForm) {
+      newsletterForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const email = document.getElementById("newsletter-email").value;
+        const btn = document.getElementById("newsletter-btn");
+        const msg = document.getElementById("newsletter-msg");
 
-      try {
-        const res = await fetch(window.VYBTEK_API + "/subscribe", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email })
-        });
-        const data = await res.json();
-        
-        msg.classList.remove("hidden");
-        if (res.ok) {
-          msg.innerText = "Thanks for subscribing!";
-          msg.className = "text-xs mt-2 text-green-300 font-bold";
-          document.getElementById("newsletter-form").reset();
-        } else {
-          msg.innerText = data.error || "Subscription failed.";
-          msg.className = "text-xs mt-2 text-red-300 font-bold";
+        const originalText = btn.innerText;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i>';
+        btn.disabled = true;
+        msg.classList.add("hidden");
+
+        try {
+          const res = await fetch(window.VYBTEK_API + "/subscribe", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email })
+          });
+          const data = await res.json();
+
+          msg.classList.remove("hidden");
+          if (res.ok) {
+            msg.innerText = "Subscribed! Watch your inbox for our next dispatch.";
+            msg.className = "text-xs mt-2 text-[#00D2FF] font-bold";
+            newsletterForm.reset();
+          } else {
+            msg.innerText = data.error || "Subscription failed.";
+            msg.className = "text-xs mt-2 text-[#FF4D2E] font-bold";
+          }
+        } catch (err) {
+          msg.classList.remove("hidden");
+          msg.innerText = "Network error. Please try again shortly.";
+          msg.className = "text-xs mt-2 text-[#FF4D2E] font-bold";
+        } finally {
+          btn.innerText = originalText;
+          btn.disabled = false;
         }
-      } catch (err) {
-        msg.classList.remove("hidden");
-        msg.innerText = "Network error. Try again later.";
-        msg.className = "text-xs mt-2 text-red-300 font-bold";
-      } finally {
-        btn.innerText = originalText;
-        btn.disabled = false;
-      }
-    });
+      });
+    }
   </script>
 </body>
 </html>

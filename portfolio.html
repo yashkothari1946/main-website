@@ -12,128 +12,156 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>Our Portfolio | Vybtek</title>
-  <meta name="description" content="Explore our portfolio of enterprise applications, Next.js websites, AI integrations, and mobile apps built by Vybtek.">
-  <link rel="canonical" href="https://vybtek.com/portfolio.html" />
+  <title>Client Portfolio &amp; Growth Case Studies | Vybtek</title>
+  <meta name="description" content="Verified Vybtek client case studies across digital marketing, SEO &amp; GMB growth, luxury branding, custom websites, AI automation, and scalable platforms.">
+  <link rel="canonical" href="https://vybtek.com/portfolio" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vybtek.com/portfolio.html" />
-  <meta property="og:title" content="Our Portfolio | Vybtek" />
-  <meta property="og:description" content="Explore our portfolio of enterprise applications, AI integrations, and mobile apps built by Vybtek." />
+  <meta property="og:url" content="https://vybtek.com/portfolio" />
+  <meta property="og:title" content="Client Portfolio &amp; Growth Case Studies | Vybtek" />
+  <meta property="og:description" content="Verified Vybtek client case studies across digital marketing, SEO &amp; GMB growth, luxury branding, custom websites, AI automation, and scalable platforms." />
   <meta property="og:image" content="https://vybtek.com/images/og-image-portfolio.png" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://vybtek.com/portfolio.html" />
-  <meta property="twitter:title" content="Our Portfolio | Vybtek" />
-  <meta property="twitter:description" content="Explore our portfolio of enterprise applications, AI integrations, and mobile apps built by Vybtek." />
-  <meta property="twitter:image" content="https://vybtek.com/images/og-image-portfolio.png" />
-
-  <link rel="icon" type="image/png" href="images/favicon.png" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link href="style.css" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
-  <script defer src="headerFooter.js"></script>
-
-  <style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://vybtek.com/portfolio" />
+  <meta name="twitter:title" content="Client Portfolio &amp; Growth Case Studies | Vybtek" />
+  <meta name="twitter:description" content="Verified Vybtek client case studies across digital marketing, SEO &amp; GMB growth, luxury branding, custom websites, AI automation, and scalable platforms." />
+  <meta name="twitter:image" content="https://vybtek.com/images/og-image-portfolio.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+<style>
     /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 10px;
     }
     ::-webkit-scrollbar-track {
-      background: #F8FAFC;
+      background: #FAF8F5;
     }
     ::-webkit-scrollbar-thumb {
       background: #CBD5E1;
       border-radius: 5px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #007CC3;
+      background: #2563EB;
     }
 
-    /* Grid backdrop styling */
-    .grid-lines {
-      background-size: 60px 60px;
-      background-image: 
-        linear-gradient(to right, rgba(16, 68, 200, 0.02) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(16, 68, 200, 0.02) 1px, transparent 1px);
-    }
-
-    /* 3D Glass Card styling */
+    /* Editorial Bento + 3D Portfolio Card */
     .portfolio-card {
       transform-style: preserve-3d;
       perspective: 1000px;
-      background: rgba(255, 255, 255, 0.7);
-      border: 1px solid rgba(16, 68, 200, 0.08);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 15px 30px rgba(13, 27, 62, 0.04);
-      transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+      background: #FFFFFF;
+      border: 1px solid rgba(10, 12, 18, 0.10);
+      box-shadow: 0 12px 32px rgba(10, 12, 18, 0.05);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.35s ease;
     }
-    
+
     .portfolio-card:hover {
-      background: rgba(255, 255, 255, 0.95);
-      border-color: rgba(16, 68, 200, 0.2);
-      box-shadow: 0 30px 60px rgba(16, 68, 200, 0.1), 0 0 0 1px rgba(16, 68, 200, 0.05);
+      background: #FFFFFF;
+      border-color: #FF4D2E;
+      box-shadow: 0 28px 56px rgba(10, 12, 18, 0.12);
     }
 
     /* Custom tracking glow effect */
     .card-glow {
       position: absolute;
       inset: 0;
-      background: radial-gradient(800px circle at var(--mouse-x, 0) var(--mouse-y, 0), rgba(16, 68, 200, 0.06), transparent 40%);
+      background: radial-gradient(520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255, 77, 46, 0.08), rgba(37, 99, 235, 0.04) 40%, transparent 65%);
       z-index: 1;
       pointer-events: none;
       opacity: 0;
-      transition: opacity 0.5s ease;
+      transition: opacity 0.4s ease;
     }
-    
+
     .portfolio-card:hover .card-glow {
       opacity: 1;
     }
 
     /* Card Content Inner 3D Translate */
     .card-3d-content {
-      transform: translateZ(30px);
+      transform: translateZ(24px);
     }
     .card-3d-image {
-      transform: translateZ(50px) scale(0.95);
-      transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+      transform: translateZ(42px) scale(0.96);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .portfolio-card:hover .card-3d-image {
-      transform: translateZ(60px) scale(1.03) rotate(1deg);
+      transform: translateZ(56px) scale(1.03);
     }
 
-    /* Custom active filter transition */
+    /* Obsidian + Warm Ivory Filter Pills */
     .filter-btn-glass {
-      background: rgba(13, 27, 62, 0.03);
-      border: 1px solid rgba(13, 27, 62, 0.08);
-      color: rgba(13, 27, 62, 0.6);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      background: #FFFFFF;
+      border: 1px solid rgba(10, 12, 18, 0.14);
+      color: #0B0F19;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    
+
     .filter-btn-glass:hover {
-      background: rgba(13, 27, 62, 0.08);
-      color: #0D1B3E;
-      border-color: rgba(13, 27, 62, 0.15);
+      background: #FAF8F5;
+      color: #C82B11;
+      border-color: #FF4D2E;
     }
-    
+
     .filter-btn-glass.active {
-      background: linear-gradient(135deg, #1044C8 0%, #007CC3 100%);
-      color: #FFFFFF;
-      border-color: rgba(16, 68, 200, 0.2);
-      box-shadow: 0 10px 20px rgba(16, 68, 200, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+      background: #0A0C12;
+      color: #FAF8F5;
+      border-color: #0A0C12;
+      box-shadow: 0 10px 24px rgba(10, 12, 18, 0.18);
     }
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vybtek.com/portfolio#webpage",
+      "url": "https://vybtek.com/portfolio",
+      "name": "Client Portfolio & Case Studies",
+      "isPartOf": {
+        "@id": "https://vybtek.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vybtek.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Client Portfolio & Case Studies",
+          "item": "https://vybtek.com/portfolio"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0A0C12" />
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/whatsapp.css" />
+  <script defer src="/headerFooter.js"></script>
+  <script defer src="/whatsapp.js"></script>
+  <script defer src="/animations.js"></script>
 </head>
-<body class="bg-mesh overflow-x-hidden font-sans text-slate-800 relative">
+<body class="bg-[#FAF8F5] text-[#0B0F19] overflow-x-hidden font-sans relative">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3BXLS28"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -142,62 +170,160 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- Grain Texture for Premium Feel -->
   <div class="grain-overlay"></div>
 
-  <header><special-header></special-header></header>
+  <special-header>
+  <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center shrink-0 bg-white px-3 py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
+        <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-6 md:h-7 w-auto object-contain" />
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden text-[#FAF8F5] hover:text-[#FF4D2E] text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 shrink-0">
+        <ul class="flex gap-5 lg:gap-6 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/services" class="block px-3.5 py-2.5 rounded-xl text-[#FF4D2E] font-extrabold text-xs uppercase">All Services Hub</a>
+              <a href="/services/branding" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Branding &amp; Creative Studio</a>
+              <a href="/services/digital-marketing" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Digital Marketing &amp; GEO</a>
+              <a href="/services/ai-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">AI Agents &amp; Automation</a>
+              <a href="/services/website-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Website Engineering</a>
+              <a href="/services/app-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Mobile Apps</a>
+              <a href="/services/software-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Custom ERP &amp; Software</a>
+              <a href="/products" class="block px-3.5 py-2.5 rounded-xl text-[#00D2FF] font-extrabold text-xs uppercase">Vybtek Products</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/about" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/about" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">About Us</a>
+              <a href="/portfolio" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Case Work</a>
+              <a href="/careers" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Careers</a>
+              <a href="/contact" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Contact Us</a>
+            </div>
+          </li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/resources" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/blog" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Insights Journal</a>
+              <a href="/resources" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Guides &amp; Playbooks</a>
+              <a href="/faq" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">FAQ</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+          <li class="shrink-0"><a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</special-header>
 
-  <main id="main-content" class="pt-32 relative z-10 grid-lines">
-    <!-- HERO -->
-    <section class="relative min-h-[50vh] flex items-center pt-24 pb-12 overflow-hidden">
-      <div class="vt-container text-center max-w-4xl mx-auto relative z-10">
-        <div class="vt-innovation-badge mb-8 reveal-up">
-            <span class="vt-badge-glow"></span>
-            <span class="vt-badge-text">Our Work Showcase</span>
+  <main id="main-content" class="pt-20 relative z-10">
+    <!-- OBSIDIAN PORTFOLIO HERO -->
+    <section class="relative bg-[#0A0C12] text-[#FAF8F5] pt-20 md:pt-28 pb-16 md:pb-24 overflow-hidden">
+      <div class="absolute inset-0 vt-grid-dark pointer-events-none opacity-60"></div>
+      <div class="absolute -top-24 right-0 w-[620px] h-[620px] rounded-full blur-[140px] opacity-25 pointer-events-none" style="background:radial-gradient(circle,#FF4D2E 0%,transparent 70%);"></div>
+      <div class="absolute bottom-0 -left-24 w-[520px] h-[520px] rounded-full blur-[140px] opacity-20 pointer-events-none" style="background:radial-gradient(circle,#2563EB 0%,transparent 70%);"></div>
+
+      <div class="max-w-7xl mx-auto px-5 md:px-10 relative z-10">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 border border-white/15 backdrop-blur-md">
+            <span class="w-2 h-2 rounded-full bg-[#FF4D2E] animate-pulse"></span>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-slate-200">01 // Verified Client Showcase</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.03] tracking-tight">
+            Case Studies Built for <span class="text-[#FF4D2E]">Market Authority.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            Explore enterprise software systems, autonomous AI workflows, high-converting storefronts, and full-funnel growth campaigns engineered by Vybtek.
+          </p>
+
+          <div class="flex flex-wrap justify-center gap-4 pt-2">
+            <a href="#portfolio-work" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-[#FF4D2E] text-white font-extrabold text-xs uppercase tracking-wider hover:bg-[#2563EB] transition-colors shadow-lg min-h-[48px]">
+              <span>Explore All 8 Cases</span>
+              <i class="fas fa-arrow-down text-xs" aria-hidden="true"></i>
+            </a>
+            <a href="/contact#consultation" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full border border-white/25 bg-white/5 text-white font-bold text-xs uppercase tracking-wider hover:bg-white hover:text-[#0A0C12] transition-colors min-h-[48px]">
+              <span>Start Your Sprint</span>
+            </a>
+          </div>
         </div>
-        <h1 class="text-6xl md:text-8xl font-black text-[#0D1B3E] reveal-up mb-6 tracking-tight">
-            Case <span class="ai-gradient-text">Studies.</span>
-        </h1>
-        <p class="text-lg md:text-xl text-slate-600 reveal-up max-w-2xl mx-auto leading-relaxed mb-10 font-medium">
-            An immersive showcase of high-performance enterprise systems, custom AI integrations, and award-winning digital experiences engineered by VybTek.
-        </p>
+
+        <!-- Compact Verified KPI Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 max-w-5xl mx-auto">
+          <div class="p-5 rounded-2xl bg-[#121622] border border-white/10 text-center">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">8</div>
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-1">Flagship Case Studies</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#121622] border border-white/10 text-center">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-[#FF4D2E]">20,000+</div>
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-1">Monthly AI Interactions</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#121622] border border-white/10 text-center">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-[#00D2FF]">107</div>
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-1">Cities Deployed</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#121622] border border-white/10 text-center">
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">22</div>
+            <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300 mt-1">Sargam Languages</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- PORTFOLIO GRID -->
-    <section class="vt-section pt-0 relative z-10">
-      <div class="vt-container">
-        <!-- Filters Capsule -->
-        <div class="flex flex-wrap items-center justify-center gap-2 p-2 bg-white/80 backdrop-blur-xl border border-slate-200/60 rounded-3xl md:rounded-full max-w-2xl mx-auto mb-16 reveal-up shadow-[0_8px_32px_rgba(13,27,62,0.04)]" id="portfolio-filters">
-           <button data-filter="all" class="filter-btn filter-btn-glass active px-6 py-2.5 rounded-full text-[10px] font-extrabold uppercase tracking-widest transition-all duration-300">All</button>
-           <button data-filter="ai" class="filter-btn filter-btn-glass px-6 py-2.5 rounded-full text-[10px] font-extrabold uppercase tracking-widest transition-all duration-300">AI / Automation</button>
-           <button data-filter="marketing" class="filter-btn filter-btn-glass px-6 py-2.5 rounded-full text-[10px] font-extrabold uppercase tracking-widest transition-all duration-300">Branding & SEO</button>
-           <button data-filter="enterprise" class="filter-btn filter-btn-glass px-6 py-2.5 rounded-full text-[10px] font-extrabold uppercase tracking-widest transition-all duration-300">Enterprise Apps</button>
+    <!-- WARM IVORY PORTFOLIO GRID -->
+    <section id="portfolio-work" class="py-16 md:py-24 bg-[#FAF8F5] relative z-10">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+          <div>
+            <span class="vt-section-label">02 // Filter Work</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B0F19] leading-tight">
+              Campaigns &amp; Platforms <span class="text-[#2563EB]">Proven in Market</span>
+            </h2>
+          </div>
+
+          <!-- Filters Capsule (Preserved data-filter & .filter-btn hooks) -->
+          <div class="flex flex-nowrap overflow-x-auto no-scrollbar md:flex-wrap items-center gap-2 p-2 bg-white border border-[#0A0C12]/10 rounded-full shadow-sm max-w-full" id="portfolio-filters" role="group" aria-label="Filter case studies by category">
+             <button type="button" data-filter="all" class="filter-btn filter-btn-glass active shrink-0 whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-widest transition-all duration-300 min-h-[44px]">All</button>
+             <button type="button" data-filter="ai" class="filter-btn filter-btn-glass shrink-0 whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-widest transition-all duration-300 min-h-[44px]">AI / Automation</button>
+             <button type="button" data-filter="marketing" class="filter-btn filter-btn-glass shrink-0 whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-widest transition-all duration-300 min-h-[44px]">Branding &amp; SEO</button>
+             <button type="button" data-filter="enterprise" class="filter-btn filter-btn-glass shrink-0 whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-widest transition-all duration-300 min-h-[44px]">Enterprise Apps</button>
+          </div>
         </div>
 
         <!-- Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid">
            <!-- Item 1: PatientXpress -->
            <div class="group relative reveal-up portfolio-item" data-category="marketing ai">
-              <a href="project-patientxpress.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-patientxpress" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#00C8E6]/10 rounded-full blur-[50px] group-hover:bg-[#00C8E6]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/patientxpress_logo_latest.png" class="max-w-[70%] max-h-[70%] object-contain" alt="PatientXpress Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#00D2FF]/15 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">01 / Healthcare AI</span>
+                       <span class="text-[#00D2FF]">+150% Leads</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-3 shadow-lg card-3d-image">
+                           <img width="183" height="85" src="/images/patientxpress_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="PatientXpress Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">360° Branding</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">AI Enabled</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#C82B11] bg-[#FF4D2E]/10 border border-[#FF4D2E]/20 px-3 py-1 rounded-full">360° Marketing</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">20K+ AI Calls/Mo</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">PatientXpress</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">Complete marketing transformation (Website, SEO, AEO, SMM) integrated with automated AI workflows.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">PatientXpress</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">Complete marketing transformation (Website, SEO, AEO, SMM) integrated with automated patient AI workflows.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
@@ -205,28 +331,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
            <!-- Item 2: Addins Education -->
            <div class="group relative reveal-up portfolio-item" data-category="enterprise ai">
-              <a href="project-addins.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-addins" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#007CC3]/10 rounded-full blur-[50px] group-hover:bg-[#007CC3]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/addins_education_logo_latest.png" class="max-w-[70%] max-h-[70%] object-contain" alt="Addins Education Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#2563EB]/20 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">02 / EdTech Growth</span>
+                       <span class="text-[#00D2FF]">50K+ Users</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-3 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="355" height="142" src="/images/addins_education_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="Addins Education Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">National ERP</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">AI CRM</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#2563EB] bg-[#2563EB]/10 border border-[#2563EB]/20 px-3 py-1 rounded-full">National ERP</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">AI CRM</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">Addins Education</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">National level platform for tutor hiring and 1-on-1 class management with deep ERP & CRM AI integration.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">Addins Education</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">National-level platform for tutor hiring and 1-on-1 class management with custom ERP &amp; AI scheduling integration.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
@@ -234,28 +363,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
            <!-- Item 3: List IT Now -->
            <div class="group relative reveal-up portfolio-item" data-category="enterprise ai">
-              <a href="project-listitnow.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-listitnow" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#00C8E6]/10 rounded-full blur-[50px] group-hover:bg-[#00C8E6]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/listitnow_logo_latest.png" class="max-w-[70%] max-h-[70%] object-contain" alt="ListItNow Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#00D2FF]/15 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">03 / PropTech Venture</span>
+                       <span class="text-[#FF4D2E]">107 Cities</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-3 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="845" height="341" src="/images/listitnow_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="ListItNow Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">Nationwide App</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">VybTek Subsidiary</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#2563EB] bg-[#2563EB]/10 border border-[#2563EB]/20 px-3 py-1 rounded-full">Nationwide App</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">Vybtek Subsidiary</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">List IT Now</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">Built from scratch, this AI-powered property management platform scaled from zero to 107 cities.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">ListItNow</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">In-house PropTech marketplace engineered from scratch with programmatic SEO and AI valuation across 107 cities.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
@@ -263,28 +395,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
            <!-- Item 4: Manuplast -->
            <div class="group relative reveal-up portfolio-item" data-category="enterprise marketing">
-              <a href="project-manuplast.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-manuplast" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#1044C8]/10 rounded-full blur-[50px] group-hover:bg-[#1044C8]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/manuplast_logo_latest.png" class="max-w-[80%] max-h-[80%] object-contain" alt="Manuplast Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#2563EB]/20 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">04 / Industrial B2B</span>
+                       <span class="text-[#00D2FF]">ERP + Identity</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-3 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="1024" height="517" src="/images/manuplast_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="Manuplast Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">Digital Trans.</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">Rebranding</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#C82B11] bg-[#FF4D2E]/10 border border-[#FF4D2E]/20 px-3 py-1 rounded-full">Digital Trans.</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">B2B Rebrand</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">Manuplast</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">Complete digital transformation and rebranding for a legacy industrial manufacturing operator.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">Manuplast</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">Modernized shop-floor supply chain visibility paired with a complete corporate B2B visual identity overhaul.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
@@ -292,28 +427,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
            <!-- Item 5: Tashmeh -->
            <div class="group relative reveal-up portfolio-item" data-category="enterprise marketing">
-              <a href="project-tashmeh.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-tashmeh" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#00C8E6]/10 rounded-full blur-[50px] group-hover:bg-[#00C8E6]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/tashmeh_logo_latest.png" class="max-w-[70%] max-h-[70%] object-contain" alt="Tashmeh Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#FF4D2E]/20 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">05 / Luxury Brand</span>
+                       <span class="text-[#00D2FF]">4.2x Reach</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-2.5 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="500" height="500" src="/images/tashmeh_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="Tashmeh Luxury Eyewear Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">Digital Trans.</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">Strategy</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#C82B11] bg-[#FF4D2E]/10 border border-[#FF4D2E]/20 px-3 py-1 rounded-full">Luxury Eyewear</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">Storefront &amp; Social</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">Tashmeh Industries</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">Technical roadmapping and strategic digitization for complex industrial operations.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">Tashmeh</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">Editorial visual identity, luxury eyewear storefront craftsmanship, and multi-channel storytelling delivering 4.2x reach.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
@@ -321,41 +459,213 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
            <!-- Item 6: Catalyst -->
            <div class="group relative reveal-up portfolio-item" data-category="enterprise">
-              <a href="project-catalyst.html" class="block w-full h-full portfolio-card rounded-[32px] overflow-hidden transition-all duration-500 relative">
-                 <!-- Spotlight Glow overlay -->
+              <a href="/project-catalyst" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
                  <div class="card-glow"></div>
-                 
-                 <!-- Top Visual Half -->
-                 <div class="w-full aspect-[16/10] bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden flex items-center justify-center p-6 md:p-8 border-b border-slate-200/50">
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#0D1B3E]/10 rounded-full blur-[50px] group-hover:bg-[#0D1B3E]/20 transition-all duration-500"></div>
-                    
-                    <div class="w-24 h-24 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/50 flex items-center justify-center shadow-lg relative z-10 card-3d-image">
-                        <img src="images/catalyst_financial_logo_latest.png" class="max-w-[70%] max-h-[70%] object-contain" alt="Catalyst Financial Logo">
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#2563EB]/25 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">06 / FinTech Cloud</span>
+                       <span class="text-[#FF4D2E]">Zero-Paper Ops</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-2.5 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="500" height="500" src="/images/catalyst_financial_logo_latest.webp" class="max-w-full max-h-full object-contain" alt="Catalyst Financial Logo">
+                       </div>
                     </div>
                  </div>
-                 <!-- Bottom Content Half -->
-                 <div class="p-6 md:p-8 relative z-10 card-3d-content">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                       <span class="text-[9px] uppercase font-black tracking-widest text-[#007CC3] bg-[#007CC3]/5 border border-[#007CC3]/10 px-3 py-1 rounded-full">FinTech</span>
-                       <span class="text-[9px] uppercase font-black tracking-widest text-slate-500 bg-slate-50 border border-slate-200/60 px-3 py-1 rounded-full">Paper to Cloud</span>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#2563EB] bg-[#2563EB]/10 border border-[#2563EB]/20 px-3 py-1 rounded-full">FinTech</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">Azure + Portals</span>
                     </div>
-                    <h3 class="text-2xl font-black text-[#0D1B3E] mb-3 group-hover:text-[#007CC3] transition-colors">Catalyst Financial</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6">From paper to complete digital transformation. Highly secure cloud infrastructure for institutional finance.</p>
-                    <div class="flex items-center text-[#007CC3] group-hover:text-[#1044C8] font-extrabold text-[11px] uppercase tracking-wider transition-colors">
-                        Read Case Study <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">Catalyst Financial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">Institutional cloud migration on Microsoft Azure paired with encrypted, paperless investor client portals.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
                     </div>
                  </div>
               </a>
            </div>
+
+           <!-- Item 7: Sattva Yoga -->
+           <div class="group relative reveal-up portfolio-item" data-category="marketing">
+              <a href="/project-sattvayoga" class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
+                 <div class="card-glow"></div>
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#FF4D2E]/20 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-white/10 text-slate-200 border border-white/15">07 / Wellness &amp; Studio</span>
+                       <span class="text-[#00D2FF]">+30–40% Growth</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-40 h-20 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-2.5 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="1024" height="682" src="/images/sattva_yoga_logo.webp" class="max-w-full max-h-full object-contain" alt="Sattva Yoga Logo">
+                       </div>
+                    </div>
+                 </div>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#C82B11] bg-[#FF4D2E]/10 border border-[#FF4D2E]/20 px-3 py-1 rounded-full">Wellness &amp; Studio</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">Web + GMB + Ads</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5 group-hover:text-[#2563EB] transition-colors">Sattva Yoga</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">Started with basic social media; Vybtek advised and built their website alongside GMB upgrades and ads&mdash;driving 30–40% business growth and foreign traveler bookings.</p>
+                    <div class="flex items-center text-[#2563EB] group-hover:text-[#C82B11] font-mono font-bold text-[11px] uppercase tracking-wider transition-colors">
+                        Read Case Study <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
+                    </div>
+                 </div>
+              </a>
+           </div>
+
+           <!-- Item 8: Sargam by Vybtek -->
+           <div class="group relative reveal-up portfolio-item" data-category="ai marketing">
+              <div class="block w-full h-full portfolio-card vt-bento-card rounded-[28px] overflow-hidden relative">
+                 <div class="card-glow"></div>
+
+                 <div class="w-full aspect-[16/10] bg-[#0A0C12] relative overflow-hidden flex flex-col justify-between p-5 border-b border-[#0A0C12]/10">
+                    <div class="absolute -bottom-10 -right-10 w-44 h-44 bg-[#00D2FF]/20 rounded-full blur-[50px] pointer-events-none"></div>
+                    <div class="flex items-center justify-between gap-2 relative z-10 font-mono text-[10px] font-bold uppercase tracking-widest">
+                       <span class="px-3 py-1 rounded-full bg-[#FF4D2E]/20 text-[#FF4D2E] border border-[#FF4D2E]/40">08 / Audio AI Studio</span>
+                       <span class="text-[#00D2FF]">22 Languages</span>
+                    </div>
+                    <div class="flex-1 flex items-center justify-center relative z-10">
+                       <div class="w-24 h-24 bg-white rounded-2xl border border-white/20 flex items-center justify-center p-2 shadow-lg card-3d-image">
+                           <img loading="lazy" decoding="async" width="512" height="512" src="/images/sargam_logo.webp" class="max-w-full max-h-full object-contain rounded-lg" alt="Sargam by Vybtek Logo">
+                       </div>
+                    </div>
+                 </div>
+
+                 <div class="p-6 md:p-7 relative z-10 card-3d-content">
+                    <div class="flex flex-wrap gap-2 mb-3 font-mono text-[10px] font-bold uppercase tracking-wider">
+                       <span class="text-[#C82B11] bg-[#FF4D2E]/10 border border-[#FF4D2E]/20 px-3 py-1 rounded-full">Custom Song Platform</span>
+                       <span class="text-[#0B0F19] bg-[#FAF8F5] border border-[#0A0C12]/10 px-3 py-1 rounded-full">22 Languages</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2.5">Sargam by Vybtek</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Personalized celebration song platform for weddings, Sangeets, birthdays &amp; anniversaries across 22 Indian languages.</p>
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#0A0C12]/10">
+                        <a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-[#C82B11] hover:text-[#2563EB] font-mono font-bold text-[11px] uppercase tracking-wider min-h-[44px]">
+                            sargam.vybtek.com <i class="fas fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+                        </a>
+                        <a href="/project-sargam" class="inline-flex items-center gap-1.5 text-[#2563EB] hover:text-[#0A0C12] font-mono font-bold text-[11px] uppercase tracking-wider min-h-[44px]">
+                            Case Study <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                 </div>
+              </div>
+           </div>
+        </div>
+
+        <!-- Cross-Navigation AEO Strip -->
+        <div class="mt-16 space-y-6">
+          <div class="vt-aeo-summary">
+            <p class="text-[#0B0F19] text-base leading-relaxed font-medium">
+              <strong>How does Vybtek deliver across industries?</strong> Each portfolio engagement pairs dedicated product architecture, brand design systems, and measurable growth instrumentation—spanning Healthcare AI (PatientXpress), EdTech ERP (AddinsEDU), PropTech marketplaces (ListItNow), FinTech cloud security (Catalyst), Industrial B2B (Manuplast), Luxury Eyewear (Tashmeh), Local Studio GEO (Sattva Yoga), and Consumer Audio AI (<a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="text-[#2563EB] font-bold underline">Sargam</a>).
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <a href="/projects" class="font-mono text-xs font-bold uppercase tracking-wider text-[#0B0F19] hover:text-[#2563EB]">Explore Engineering Showcase <i class="fas fa-arrow-right ml-1.5" aria-hidden="true"></i></a>
+            <a href="/products" class="font-mono text-xs font-bold uppercase tracking-wider text-[#C82B11] hover:text-[#2563EB]">View Proprietary Products <i class="fas fa-arrow-right ml-1.5" aria-hidden="true"></i></a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer><special-footer></special-footer></footer>
-  <script src="animations.js"></script>
-  
-  <!-- Portfolio Filtering & Interactivity Script -->
+  <special-footer>
+  <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20">
+      <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15">
+        <div class="text-center md:text-left">
+          <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+          <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search and paid pipeline.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Book Free Strategy Call</a>
+          <a href="/contact#quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Request Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-y-14 gap-x-8 pb-16">
+      <div class="lg:col-span-4 space-y-4">
+        <a href="/" class="inline-block bg-white px-4 py-2 rounded-xl" aria-label="Vybtek Home"><img src="/images/logo.png" alt="Vybtek IT Solutions" width="150" height="29" class="h-7 w-auto object-contain" /></a>
+        <p class="text-slate-300 text-sm leading-relaxed">319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001 · <a href="mailto:support@vybtek.com">support@vybtek.com</a> · <a href="tel:+918000530501">+91 80005 30501</a></p>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-xs">
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Agency</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/projects">Case Studies</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Services</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/services/branding">Branding Studio</a></li>
+            <li><a href="/services/digital-marketing">Marketing &amp; GEO</a></li>
+            <li><a href="/services/ai-development">AI Development</a></li>
+            <li><a href="/services/website-development">Web Design &amp; Dev</a></li>
+            <li><a href="/services/app-development">App Development</a></li>
+            <li><a href="/services/software-development">Custom Software</a></li>
+            <li><a href="/services/ui-ux">UI/UX Systems</a></li>
+            <li><a href="/services/cloud-infrastructure">Cloud DevOps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Products</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/products/erp">VybCore ERP</a></li>
+            <li><a href="/products/crm">Enterprise CRM</a></li>
+            <li><a href="/products/ai-chatbot">AI Chatbots</a></li>
+            <li><a href="/products/ai-transcription">AI Transcription</a></li>
+            <li><a href="https://sargam.vybtek.com" target="_blank" rel="noopener">Sargam (Song Studio)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Industries</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/industries#healthcare">Healthcare</a></li>
+            <li><a href="/industries#education">Education</a></li>
+            <li><a href="/industries#real-estate">Real Estate</a></li>
+            <li><a href="/industries#ecommerce">E-Commerce</a></li>
+            <li><a href="/industries#manufacturing">Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Resources</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/blog">Insights Journal</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/resources">Guides &amp; Playbooks</a></li>
+            <li><a href="/consultation">Consultation</a></li>
+            <li><a href="/sitemap">Site Directory</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 bg-black/30 text-center font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Vybtek IT Solutions. All Rights Reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/legal/privacy">Privacy</a>
+          <a href="/legal/terms">Terms</a>
+          <a href="/legal/refund">Refund Policy</a>
+          <a href="/legal/cookie">Cookie Policy</a>
+          <a href="/legal/disclaimer">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</special-footer>
+<!-- Portfolio Filtering & Interactivity Script -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
         const filterBtns = document.querySelectorAll('.filter-btn');

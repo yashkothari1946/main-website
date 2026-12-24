@@ -9,37 +9,40 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Branding Services | Brand Strategy, Identity &amp; Rebranding &amp; more | Vybtek</title>
+  <title>Branding, Visual Identity &amp; Rebranding | Vybtek</title>
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="description" content="Build a powerful brand with Vybtek. Brand strategy, logo design, visual identity, messaging, digital branding, and rebranding services.">
-  <link rel="canonical" href="https://vybtek.com/services/branding">
-  <meta property="og:title" content="Branding Services | Brand Strategy, Identity &amp; Rebranding &amp; more | Vybtek">
+  <link rel="canonical" href="https://vybtek.com/services/branding" />
+  <meta property="og:image" content="https://vybtek.com/images/og-image.png" />
+  <meta name="twitter:image" content="https://vybtek.com/images/og-image.png" />
+  <meta property="og:title" content="Branding, Visual Identity &amp; Rebranding | Vybtek">
   <meta property="og:description" content="Build a powerful brand with Vybtek. Brand strategy, logo design, visual identity, messaging, digital branding, and rebranding services.">
-  <meta name="twitter:title" content="Branding Services | Brand Strategy, Identity &amp; Rebranding &amp; more | Vybtek">
+  <meta name="twitter:title" content="Branding, Visual Identity &amp; Rebranding | Vybtek">
   <meta name="twitter:description" content="Build a powerful brand with Vybtek. Brand strategy, logo design, visual identity, messaging, digital branding, and rebranding services.">
-  <link rel="icon" type="image/png" href="../images/favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link href="../style.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
-  <script defer="" src="../headerFooter.js"></script>
-
-  <style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+<style>
     /* ─────────────────────────────────────────
-       DESIGN TOKENS — MATURE EDITORIAL
+       DESIGN TOKENS — OBSIDIAN + WARM IVORY LETTERPRESS
     ───────────────────────────────────────── */
     :root {
-      --cream:    #F4F7FA;
-      --parchment:#F4F7FA;
-      --ink:      #0D1B3E;
+      --cream:    #FAF8F5;
+      --parchment:#F1EDE6;
+      --ink:      #0A0C12;
       --charcoal: #1E293B;
-      --sienna:   #1044C8;      /* royal blue — single bold accent */
-      --gold:     #007CC3;
-      --slate:    #64748B;
-      --forest:   #0D1B3E;
-      --fog:      #64748B;
+      --sienna:   #C82B11;      /* WCAG AA Signal Coral on Ivory/White */
+      --coral:    #FF4D2E;      /* Signal Coral for dark surfaces & fills */
+      --cobalt:   #2563EB;      /* Electric Cobalt secondary accent */
+      --cyan:     #00D2FF;      /* Cyber Cyan on Obsidian dark only */
+      --gold:     #2563EB;
+      --slate:    #475569;
+      --forest:   #0A0C12;
+      --fog:      #475569;
       --white:    #FFFFFF;
     }
 
@@ -49,9 +52,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     body {
       background: var(--cream);
       color: var(--ink);
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
-      cursor: none;
+      cursor: auto;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -67,25 +70,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     /* ── CURSOR ── */
     #c-dot {
-      position: fixed; width: 10px; height: 10px; background: var(--sienna);
+      position: fixed; width: 10px; height: 10px; background: var(--coral);
       border-radius: 50%; pointer-events: none; z-index: 99999;
       top: 0; left: 0; transform: translate(-50%,-50%);
       transition: transform 0.15s ease, background 0.2s;
     }
     #c-ring {
       position: fixed; width: 38px; height: 38px;
-      border: 1.5px solid var(--sienna); border-radius: 50%;
-      pointer-events: none; z-index: 99998; opacity: 0.45;
+      border: 1.5px solid var(--cobalt); border-radius: 50%;
+      pointer-events: none; z-index: 99998; opacity: 0.55;
       top: 0; left: 0; transform: translate(-50%,-50%);
       transition: width 0.25s, height 0.25s;
     }
-    a, button { cursor: none; }
+    @media (hover: none), (max-width: 1023px) {
+      #c-dot, #c-ring { display: none !important; }
+    }
+    a, button { cursor: pointer; }
 
     /* ── TYPE ── */
-    .serif         { font-family: 'DM Serif Display', serif; }
-    .serif-italic  { font-family: 'DM Serif Display', serif; font-style: italic; }
-    .mono          { font-family: 'Space Mono', monospace; }
-    .grotesk       { font-family: 'Space Grotesk', sans-serif; }
+    .serif         { font-family: 'DM Serif Display', Georgia, serif; }
+    .serif-italic  { font-family: 'DM Serif Display', Georgia, serif; font-style: italic; }
+    .mono          { font-family: 'JetBrains Mono', 'Space Mono', monospace; }
+    .grotesk       { font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif; }
 
     /* ── RULED LINES (notebook paper) ── */
     .ruled {
@@ -93,8 +99,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         to bottom,
         transparent 0px,
         transparent 31px,
-        rgba(13,27,62,0.07) 31px,
-        rgba(13,27,62,0.07) 32px
+        rgba(10,12,18,0.08) 31px,
+        rgba(10,12,18,0.08) 32px
       );
     }
 
@@ -113,13 +119,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* ── EDITORIAL CARD ── */
     .ed-card {
       background: var(--white);
-      box-shadow: 1px 2px 0 rgba(13,27,62,0.08), 3px 5px 18px rgba(13,27,62,0.07);
+      border: 1px solid rgba(10,12,18,0.10);
+      box-shadow: 1px 2px 0 rgba(10,12,18,0.08), 3px 5px 18px rgba(10,12,18,0.07);
       position: relative; overflow: hidden;
-      transition: transform 0.4s cubic-bezier(.34,1.56,.64,1), box-shadow 0.4s ease;
+      transition: transform 0.4s cubic-bezier(.34,1.56,.64,1), box-shadow 0.4s ease, border-color 0.3s ease;
     }
     .ed-card:hover {
       transform: translateY(-5px) !important;
-      box-shadow: 2px 8px 32px rgba(13,27,62,0.14);
+      border-color: var(--coral);
+      box-shadow: 2px 8px 32px rgba(10,12,18,0.14);
       z-index: 4;
     }
     /* Offset shadow (letterpress feel) */
@@ -128,17 +136,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     /* ── STAMP ── */
     .stamp {
-      display: inline-block; border: 2px solid currentColor; padding: 0.3em 0.8em;
-      font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.18em;
-      text-transform: uppercase; opacity: 0.75;
+      display: inline-block; border: 2px solid currentColor; padding: 0.35em 0.85em;
+      font-family: 'JetBrains Mono', 'Space Mono', monospace; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase; opacity: 0.92;
       filter: url(#roughen);
     }
     .stamp-sienna { color: var(--sienna); transform: rotate(-3deg); display: inline-block; }
     .stamp-ink    { color: var(--ink);    transform: rotate(2deg);  display: inline-block; }
-    .stamp-forest { color: var(--forest); transform: rotate(-1.5deg); display: inline-block; }
+    .stamp-forest { color: var(--cobalt); transform: rotate(-1.5deg); display: inline-block; }
 
     /* ── TORN PAPER EDGES (SVG-based) ── */
-    .torn-bottom { position: relative; }
+    .torn-bottom { position: relative; z-index: 2; }
     .torn-bottom::after {
       content: '';
       display: block;
@@ -154,110 +162,118 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         96% 18%,98% 74%,100% 30%,100% 100%,0% 100%
       );
       z-index: 5;
+      pointer-events: none;
     }
 
     /* ── PROCESS ROW ── */
     .process-row {
-      border-top: 1px solid rgba(13,27,62,0.1);
-      padding: 2.25rem 0;
+      border-top: 1px solid rgba(10,12,18,0.14);
+      padding: 2.25rem 1rem;
       display: grid; grid-template-columns: 80px 1fr 1fr 60px;
       align-items: center; gap: 2rem;
-      transition: background 0.3s ease;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
-    .process-row:hover { background: rgba(16,68,200,0.03); }
-    .process-row:last-of-type { border-bottom: 1px solid rgba(13,27,62,0.1); }
+    .process-row:hover { background: rgba(255,77,46,0.05); border-top-color: var(--coral); }
+    .process-row:last-of-type { border-bottom: 1px solid rgba(10,12,18,0.14); }
 
     .proc-num {
-      font-family: 'DM Serif Display', serif; font-style: italic;
-      font-size: 2.8rem; color: rgba(13,27,62,0.12); line-height: 1;
+      font-family: 'DM Serif Display', Georgia, serif; font-style: italic;
+      font-size: 2.8rem; color: rgba(10,12,18,0.22); line-height: 1;
       transition: color 0.3s ease;
     }
-    .process-row:hover .proc-num { color: var(--sienna); opacity: 0.4; }
+    .process-row:hover .proc-num { color: var(--sienna); }
 
     /* ── STAT ── */
-    .stat-num { font-family: 'DM Serif Display', serif; font-size: clamp(3rem,6vw,5rem); line-height: 1; color: var(--ink); }
+    .stat-num { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(2.5rem,5vw,4.25rem); line-height: 1; color: var(--cream); }
 
     /* ── BUTTONS ── */
     .btn-primary {
-      display: inline-flex; align-items: center; gap: 0.75rem;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
+      min-height: 44px;
       background: var(--ink); color: var(--cream);
-      padding: 1rem 2.2rem; font-size: 0.8rem; font-weight: 600;
+      padding: 0.95rem 2.2rem; font-size: 0.8rem; font-weight: 700;
       letter-spacing: 0.08em; text-transform: uppercase;
       border: 1.5px solid var(--ink);
       transition: all 0.25s ease;
-      box-shadow: 3px 3px 0 var(--sienna);
+      box-shadow: 3px 3px 0 var(--coral);
     }
-    .btn-primary:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--sienna); }
+    .btn-primary:hover { transform: translate(-2px,-2px); background: var(--coral); border-color: var(--coral); box-shadow: 5px 5px 0 var(--cobalt); color: var(--white); }
 
     .btn-ghost {
-      display: inline-flex; align-items: center; gap: 0.75rem;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
+      min-height: 44px;
       background: transparent; color: var(--ink);
-      padding: 1rem 2.2rem; font-size: 0.8rem; font-weight: 600;
+      padding: 0.95rem 2.2rem; font-size: 0.8rem; font-weight: 700;
       letter-spacing: 0.08em; text-transform: uppercase;
-      border: 1.5px solid rgba(13,27,62,0.3);
+      border: 1.5px solid rgba(10,12,18,0.35);
       transition: all 0.25s ease;
     }
-    .btn-ghost:hover { border-color: var(--sienna); color: var(--sienna); }
+    .btn-ghost:hover { border-color: var(--sienna); color: var(--sienna); background: rgba(255,77,46,0.06); }
 
     .btn-cream {
-      display: inline-flex; align-items: center; gap: 0.75rem;
-      background: var(--cream); color: var(--ink);
-      padding: 1rem 2.2rem; font-size: 0.8rem; font-weight: 600;
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
+      min-height: 44px;
+      background: var(--coral); color: var(--white);
+      padding: 0.95rem 2.2rem; font-size: 0.8rem; font-weight: 700;
       letter-spacing: 0.08em; text-transform: uppercase;
-      border: 1.5px solid var(--cream);
+      border: 1.5px solid var(--coral);
       transition: all 0.25s ease;
-      box-shadow: 3px 3px 0 var(--sienna);
+      box-shadow: 3px 3px 0 var(--cobalt);
     }
-    .btn-cream:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 rgba(255,255,255,0.4); }
+    .btn-cream:hover { transform: translate(-2px,-2px); background: var(--white); color: var(--ink); border-color: var(--white); box-shadow: 5px 5px 0 var(--coral); }
 
     /* ── FAQ ── */
-    .faq-row { border-bottom: 1px solid rgba(13,27,62,0.1); }
+    .faq-row { border-bottom: 1px solid rgba(10,12,18,0.14); }
     .faq-btn {
-      width: 100%; display: flex; justify-content: space-between; align-items: center;
-      padding: 1.6rem 0; background: none; border: none; cursor: none;
-      font-family: 'Space Grotesk', sans-serif; font-size: 1rem; font-weight: 500;
+      width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+      min-height: 44px;
+      padding: 1.5rem 0; background: none; border: none; cursor: pointer;
+      font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; font-weight: 600;
       color: var(--ink); text-align: left; transition: color 0.2s;
     }
     .faq-btn:hover { color: var(--sienna); }
-    .faq-toggle { width: 28px; height: 28px; border: 1.5px solid var(--fog); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; flex-shrink: 0; transition: all 0.25s; }
+    .faq-toggle { width: 32px; height: 32px; border: 1.5px solid var(--ink); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; flex-shrink: 0; transition: all 0.25s; }
     .faq-btn:hover .faq-toggle { border-color: var(--sienna); color: var(--sienna); }
-    .faq-ans { max-height: 0; overflow: hidden; transition: max-height 0.45s ease, padding 0.3s ease; color: var(--fog); font-size: 0.9rem; line-height: 1.8; }
-    .faq-ans.open { max-height: 300px; padding-bottom: 1.5rem; }
+    .faq-ans { max-height: 0; overflow: hidden; transition: max-height 0.45s ease, padding 0.3s ease; color: #334155; font-size: 0.95rem; line-height: 1.75; }
+    .faq-ans.open { max-height: 320px; padding-bottom: 1.5rem; }
 
     /* ── SCAN INPUT ── */
     .scan-inp {
       width: 100%;
-      background: rgba(244,247,250,0.06);
-      border: 1px solid rgba(244,247,250,0.15);
+      min-height: 48px;
+      background: #121622;
+      border: 1px solid rgba(250,248,245,0.22);
       color: var(--cream); padding: 0.9rem 1.25rem;
-      font-family: 'Space Mono', monospace; font-size: 0.8rem;
+      font-family: 'JetBrains Mono', 'Space Mono', monospace; font-size: 0.85rem;
       outline: none; transition: border-color 0.2s;
     }
-    .scan-inp:focus { border-color: var(--sienna); }
-    .scan-inp::placeholder { color: rgba(244,247,250,0.3); }
+    .scan-inp:focus { border-color: var(--coral); }
+    .scan-inp::placeholder { color: rgba(250,248,245,0.52); }
 
-    /* ── REVEAL ── */
-    .rev-up    { opacity: 0; transform: translateY(28px); }
-    .rev-left  { opacity: 0; transform: translateX(-28px); }
-    .rev-right { opacity: 0; transform: translateX(28px); }
+    /* ── REVEAL (Visible by default for LCP / reduced-motion safety) ── */
+    .rev-up,
+    .rev-left,
+    .rev-right { opacity: 1; }
 
     /* ── LABEL TAG ── */
     .label-tag {
       display: inline-block;
-      font-family: 'Space Mono', monospace; font-size: 0.6rem;
-      letter-spacing: 0.2em; text-transform: uppercase;
-      padding: 0.3rem 0.85rem; border: 1px solid rgba(13,27,62,0.2);
-      color: var(--fog);
+      font-family: 'JetBrains Mono', 'Space Mono', monospace; font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 0.38rem 0.9rem; border: 1px solid rgba(10,12,18,0.24);
+      color: var(--ink);
+      background: rgba(255,255,255,0.7);
     }
     .label-tag-sienna {
-      border-color: var(--sienna); color: var(--sienna);
+      border-color: var(--sienna); color: var(--sienna); background: rgba(255,77,46,0.06);
     }
 
     /* ── OVERLAPPING IMAGE COLLAGE ── */
     .collage-wrap { position: relative; }
     .collage-img {
       position: absolute;
-      box-shadow: 3px 5px 20px rgba(13,27,62,0.2);
+      box-shadow: 3px 5px 20px rgba(10,12,18,0.20);
+      border: 1px solid rgba(10,12,18,0.12);
       transition: transform 0.4s ease;
     }
     .collage-img:hover { transform: scale(1.03) rotate(0deg) !important; z-index: 6; }
@@ -265,20 +281,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* ── DIVIDER ── */
     .divider-art {
       width: 100%; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(13,27,62,0.15) 30%, rgba(13,27,62,0.15) 70%, transparent);
+      background: linear-gradient(90deg, transparent, rgba(10,12,18,0.18) 30%, rgba(10,12,18,0.18) 70%, transparent);
     }
 
     /* ── SIENNA LINE ACCENT ── */
     .accent-line {
-      width: 40px; height: 2px; background: var(--sienna); display: block; margin-bottom: 1.5rem;
+      width: 40px; height: 2.5px; background: var(--sienna); display: block; margin-bottom: 1.5rem;
     }
 
     /* ── ROTATED LABEL (print-register effect) ── */
     .reg-label {
       writing-mode: vertical-rl; text-orientation: mixed;
-      font-family: 'Space Mono', monospace; font-size: 0.55rem;
-      letter-spacing: 0.25em; text-transform: uppercase;
-      color: rgba(13,27,62,0.25); transform: rotate(180deg);
+      font-family: 'JetBrains Mono', 'Space Mono', monospace; font-size: 0.6rem; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: #475569; transform: rotate(180deg);
     }
 
     /* ── HOVER ARROW ── */
@@ -286,20 +302,115 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     a:hover .arr, button:hover .arr { transform: translateX(5px); }
 
     @media (max-width: 768px) {
-      .process-row { grid-template-columns: 56px 1fr; }
+      .process-row { grid-template-columns: 56px 1fr; padding: 1.75rem 0.5rem; }
       .process-row .proc-sub, .process-row .proc-arrow { display: none; }
     }
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://vybtek.com/services/branding#service",
+      "name": "Branding & Creative Identity",
+      "serviceType": "All Services",
+      "description": "Build a powerful brand with Vybtek. Brand strategy, logo design, visual identity, messaging, digital branding, and rebranding services.",
+      "url": "https://vybtek.com/services/branding",
+      "provider": {
+        "@id": "https://vybtek.com/#organization"
+      },
+      "areaServed": [
+        "IN",
+        "US",
+        "GB",
+        "AE"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vybtek.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All Services",
+          "item": "https://vybtek.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Branding & Creative Identity",
+          "item": "https://vybtek.com/services/branding"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can we engage Vybtek for branding alongside website development?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, pairing strategy, visual identity, and custom web build eliminates handoff loss and compresses launch timelines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a typical Branding deliverable suite include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Strategy & voice guide, primary/secondary vector logos, typography & color tokens, brand book, stationery/deck templates, and digital launch kit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle full rebrands without losing SEO equity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our rebranding workflow pairs visual evolution with canonical & 301 redirect governance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who are examples of brands Vybtek has built or modernized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explore Tashmeh (artisan luxury eyewear), Manuplast (industrial manufacturing), and AddinsEDU (education growth)."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0A0C12" />
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/whatsapp.css" />
+  <script defer src="/headerFooter.js"></script>
+  <script defer src="/whatsapp.js"></script>
+  <script defer src="/animations.js"></script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3BXLS28"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
   <!-- Cursor -->
-  <div id="c-dot"></div>
-  <div id="c-ring"></div>
+  <div id="c-dot" aria-hidden="true"></div>
+  <div id="c-ring" aria-hidden="true"></div>
 
   <!-- SVG filter for stamp roughen -->
   <svg width="0" height="0" style="position:absolute;overflow:hidden">
@@ -311,24 +422,72 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </defs>
   </svg>
 
-  <header><special-header></special-header></header>
+  <special-header>
+  <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center shrink-0 bg-white px-3 py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
+        <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-6 md:h-7 w-auto object-contain" />
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden text-[#FAF8F5] hover:text-[#FF4D2E] text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 shrink-0">
+        <ul class="flex gap-5 lg:gap-6 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/services" class="block px-3.5 py-2.5 rounded-xl text-[#FF4D2E] font-extrabold text-xs uppercase">All Services Hub</a>
+              <a href="/services/branding" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Branding &amp; Creative Studio</a>
+              <a href="/services/digital-marketing" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Digital Marketing &amp; GEO</a>
+              <a href="/services/ai-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">AI Agents &amp; Automation</a>
+              <a href="/services/website-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Website Engineering</a>
+              <a href="/services/app-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Mobile Apps</a>
+              <a href="/services/software-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Custom ERP &amp; Software</a>
+              <a href="/products" class="block px-3.5 py-2.5 rounded-xl text-[#00D2FF] font-extrabold text-xs uppercase">Vybtek Products</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/about" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/about" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">About Us</a>
+              <a href="/portfolio" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Case Work</a>
+              <a href="/careers" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Careers</a>
+              <a href="/contact" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Contact Us</a>
+            </div>
+          </li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/resources" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/blog" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Insights Journal</a>
+              <a href="/resources" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Guides &amp; Playbooks</a>
+              <a href="/faq" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">FAQ</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+          <li class="shrink-0"><a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</special-header>
 
   <main id="main-content">
 
     <!-- ═══════════════════════════════════════════
          01. HERO
     ═══════════════════════════════════════════ -->
-    <section class="s-cream relative overflow-hidden pt-36 pb-0" style="min-height:100vh">
+    <section class="s-cream relative overflow-hidden pt-28 md:pt-36 pb-0" style="min-height:100vh">
 
       <!-- Faint grid lines -->
-      <div class="absolute inset-0 pointer-events-none" style="background-image:linear-gradient(rgba(13,27,62,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(13,27,62,0.04) 1px,transparent 1px);background-size:72px 72px;"></div>
+      <div class="absolute inset-0 pointer-events-none" style="background-image:linear-gradient(rgba(10,12,18,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,12,18,0.05) 1px,transparent 1px);background-size:72px 72px;"></div>
 
-      <div class="max-w-[1480px] mx-auto px-8 md:px-16 relative z-10">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16 relative z-10">
 
         <!-- Top meta row -->
-        <div class="flex items-center justify-between mb-14 rev-up">
-          <span class="label-tag">Branding &amp; Creative Identity</span>
-          <span class="mono text-[0.6rem] text-[var(--fog)] tracking-widest">VBT-BD-2025</span>
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-10 md:mb-14 rev-up">
+          <span class="label-tag label-tag-sienna">01 // Branding &amp; Creative Identity</span>
+          <span class="mono text-[0.7rem] font-bold text-[#475569] tracking-widest shrink-0 whitespace-nowrap">VBT-BD-2026</span>
         </div>
 
         <!-- HERO GRID -->
@@ -336,17 +495,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
           <!-- LEFT — Typography -->
           <div class="lg:col-span-7">
-            <h1 class="serif leading-[0.92] text-[var(--ink)] rev-up" style="font-size:clamp(2.5rem,4.5vw,4.5rem);">Branding Services: Where Beautiful Brands Find Their<br><em class="text-[var(--sienna)]">Unforgettable Beginning</em></h1>
-            <div class="mt-10 flex items-start gap-8 rev-up">
+            <h1 class="serif leading-[0.95] text-[#0A0C12] rev-up" style="font-size:clamp(2.5rem,4.5vw,4.5rem);">Branding Services: Where Strong Brands Find Their <br><em class="text-[#C82B11]">Unforgettable Identity</em></h1>
+            <div class="mt-10 flex items-start gap-6 sm:gap-8 rev-up">
               <span class="accent-line mt-2 flex-shrink-0"></span>
-              <p class="text-[var(--charcoal)] text-lg leading-relaxed max-w-xl" style="opacity:0.75">For startups, growing businesses, and established brands, we shape brand strategy, breathe life into visual identity, give every word a voice through brand messaging, extend your presence through digital branding, leave lasting impressions in print, spark meaningful moments through brand activation, and guide thoughtful rebranding that keeps your brand evolving.</p>
+              <p class="text-[#334155] text-lg leading-relaxed max-w-xl">For startups, growing businesses, and established brands, we shape brand strategy, breathe life into visual identity, give every word a voice through brand messaging, extend your presence through digital branding, leave lasting impressions in print, spark meaningful moments through brand activation, and guide thoughtful rebranding that keeps your brand evolving.</p>
             </div>
             <div class="flex flex-wrap gap-4 mt-10 rev-up">
-              <a href="../contact.html" class="btn-primary" id="hero-cta">
+              <a href="/contact#consultation" class="btn-primary" id="hero-cta">
                 <span>Craft My Brand</span>
-                <i class="fas fa-arrow-right arr"></i>
+                <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
               </a>
-              <a href="../contact.html" class="btn-ghost">
+              <a href="/contact" class="btn-ghost">
                 <span>Schedule Free Brand Consultation</span>
               </a>
             </div>
@@ -356,73 +515,73 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="lg:col-span-5 relative rev-right" style="min-height:520px; padding-bottom: 40px;">
 
             <!-- Rotated side label -->
-            <div class="reg-label absolute left-0 top-1/2 -translate-y-1/2" style="left:-24px">Editorial Creative · Vybtek Studio</div>
+            <div class="reg-label hidden sm:block whitespace-nowrap absolute top-6" style="left:-26px">Editorial Creative · Vybtek Studio</div>
 
             <!-- BG ruled card -->
-            <div class="absolute inset-6 ruled opacity-40 border border-[rgba(13,27,62,0.08)]"></div>
+            <div class="absolute inset-6 ruled opacity-60 border border-[#0A0C12]/15 bg-white/40"></div>
 
             <!-- Main workspace image -->
             <div class="collage-img" style="top:0;right:0;width:75%;transform:rotate(1.5deg);z-index:2">
-              <img src="../images/creative_workspace.png" alt="Creative design studio" class="w-full object-cover" style="height:280px;filter:contrast(1.05) saturate(0.85);">
+              <img width="1024" height="1024" src="/images/creative_workspace.webp" alt="Creative design studio" class="w-full object-cover" style="height:280px;filter:contrast(1.05) saturate(0.85);">
             </div>
 
             <!-- Editorial collage layered below -->
-            <div class="collage-img" style="bottom:30px;left:0;width:62%;transform:rotate(-2deg);z-index:3;background:var(--white);padding:8px">
-              <img src="../images/editorial_collage.png" alt="Editorial brand design" class="w-full object-cover" style="height:200px;filter:contrast(1.1) saturate(0.75);">
-              <div class="mono text-[0.55rem] text-[var(--fog)] tracking-widest mt-2 px-1">Brand Collateral Study — 2025</div>
+            <div class="collage-img" style="bottom:30px;left:0;width:62%;transform:rotate(-2deg);z-index:3;background:#FFFFFF;padding:8px">
+              <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/editorial_collage.webp" alt="Editorial brand design" class="w-full object-cover" style="height:200px;filter:contrast(1.1) saturate(0.75);">
+              <div class="mono text-[0.65rem] font-bold text-[#334155] tracking-wider mt-2 px-1">Brand Collateral Study — 2026</div>
             </div>
 
             <!-- Stamp overlay -->
-            <div class="absolute bottom-8 right-4 z-5 stamp stamp-sienna" style="z-index:5">
+            <div class="absolute bottom-8 right-4 z-5 stamp stamp-sienna bg-[#FAF8F5]/95" style="z-index:5">
               Brand Authority
             </div>
 
             <!-- Registration marks (print design nod) -->
-            <div class="absolute top-2 right-2 w-5 h-5 z-10 opacity-20">
-              <div class="absolute top-1/2 left-0 right-0 h-[1px] bg-[var(--sienna)]"></div>
-              <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[var(--sienna)]"></div>
-              <div class="absolute inset-1 rounded-full border border-[var(--sienna)]"></div>
+            <div class="absolute top-2 right-2 w-5 h-5 z-10 opacity-45">
+              <div class="absolute top-1/2 left-0 right-0 h-[1px] bg-[#C82B11]"></div>
+              <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[#C82B11]"></div>
+              <div class="absolute inset-1 rounded-full border border-[#C82B11]"></div>
             </div>
-            <div class="absolute bottom-40 left-2 w-5 h-5 z-10 opacity-20">
-              <div class="absolute top-1/2 left-0 right-0 h-[1px] bg-[var(--ink)]"></div>
-              <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[var(--ink)]"></div>
-              <div class="absolute inset-1 rounded-full border border-[var(--ink)]"></div>
+            <div class="absolute bottom-40 left-2 w-5 h-5 z-10 opacity-45">
+              <div class="absolute top-1/2 left-0 right-0 h-[1px] bg-[#0A0C12]"></div>
+              <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[#0A0C12]"></div>
+              <div class="absolute inset-1 rounded-full border border-[#0A0C12]"></div>
             </div>
           </div>
         </div>
       </div>
 
       <!-- TICKER -->
-      <div class="mt-20 border-t border-b border-[rgba(13,27,62,0.12)] py-3 mq-wrap overflow-hidden" style="background:var(--parchment)">
+      <div class="mt-20 border-t border-b border-[#0A0C12]/15 py-3.5 mq-wrap overflow-hidden" style="background:var(--parchment)">
         <div class="mq-track">
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">VISUAL IDENTITY</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">BRAND SYSTEMS</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">GEO AUTHORITY</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">CINEMATIC MEDIA</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">AEO SEARCH</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">LOGO DESIGN</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">REBRANDING</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">VISUAL IDENTITY</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">BRAND SYSTEMS</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">GEO AUTHORITY</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">CINEMATIC MEDIA</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">AEO SEARCH</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">LOGO DESIGN</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
-          <span class="mono text-[0.65rem] tracking-[0.2em] text-[var(--fog)] px-8">REBRANDING</span>
-          <span class="text-[var(--sienna)] px-4">◆</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">VISUAL IDENTITY</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">BRAND SYSTEMS</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">GEO AUTHORITY</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">CINEMATIC MEDIA</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">AEO SEARCH</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">LOGO DESIGN</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">REBRANDING</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">VISUAL IDENTITY</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">BRAND SYSTEMS</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">GEO AUTHORITY</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">CINEMATIC MEDIA</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">AEO SEARCH</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">LOGO DESIGN</span>
+          <span class="text-[#C82B11] px-4">&#9670;</span>
+          <span class="mono text-[0.7rem] font-bold tracking-[0.2em] text-[#0A0C12] px-8">REBRANDING</span>
+          <span class="text-[#2563EB] px-4">&#9670;</span>
         </div>
       </div>
     </section>
@@ -431,36 +590,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ═══════════════════════════════════════════
          02. IMPACT STATS
     ═══════════════════════════════════════════ -->
-    <section class="s-white py-20 border-b border-[rgba(13,27,62,0.08)]">
-  <div class="max-w-[1480px] mx-auto px-8 md:px-16">
+    <section class="s-white py-20 border-b border-[#0A0C12]/10">
+  <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16">
     <div class="mb-12 rev-up text-center">
-      <span class="label-tag mb-4 inline-block">Our Edge</span>
-      <h2 class="serif text-[var(--ink)] leading-[1.0]" style="font-size:clamp(2.5rem,4vw,3.5rem)">Why Choose Us</h2>
+      <span class="label-tag label-tag-sienna mb-4 inline-block">02 // Our Edge</span>
+      <h2 class="serif text-[#0A0C12] leading-[1.0]" style="font-size:clamp(2.5rem,4vw,3.5rem)">Why Choose Us</h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
       <div class="ed-card p-8 rev-up">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Affordable</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Premium branding solutions that fit your budget.</p>
+        <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-2">01 / ACCESSIBLE</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Affordable</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Premium branding solutions that fit your budget.</p>
       </div>
-      <div class="ed-card p-8 rev-up" style="border-top: 3px solid var(--sienna)">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Creative</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Distinctive brand identities designed to stand out.</p>
-      </div>
-      <div class="ed-card p-8 rev-up">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Memorable</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Brands that leave a lasting impression.</p>
+      <div class="ed-card p-8 rev-up" style="border-top: 3px solid var(--coral)">
+        <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest mb-2">02 / ORIGINAL</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Creative</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Distinctive brand identities designed to stand out.</p>
       </div>
       <div class="ed-card p-8 rev-up">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Strategic</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Every design is built around your business goals.</p>
+        <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-2">03 / ENDURING</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Memorable</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Brands that leave a lasting impression.</p>
       </div>
       <div class="ed-card p-8 rev-up">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Custom</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Unique identities crafted exclusively for your brand.</p>
+        <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest mb-2">04 / PURPOSEFUL</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Strategic</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Every design is built around your business goals.</p>
       </div>
       <div class="ed-card p-8 rev-up">
-        <h3 class="serif text-2xl text-[var(--ink)] mb-3">Growth Focused</h3>
-        <p class="text-sm text-[var(--charcoal)] opacity-75">Branding that builds trust and attracts customers.</p>
+        <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-2">05 / TAILORED</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Custom</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Unique identities crafted exclusively for your brand.</p>
+      </div>
+      <div class="ed-card p-8 rev-up">
+        <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest mb-2">06 / COMMERCIAL</div>
+        <h3 class="serif text-2xl text-[#0A0C12] mb-3">Growth Focused</h3>
+        <p class="text-sm text-[#334155] leading-relaxed">Branding that builds trust and attracts customers.</p>
       </div>
     </div>
   </div>
@@ -470,22 +635,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ═══════════════════════════════════════════
          03. SERVICES — EDITORIAL GRID
     ═══════════════════════════════════════════ -->
-    <section id="services" class="s-cream py-32 relative overflow-hidden">
+    <section id="services" class="s-cream py-28 md:py-32 relative overflow-hidden">
       <!-- Risograph texture overlay -->
-      <div class="absolute inset-0 pointer-events-none opacity-[0.035]" style="background:url('../images/riso_texture.png') center/cover"></div>
+      <div class="absolute inset-0 pointer-events-none opacity-[0.04]" style="background:url('/images/riso_texture.webp') center/cover"></div>
 
-      <div class="max-w-[1480px] mx-auto px-8 md:px-16">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16 relative z-10">
 
         <!-- Header -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-20">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16 md:mb-20">
           <div class="md:col-span-5 rev-up">
-            <span class="label-tag mb-6 block">What We Build</span>
-            <h2 class="serif text-[var(--ink)] leading-[1.0]" style="font-size:clamp(2.8rem,5vw,4.5rem)">
-              The Creative<br><em class="text-[var(--sienna)]">Arsenal</em>
+            <span class="label-tag label-tag-sienna mb-6 block">03 // What We Build</span>
+            <h2 class="serif text-[#0A0C12] leading-[1.0]" style="font-size:clamp(2.8rem,5vw,4.5rem)">
+              The Creative<br><em class="text-[#C82B11]">Arsenal</em>
             </h2>
           </div>
           <div class="md:col-span-7 flex items-end rev-right">
-            <p class="text-[var(--charcoal)] leading-relaxed" style="opacity:0.65;max-width:480px">
+            <p class="text-[#334155] leading-relaxed" style="max-width:500px">
               Every service we offer is a precision instrument in your brand's war chest. Not templates. Not shortcuts. Deliberate, obsessive creative work built to compound over time.
             </p>
           </div>
@@ -498,26 +663,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="md:col-span-7 ed-card rev-up" style="transform:rotate(-0.4deg)">
             <div class="grid grid-cols-1 md:grid-cols-2 h-full">
               <div class="relative overflow-hidden" style="min-height:280px">
-                <img src="../images/letterpress.png" alt="Brand Strategy" class="w-full h-full object-cover" style="filter:contrast(1.1) saturate(0.7)">
-                <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(13,27,62,0.3),transparent 60%)"></div>
+                <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/letterpress.webp" alt="Brand Strategy" class="w-full h-full object-cover" style="filter:contrast(1.1) saturate(0.7)">
+                <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(10,12,18,0.45),transparent 60%)"></div>
                 <div class="absolute top-5 left-5">
-                  <span class="stamp stamp-sienna" style="background:var(--white);padding:0.3rem 0.7rem">Foundation</span>
+                  <span class="stamp stamp-sienna bg-white" style="padding:0.35rem 0.75rem">Foundation</span>
                 </div>
               </div>
               <div class="p-6 md:p-8 flex flex-col justify-between ruled">
                 <div>
-                  <div class="mono text-[0.6rem] text-[var(--fog)] tracking-widest mb-4">01 / Brand Strategy &amp; Foundation</div>
-                  <h3 class="serif text-[2rem] text-[var(--ink)] leading-tight mb-4">Brand Strategy and Foundation</h3>
-                  <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We define your positioning, map brand architecture, and study your audience and competitors in detail, then distill it all into clear brand guidelines so every future decision has solid ground to stand on.</p>
+                  <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-4">01 / Brand Strategy &amp; Foundation</div>
+                  <h3 class="serif text-[2rem] text-[#0A0C12] leading-tight mb-4">Brand Strategy and Foundation</h3>
+                  <p class="text-sm text-[#334155] leading-relaxed">We define your positioning, map brand architecture, and study your audience and competitors in detail, then distill it all into clear brand guidelines so every future decision has solid ground to stand on.</p>
                 </div>
-                <div class="mt-6 pt-4 border-t border-[rgba(13,27,62,0.08)]">
-                  <ul class="text-[11px] text-[var(--fog)] uppercase tracking-wider space-y-1 font-mono">
+                <div class="mt-6 pt-4 border-t border-[#0A0C12]/10 flex flex-col gap-4">
+                  <ul class="text-[11px] text-[#334155] font-bold uppercase tracking-wider space-y-1.5 font-mono">
                     <li>Brand positioning strategy</li>
                     <li>Brand Architecture</li>
                     <li>Target Audience Research</li>
                     <li>Competitive Analysis</li>
                     <li>Brand Guidelines</li>
                   </ul>
+                  <a href="/services/branding/brand-strategy" class="mono text-[0.72rem] font-bold uppercase tracking-wider text-[#2563EB] hover:text-[#C82B11] inline-flex items-center gap-2 min-h-[44px]">
+                    <span>Explore Brand Strategy</span> <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
+                  </a>
                 </div>
               </div>
             </div>
@@ -526,11 +694,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <!-- 02 Brand Identity Design -->
           <div class="md:col-span-5 ed-card p-6 md:p-8 flex flex-col justify-between rev-up" style="transform:rotate(0.5deg)">
             <div>
-              <div class="mono text-[0.6rem] text-[var(--fog)] tracking-widest mb-5">02 / Visual Identity</div>
-              <h3 class="serif text-[2rem] text-[var(--ink)] leading-tight mb-4">Visual Identity and Design</h3>
-              <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We craft your identity from the ground up: logo, typography, color palette, iconography and illustration, bound together in visual guides so your brand looks like one voice, not a hundred disconnected choices.</p>
-              <div class="mt-4 pt-4 border-t border-[rgba(13,27,62,0.08)]">
-                <ul class="text-[11px] text-[var(--fog)] uppercase tracking-wider space-y-1 font-mono">
+              <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest mb-5">02 / Visual Identity</div>
+              <h3 class="serif text-[2rem] text-[#0A0C12] leading-tight mb-4">Visual Identity and Design</h3>
+              <p class="text-sm text-[#334155] leading-relaxed">We craft your identity from the ground up: logo, typography, color palette, iconography and illustration, bound together in visual guides so your brand looks like one voice, not a hundred disconnected choices.</p>
+              <div class="mt-5 pt-4 border-t border-[#0A0C12]/10">
+                <ul class="text-[11px] text-[#334155] font-bold uppercase tracking-wider space-y-1.5 font-mono">
                   <li>Logo Design</li>
                   <li>Typography &amp; Color Systems</li>
                   <li>Visual Design Guides</li>
@@ -538,87 +706,107 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </ul>
               </div>
             </div>
+            <div class="mt-5">
+              <a href="/services/branding/visual-identity" class="mono text-[0.72rem] font-bold uppercase tracking-wider text-[#C82B11] hover:text-[#2563EB] inline-flex items-center gap-2 min-h-[44px]">
+                <span>Explore Visual Identity</span> <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
+              </a>
+            </div>
           </div>
 
           <!-- 03 Brand Messaging & Voice -->
           <div class="md:col-span-5 ed-card rev-up" style="transform:rotate(-0.6deg)">
             <div class="relative overflow-hidden" style="height:200px">
-              <img src="../images/ink_brushwork.png" alt="Brand Messaging" class="w-full h-full object-cover" style="filter:contrast(1.15) saturate(0.6)">
-              <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(13,27,62,0.6),transparent 50%)"></div>
+              <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/ink_brushwork.webp" alt="Brand Messaging" class="w-full h-full object-cover" style="filter:contrast(1.15) saturate(0.6)">
+              <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(10,12,18,0.82),transparent 60%)"></div>
               <div class="absolute bottom-4 left-5">
-                <span class="mono text-[0.55rem] text-[var(--cream)] tracking-widest opacity-70">03 / Communication</span>
+                <span class="mono text-[0.68rem] font-bold text-[#FAF8F5] tracking-widest">03 / Communication</span>
               </div>
             </div>
             <div class="p-6 md:p-8">
-              <h3 class="serif text-[1.9rem] text-[var(--ink)] leading-tight mb-3">Brand Messaging and Voice</h3>
-              <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We name it, give it tone and personality, write taglines that stick, and build a messaging framework so every headline, caption and email sounds like the same brand speaking, wherever it shows up.</p>
+              <h3 class="serif text-[1.9rem] text-[#0A0C12] leading-tight mb-3">Brand Messaging and Voice</h3>
+              <p class="text-sm text-[#334155] leading-relaxed">We name it, give it tone and personality, write taglines that stick, and build a messaging framework so every headline, caption and email sounds like the same brand speaking, wherever it shows up.</p>
               <ul class="mt-5 space-y-2">
-                <li class="flex items-center gap-3 mono text-[0.62rem] text-[var(--fog)] tracking-wider">
-                  <span class="w-1 h-1 rounded-full bg-[var(--sienna)] flex-shrink-0"></span> Brand Naming &amp; Voice
+                <li class="flex items-center gap-3 mono text-[0.7rem] font-bold text-[#334155] tracking-wider">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#C82B11] flex-shrink-0"></span> Brand Naming &amp; Voice
                 </li>
-                <li class="flex items-center gap-3 mono text-[0.62rem] text-[var(--fog)] tracking-wider">
-                  <span class="w-1 h-1 rounded-full bg-[var(--sienna)] flex-shrink-0"></span> Taglines &amp; Copywriting
+                <li class="flex items-center gap-3 mono text-[0.7rem] font-bold text-[#334155] tracking-wider">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#2563EB] flex-shrink-0"></span> Taglines &amp; Copywriting
                 </li>
               </ul>
             </div>
           </div>
 
           <!-- 04 Digital Branding -->
-          <div class="md:col-span-7 rev-up p-6 md:p-10" style="background:var(--forest);color:var(--cream);transform:rotate(0.3deg);box-shadow:3px 5px 20px rgba(13,27,62,0.18)">
-            <div class="mono text-[0.6rem] tracking-widest mb-5" style="color:rgba(244,247,250,0.4)">04 / Digital Presence</div>
-            <h3 class="serif text-[2rem] leading-tight mb-4" style="color:var(--cream)">Digital Branding</h3>
-            <p class="text-sm leading-relaxed mb-6" style="color:rgba(244,247,250,0.6)">We carry your identity into website design and UI/UX, shape how it looks across social platforms, and style your email and digital marketing so the brand feels consistent from first click to last scroll.</p>
-            <div class="grid grid-cols-2 gap-4 border-t border-[rgba(244,247,250,0.1)] pt-6 mt-4">
-               <div>
-                  <h4 class="font-bold mb-2" style="color:var(--sienna)">Website Branding</h4>
-                  <p class="text-xs" style="color:rgba(244,247,250,0.55)">Brand-focused website design, conversion layouts, content structure planning.</p>
-               </div>
-               <div>
-                  <h4 class="font-bold mb-2" style="color:var(--sienna)">UI/UX Design</h4>
-                  <p class="text-xs" style="color:rgba(244,247,250,0.55)">Product interface design, user experience strategy, SaaS design systems.</p>
-               </div>
+          <div class="md:col-span-7 rev-up p-6 md:p-10 bg-[#0A0C12] text-[#FAF8F5] border border-white/15 flex flex-col justify-between" style="transform:rotate(0.3deg);box-shadow:4px 6px 24px rgba(10,12,18,0.22)">
+            <div>
+              <div class="mono text-[0.68rem] font-bold tracking-widest mb-5 text-[#00D2FF]">04 / Digital Presence</div>
+              <h3 class="serif text-[2rem] leading-tight mb-4 text-white">Digital Branding</h3>
+              <p class="text-sm leading-relaxed mb-6 text-slate-300">We carry your identity into website design and UI/UX, shape how it looks across social platforms, and style your email and digital marketing so the brand feels consistent from first click to last scroll.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 border-t border-white/15 pt-6 mt-4">
+                 <div>
+                    <h4 class="font-bold mb-2 text-[#FF4D2E]">Website Branding</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Brand-focused website design, conversion layouts, content structure planning.</p>
+                 </div>
+                 <div>
+                    <h4 class="font-bold mb-2 text-[#00D2FF]">UI/UX Design</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">Product interface design, user experience strategy, SaaS design systems.</p>
+                 </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10">
+              <a href="/services/branding/digital-branding" class="mono text-[0.72rem] font-bold uppercase tracking-wider text-[#FF4D2E] hover:text-[#00D2FF] inline-flex items-center gap-2 min-h-[44px]">
+                <span>Explore Digital Branding</span> <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
 
           <!-- 05 Print & Brand Collateral -->
           <div class="md:col-span-4 ed-card p-6 md:p-8 flex flex-col justify-between rev-up" style="transform:rotate(0.4deg)">
             <div>
-              <div class="mono text-[0.6rem] text-[var(--fog)] tracking-widest mb-5">05 / Physical Assets</div>
-              <h3 class="serif text-[1.6rem] text-[var(--ink)] leading-tight mb-4">Print and Collateral</h3>
-              <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We design packaging and labels, business cards, letterheads and stationery, merchandise, event and booth branding, plus brochures, pitch decks and reports, so your brand holds its shape on paper as well as screen.</p>
+              <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-5">05 / Physical Assets</div>
+              <h3 class="serif text-[1.6rem] text-[#0A0C12] leading-tight mb-4">Print and Collateral</h3>
+              <p class="text-sm text-[#334155] leading-relaxed">We design packaging and labels, business cards, letterheads and stationery, merchandise, event and booth branding, plus brochures, pitch decks and reports, so your brand holds its shape on paper as well as screen.</p>
             </div>
-            <div class="mt-6 pt-5 border-t border-[rgba(13,27,62,0.08)]">
-              <div class="stamp stamp-forest" style="font-size:0.6rem">Print &amp; Design</div>
+            <div class="mt-6 pt-5 border-t border-[#0A0C12]/10 flex items-center justify-between gap-2">
+              <div class="stamp stamp-forest">Print &amp; Design</div>
+              <a href="/services/branding/creative-design" class="mono text-[0.7rem] font-bold uppercase tracking-wider text-[#2563EB] hover:text-[#C82B11] inline-flex items-center gap-1.5 min-h-[44px]">
+                <span>Collateral</span> <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
 
           <!-- 06 Brand Activation -->
           <div class="md:col-span-4 ed-card rev-up" style="transform:rotate(-0.5deg)">
             <div class="relative overflow-hidden" style="height:140px">
-              <img src="../images/editorial_collage.png" alt="Brand Activation" class="w-full h-full object-cover" style="filter:grayscale(40%) contrast(1.1)">
+              <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/editorial_collage.webp" alt="Brand Activation" class="w-full h-full object-cover" style="filter:grayscale(35%) contrast(1.1)">
             </div>
             <div class="p-6">
-              <div class="mono text-[0.6rem] text-[var(--fog)] tracking-widest mb-4">06 / Launch Strategy</div>
-              <h3 class="serif text-[1.6rem] text-[var(--ink)] leading-tight mb-3">Brand Activation &amp; Campaigns</h3>
-              <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We plan the launch strategy, develop campaign concepts, build social media launch kits, design the advertising, and shape product launch branding so the world meets your brand with a clear, deliberate first impression.</p>
+              <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest mb-4">06 / Launch Strategy</div>
+              <h3 class="serif text-[1.6rem] text-[#0A0C12] leading-tight mb-3">Brand Activation &amp; Campaigns</h3>
+              <p class="text-sm text-[#334155] leading-relaxed">We plan the launch strategy, develop campaign concepts, build social media launch kits, design the advertising, and shape product launch branding so the world meets your brand with a clear, deliberate first impression.</p>
             </div>
           </div>
           
           <!-- 07 Rebranding Services -->
           <div class="md:col-span-4 ed-card p-6 md:p-8 flex flex-col justify-between rev-up" style="transform:rotate(0.6deg)">
             <div>
-              <div class="mono text-[0.6rem] text-[var(--fog)] tracking-widest mb-5">07 / Evolution</div>
-              <h3 class="serif text-[1.6rem] text-[var(--ink)] leading-tight mb-4">Rebranding</h3>
-              <p class="text-sm text-[var(--charcoal)] leading-relaxed" style="opacity:0.7">We audit what exists, reposition where it's lost relevance, and lead full rebrands including website rebuilds, then handle migration and rollout carefully so the transition feels intentional, not like starting over.</p>
+              <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest mb-5">07 / Evolution</div>
+              <h3 class="serif text-[1.6rem] text-[#0A0C12] leading-tight mb-4">Rebranding</h3>
+              <p class="text-sm text-[#334155] leading-relaxed">We audit what exists, reposition where it's lost relevance, and lead full rebrands including website rebuilds, then handle migration and rollout carefully so the transition feels intentional, not like starting over.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-[#0A0C12]/10">
+              <a href="/services/branding/rebranding" class="mono text-[0.72rem] font-bold uppercase tracking-wider text-[#C82B11] hover:text-[#2563EB] inline-flex items-center gap-2 min-h-[44px]">
+                <span>Explore Rebranding</span> <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
 
         </div>
         
   <div class="text-center mt-16 rev-up">
-    <a href="../contact.html" class="btn-primary">
+    <a href="/contact#consultation" class="btn-primary">
       <span>Craft My Brand</span>
-      <i class="fas fa-arrow-right arr"></i>
+      <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
     </a>
   </div>
 </div>
@@ -629,39 +817,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ═══════════════════════════════════════════
          04. MANIFESTO — DARK EDITORIAL
     ═══════════════════════════════════════════ -->
-    <section class="s-dark py-32 relative overflow-hidden">
-      <!-- Ink brushwork bg -->
-      <div class="absolute inset-0 pointer-events-none opacity-[0.07]" style="background:url('../images/ink_brushwork.png') center/cover"></div>
+    <section class="s-dark torn-bottom py-24 md:py-32 relative">
+      <!-- Ink brushwork bg inside clipped wrapper so torn-bottom isn't clipped -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="absolute inset-0 opacity-[0.09]" style="background:url('/images/ink_brushwork.webp') center/cover"></div>
+      </div>
 
-      <div class="max-w-[1480px] mx-auto px-8 md:px-16 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
           <!-- Left: image -->
           <div class="lg:col-span-5 rev-left">
             <div class="relative" style="transform:rotate(-1deg)">
-              <img src="../images/ink_brushwork.png" alt="Brand craft" class="w-full object-cover" style="height:440px;filter:contrast(1.05) brightness(0.85) saturate(0.5)">
+              <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/ink_brushwork.webp" alt="Brand craft" class="w-full object-cover" style="height:440px;filter:contrast(1.05) brightness(0.88) saturate(0.55)">
               <!-- Offset border -->
-              <div class="absolute -bottom-3 -right-3 inset-0 border border-[var(--sienna)] pointer-events-none"></div>
+              <div class="absolute -bottom-3 -right-3 inset-0 border-2 border-[#FF4D2E] pointer-events-none"></div>
             </div>
           </div>
 
           <!-- Right: Quote + copy -->
           <div class="lg:col-span-7 rev-right">
-            <span class="label-tag" style="border-color:rgba(244,247,250,0.2);color:rgba(244,247,250,0.4)">Who It's For</span>
+            <span class="label-tag" style="border-color:rgba(0,210,255,0.45);color:#00D2FF;background:rgba(0,210,255,0.08)">04 // Who It's For</span>
 
-            <blockquote class="serif mt-8 leading-[1.1]" style="font-size:clamp(2rem,4.5vw,3.8rem);color:var(--cream)">Built for visionaries,<br><em style="color:var(--sienna)">crafted for scale.</em></blockquote>
+            <blockquote class="serif mt-8 leading-[1.08]" style="font-size:clamp(2rem,4.5vw,3.8rem);color:#FAF8F5">Built for visionaries,<br><em style="color:#FF4D2E">crafted for scale.</em></blockquote>
 
-            <div class="divider-art mt-10 mb-10" style="background:linear-gradient(90deg,transparent,rgba(244,247,250,0.12) 30%,rgba(244,247,250,0.12) 70%,transparent)"></div>
+            <div class="divider-art mt-8 mb-8" style="background:linear-gradient(90deg,transparent,rgba(250,248,245,0.22) 30%,rgba(250,248,245,0.22) 70%,transparent)"></div>
 
-            <p class="leading-relaxed" style="color:rgba(244,247,250,0.55);max-width:480px;font-size:0.95rem">Whether you are a disruptive startup looking to make an explosive entry, a growing SME defining your professional stance, or an established enterprise navigating a strategic rebrand — our solutions are tailored to your stage of growth.</p>
+            <p class="leading-relaxed text-slate-300" style="max-width:520px;font-size:1rem">Whether you are a disruptive startup looking to make an explosive entry, a growing SME defining your professional stance, or an established enterprise navigating a strategic rebrand — our solutions are tailored to your stage of growth.</p>
 
             <!-- Stats row -->
-            
+            <div class="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-white/15 max-w-lg">
+              <div>
+                <div class="stat-num" data-count="500">500+</div>
+                <div class="mono text-[0.65rem] text-slate-300 tracking-widest uppercase mt-2">Brand Builds</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl sm:text-4xl font-extrabold text-[#FF4D2E]">3–6 Wks</div>
+                <div class="mono text-[0.65rem] text-slate-300 tracking-widest uppercase mt-2">Identity Sprint</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl sm:text-4xl font-extrabold text-[#00D2FF]">100%</div>
+                <div class="mono text-[0.65rem] text-slate-300 tracking-widest uppercase mt-2">Full IP Rights</div>
+              </div>
+            </div>
           
-  <div class="mt-12 rev-up">
-    <a href="../contact.html" class="btn-primary" style="background:var(--sienna);border-color:var(--sienna);box-shadow:3px 3px 0 var(--cream);color:var(--cream)">
+  <div class="mt-10 rev-up">
+    <a href="/contact#consultation" class="btn-cream">
       <span>Book a Free Product Demo</span>
-      <i class="fas fa-arrow-right arr"></i>
+      <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
     </a>
   </div>
 </div>
@@ -673,78 +876,169 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ═══════════════════════════════════════════
          05. THE PROCESS
     ═══════════════════════════════════════════ -->
-    
+    <section class="s-parch py-28 md:py-32 relative overflow-hidden">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-14 rev-up">
+          <div class="md:col-span-6">
+            <span class="label-tag label-tag-sienna mb-5 block">05 // Studio Workflow</span>
+            <h2 class="serif text-[#0A0C12] leading-[1.0]" style="font-size:clamp(2.5rem,4.5vw,4rem)">From Blank Sheet<br>to <em class="text-[#C82B11]">Category Authority</em></h2>
+          </div>
+          <div class="md:col-span-6 flex items-end">
+            <p class="text-[#334155] text-base leading-relaxed max-w-lg">Every identity passes through four disciplined gates—bridging buyer psychology, letterpress craft, and live front-end token systems without agency bloat.</p>
+          </div>
+        </div>
+
+        <div class="bg-[#FAF8F5] border border-[#0A0C12]/15 px-4 sm:px-8 shadow-sm">
+          <div class="process-row rev-up">
+            <div class="proc-num">01</div>
+            <div>
+              <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest uppercase mb-1">Week 01 // Discovery</div>
+              <h3 class="serif text-2xl text-[#0A0C12]">Audit &amp; Competitive Teardown</h3>
+            </div>
+            <p class="proc-sub text-sm text-[#334155] leading-relaxed">Founder interviews, ICP positioning gaps, competitor visual matrix, and brand equity scoring.</p>
+            <div class="proc-arrow text-right text-[#C82B11]"><i class="fas fa-arrow-right arr" aria-hidden="true"></i></div>
+          </div>
+
+          <div class="process-row rev-up">
+            <div class="proc-num">02</div>
+            <div>
+              <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest uppercase mb-1">Week 02 // Architecture</div>
+              <h3 class="serif text-2xl text-[#0A0C12]">Positioning &amp; Verbal Voice</h3>
+            </div>
+            <p class="proc-sub text-sm text-[#334155] leading-relaxed">Value wedge, naming logic, messaging pillars, tagline hierarchies, and SEO/AEO entity clarity.</p>
+            <div class="proc-arrow text-right text-[#2563EB]"><i class="fas fa-arrow-right arr" aria-hidden="true"></i></div>
+          </div>
+
+          <div class="process-row rev-up">
+            <div class="proc-num">03</div>
+            <div>
+              <div class="mono text-[0.68rem] font-bold text-[#C82B11] tracking-widest uppercase mb-1">Week 03–04 // Visual Craft</div>
+              <h3 class="serif text-2xl text-[#0A0C12]">Logo Suite &amp; Design Grammar</h3>
+            </div>
+            <p class="proc-sub text-sm text-[#334155] leading-relaxed">3 distinct conceptual directions, geometric wordmarks, typography pairings, and WCAG color tokens.</p>
+            <div class="proc-arrow text-right text-[#C82B11]"><i class="fas fa-arrow-right arr" aria-hidden="true"></i></div>
+          </div>
+
+          <div class="process-row rev-up">
+            <div class="proc-num">04</div>
+            <div>
+              <div class="mono text-[0.68rem] font-bold text-[#2563EB] tracking-widest uppercase mb-1">Week 05–06 // Systematize</div>
+              <h3 class="serif text-2xl text-[#0A0C12]">Brand Book &amp; Digital Rollout</h3>
+            </div>
+            <p class="proc-sub text-sm text-[#334155] leading-relaxed">Vector source suite, Figma component kits, print dielines, OpenGraph templates, and web handoff.</p>
+            <div class="proc-arrow text-right text-[#2563EB]"><i class="fas fa-arrow-right arr" aria-hidden="true"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
     <!-- ═══════════════════════════════════════════
          06. BRAND SCANNER
     ═══════════════════════════════════════════ -->
-    
+    <section class="s-dark py-24 md:py-28 relative overflow-hidden border-y border-white/10">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 rev-left">
+            <span class="label-tag mb-6 inline-block" style="border-color:rgba(255,77,46,0.45);color:#FF4D2E;background:rgba(255,77,46,0.10)">06 // Interactive Brand Audit</span>
+            <h2 class="serif text-white leading-[1.02] mb-5" style="font-size:clamp(2.2rem,4vw,3.5rem)">Entity &amp; GEO<br><em class="text-[#FF4D2E]">Readiness Scan</em></h2>
+            <p class="text-slate-300 text-base leading-relaxed mb-6">Preview how Vybtek evaluates brand entity clarity, semantic schema alignment, and generative citation readiness before kicking off a rebrand or visual identity build.</p>
+            <div class="flex flex-wrap gap-2 font-mono text-[11px]">
+              <span class="px-3 py-1.5 border border-white/15 text-slate-200 bg-white/5">Knowledge Graph Check</span>
+              <span class="px-3 py-1.5 border border-white/15 text-[#00D2FF] bg-white/5">Schema Topology</span>
+              <span class="px-3 py-1.5 border border-white/15 text-[#FF4D2E] bg-white/5">GEO Index</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 rev-right">
+            <div class="bg-[#121622] border border-white/15 p-6 sm:p-8 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                <span class="mono text-[11px] font-bold uppercase tracking-widest text-[#00D2FF]">Vybtek Entity Diagnostic // VBT-AUDIT</span>
+                <span class="stamp" style="color:#FF4D2E;border-color:#FF4D2E">Interactive Preview</span>
+              </div>
+
+              <label for="brand-input" class="block mono text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-2">Enter Brand or Company Name</label>
+              <div class="flex flex-col sm:flex-row gap-3">
+                <input id="brand-input" type="text" class="scan-inp flex-1" placeholder="e.g. Tashmeh Eyewear, Manuplast..." />
+                <button type="button" onclick="runScan()" class="btn-cream shrink-0">
+                  <span>Run Entity Scan</span>
+                  <i class="fas fa-bolt arr" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <div id="scan-console" class="hidden mt-6 bg-[#0A0C12] border border-white/15 p-5 max-h-80 overflow-y-auto mono text-xs text-slate-200 space-y-2">
+                <div id="console-out" class="space-y-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
     <!-- ═══════════════════════════════════════════
          07. FAQ
     ═══════════════════════════════════════════ -->
-    <section class="s-white py-28">
-      <div class="max-w-[1480px] mx-auto px-8 md:px-16">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-20">
+    <section class="s-white py-24 md:py-28">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
 
           <div class="lg:col-span-4 rev-left">
-            <span class="label-tag mb-6 block">Questions &amp; Answers</span>
-            <h2 class="serif leading-tight" style="font-size:clamp(2.5rem,4vw,3.8rem);color:var(--ink)">
+            <span class="label-tag label-tag-sienna mb-6 block">07 // Questions &amp; Answers</span>
+            <h2 class="serif leading-tight text-[#0A0C12]" style="font-size:clamp(2.5rem,4vw,3.8rem)">
               Frequently<br>Asked
             </h2>
             <div class="mt-6 w-64 rev-up" style="transform:rotate(0.5deg)">
-              <img src="../images/editorial_collage.png" alt="" class="w-full" style="height:180px;object-fit:cover;filter:saturate(0.65) contrast(1.1)">
+              <img loading="lazy" decoding="async" width="1024" height="1024" src="/images/editorial_collage.webp" alt="Editorial brand collateral specimen" class="w-full" style="height:180px;object-fit:cover;filter:saturate(0.7) contrast(1.08)">
             </div>
           </div>
 
           <div class="lg:col-span-8 rev-right">
-            <div class="border-t border-[rgba(13,27,62,0.1)]">
+            <div class="border-t border-[#0A0C12]/15">
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>How long does a full branding project take?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">A complete brand identity typically takes 3-6 weeks, depending on scope and how many rounds of feedback are needed.</div>
     </div>
   
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>What's included in a brand identity package?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">A full package typically includes logo design, color palette, typography, brand guidelines, and core visual assets, giving you everything needed to apply your brand consistently.</div>
     </div>
   
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>Do you offer just a logo, or does branding include more?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">We offer both. You can start with a standalone logo or go further with a full identity system covering guidelines, messaging and visual assets.</div>
     </div>
   
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>Can you rebrand an existing business without losing our current customers?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">Yes, we approach rebranding strategically, easing the transition through phased rollout so your existing audience stays connected to the brand they already trust.</div>
     </div>
   
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>Do we own full rights to the final designs?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">Yes, once the project is completed and delivered, full ownership and usage rights transfer to you.</div>
     </div>
   
     <div class="faq-row">
-      <button class="faq-btn" onclick="toggleFaq(this)">
+      <button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(this)">
         <span>How many logo concepts or revisions are included?</span>
-        <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        <div class="faq-toggle"><i class="fas fa-plus" aria-hidden="true"></i></div>
       </button>
       <div class="faq-ans">Each package includes 3 initial concepts and 2 rounds of revisions, with additional rounds available if needed.</div>
     </div>
@@ -758,39 +1052,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- ═══════════════════════════════════════════
          08. FINAL CTA
     ═══════════════════════════════════════════ -->
-    <section class="s-cream py-32 relative overflow-hidden">
+    <section class="s-cream py-28 md:py-32 relative overflow-hidden border-t border-[#0A0C12]/10">
       <!-- Riso texture -->
-      <div class="absolute inset-0 pointer-events-none opacity-[0.04]" style="background:url('../images/riso_texture.png') center/cover"></div>
+      <div class="absolute inset-0 pointer-events-none opacity-[0.04]" style="background:url('/images/riso_texture.webp') center/cover"></div>
 
       <!-- Faint grid -->
-      <div class="absolute inset-0 pointer-events-none" style="background-image:linear-gradient(rgba(13,27,62,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(13,27,62,0.05) 1px,transparent 1px);background-size:60px 60px;"></div>
+      <div class="absolute inset-0 pointer-events-none" style="background-image:linear-gradient(rgba(10,12,18,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,12,18,0.05) 1px,transparent 1px);background-size:60px 60px;"></div>
 
-      <div class="max-w-[1480px] mx-auto px-8 md:px-16 relative z-10">
+      <div class="max-w-[1480px] mx-auto px-6 sm:px-8 md:px-16 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
 
           <div class="lg:col-span-7 rev-up">
-            <span class="label-tag mb-8 block">Let's Talk</span>
-            <h2 class="serif leading-[0.95]" style="font-size:clamp(4rem,10vw,9rem);color:var(--ink)">A memorable brand is<br><em style="color:var(--sienna)">never born by chance.</em></h2>
+            <span class="label-tag label-tag-sienna mb-8 block">08 // Let's Talk</span>
+            <h2 class="serif leading-[0.95] text-[#0A0C12]" style="font-size:clamp(3.2rem,8.5vw,7.5rem)">A memorable brand is<br><em class="text-[#C82B11]">never born by chance.</em></h2>
           </div>
 
           <div class="lg:col-span-5 rev-right">
-            <p class="leading-relaxed mb-8" style="color:var(--charcoal);opacity:0.65;font-size:1rem">Let's create an identity that speaks with purpose and stays in every heart.</p>
+            <p class="leading-relaxed mb-8 text-[#334155]" style="font-size:1.05rem">Let's create an identity that speaks with purpose and stays in every heart.</p>
             <div class="flex flex-col sm:flex-row gap-4 mb-12">
-              <a href="../contact.html" class="btn-primary">
+              <a href="/contact#consultation" class="btn-primary">
                 <span>Craft My Brand</span>
-                <i class="fas fa-arrow-right arr"></i>
+                <i class="fas fa-arrow-right arr" aria-hidden="true"></i>
               </a>
-              
             </div>
 
             <!-- Testimonial -->
-            <div class="p-6 border-l-2 border-[var(--sienna)]" style="background:var(--white)">
-              <p class="text-sm italic leading-relaxed" style="color:var(--charcoal);opacity:0.75">Let's create an identity that speaks with purpose and stays in every heart.</p>
+            <div class="p-6 border-l-4 border-[#C82B11] bg-white shadow-sm">
+              <p class="text-sm italic leading-relaxed text-[#334155]">"Vybtek translated our leadership vision into an authoritative visual system and product story that stood out immediately."</p>
               <div class="mt-4 flex items-center gap-3">
-                <div class="w-8 h-8 rounded-full flex items-center justify-center mono text-[0.65rem] font-bold" style="background:var(--sienna);color:var(--cream)">MC</div>
+                <div class="w-9 h-9 rounded-full flex items-center justify-center mono text-[0.7rem] font-bold bg-[#0A0C12] text-[#FAF8F5]">MC</div>
                 <div>
-                  <div class="mono text-[0.6rem] text-[var(--ink)] font-bold tracking-wider">Marcus Chen</div>
-                  <div class="mono text-[0.55rem] text-[var(--fog)] tracking-wider">CEO, Catalyst Financial</div>
+                  <div class="mono text-[0.7rem] text-[#0A0C12] font-bold tracking-wider">Marcus Chen</div>
+                  <div class="mono text-[0.65rem] text-[#475569] tracking-wider">CEO, Catalyst Financial</div>
                 </div>
               </div>
             </div>
@@ -798,72 +1091,330 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <!-- Bottom footer-line -->
-        <div class="mt-20 pt-8 border-t border-[rgba(13,27,62,0.1)] flex flex-col md:flex-row justify-between items-start gap-4">
-          <div class="mono text-[0.6rem] text-[var(--fog)] tracking-[0.2em]">VYBTEK CREATIVE STUDIO — UDAIPUR, INDIA</div>
-          <div class="mono text-[0.6rem] text-[var(--fog)] tracking-[0.2em]">BRAND ARCHITECTURE SINCE 2019</div>
-          <div class="stamp stamp-sienna" style="font-size:0.55rem;transform:rotate(-2deg)">Est. 2019</div>
+        <div class="mt-20 pt-8 border-t border-[#0A0C12]/15 flex flex-col md:flex-row justify-between items-start gap-4">
+          <div class="mono text-[0.68rem] font-bold text-[#475569] tracking-[0.2em]">VYBTEK CREATIVE STUDIO — UDAIPUR, INDIA</div>
+          <div class="mono text-[0.68rem] font-bold text-[#475569] tracking-[0.2em]">BRAND ARCHITECTURE SINCE 2019</div>
+          <div class="stamp stamp-sienna" style="font-size:0.6rem;transform:rotate(-2deg)">Est. 2019</div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- VYBTEK AEO & ARCHITECTURE ENRICHMENT -->
+    <section class="py-16 md:py-20 bg-[#FAF8F5] border-t border-[#0A0C12]/10 text-[#0B0F19]" data-vt-enriched="true">
+      <div class="vt-container max-w-5xl mx-auto px-4 space-y-12">
+        <!-- Answer-First Direct Definition -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#0A0C12]/10 shadow-sm space-y-4">
+          <div class="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-widest text-[#C82B11]">
+            <i class="fas fa-bolt" aria-hidden="true"></i> <span>Executive Summary · Branding &amp; Creative Studio</span>
+          </div>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#0A0C12]">How Vybtek Engineers Branding &amp; Creative Identity</h2>
+          <div class="vt-aeo-summary">
+            <p class="text-slate-700 text-base leading-relaxed font-medium">Vybtek's creative studio crafts complete brand identities—positioning strategy, logos, typography, messaging voice, packaging, launch campaigns, and digital design systems—turning fragmented touchpoints into an unmistakable, trust-building authority.</p>
+          </div>
+        </div>
+
+        <!-- Structured Comparison Table -->
+        <div class="space-y-4">
+          <h2 class="font-display text-2xl font-extrabold text-[#0A0C12]">Architecture &amp; Outcome Comparison</h2>
+          <div class="vt-table-wrap shadow-sm">
+            <table class="vt-table">
+              <thead>
+                <tr>
+                  <th>Focus Area</th>
+                  <th>Conventional Approach</th>
+                  <th>Vybtek Production Standard</th>
+                </tr>
+              </thead>
+              <tbody>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">DIY Templates</td>
+                <td>Forgettable logos and generic colors blending into competitors</td>
+                <td class="font-semibold text-[#2563EB]">Clear positioning, visual grammar, and distinctive identity marks</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">Disconnected Collateral</td>
+                <td>Website, pitch decks, and packaging looking unrelated</td>
+                <td class="font-semibold text-[#2563EB]">Unified brand guidelines across print, digital UI, and campaigns</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">Post-Launch Stagnation</td>
+                <td>Static brand books never adapted to AI search or social formats</td>
+                <td class="font-semibold text-[#2563EB]">Digital design systems, OG assets, and AI commercial video kits</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Interactive Frequently Asked Questions -->
+        <div class="space-y-6">
+          <h2 class="font-display text-2xl font-extrabold text-[#0A0C12]">Studio Scope &amp; Deliverables FAQ</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="faq-item !p-6 !rounded-2xl border border-[#0A0C12]/10 bg-white">
+            <button type="button" class="faq-question !text-base md:!text-lg font-extrabold text-[#0A0C12]" aria-expanded="false">
+              <span>Can we engage Vybtek for branding alongside website development?</span>
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer text-sm text-slate-600 leading-relaxed">Yes, pairing strategy, visual identity, and custom web build eliminates handoff loss and compresses launch timelines.</div>
+          </div>
+          <div class="faq-item !p-6 !rounded-2xl border border-[#0A0C12]/10 bg-white">
+            <button type="button" class="faq-question !text-base md:!text-lg font-extrabold text-[#0A0C12]" aria-expanded="false">
+              <span>What does a typical Branding deliverable suite include?</span>
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer text-sm text-slate-600 leading-relaxed">Strategy &amp; voice guide, primary/secondary vector logos, typography &amp; color tokens, brand book, stationery/deck templates, and digital launch kit.</div>
+          </div>
+          <div class="faq-item !p-6 !rounded-2xl border border-[#0A0C12]/10 bg-white">
+            <button type="button" class="faq-question !text-base md:!text-lg font-extrabold text-[#0A0C12]" aria-expanded="false">
+              <span>Do you handle full rebrands without losing SEO equity?</span>
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer text-sm text-slate-600 leading-relaxed">Yes, our rebranding workflow pairs visual evolution with canonical &amp; 301 redirect governance.</div>
+          </div>
+          <div class="faq-item !p-6 !rounded-2xl border border-[#0A0C12]/10 bg-white">
+            <button type="button" class="faq-question !text-base md:!text-lg font-extrabold text-[#0A0C12]" aria-expanded="false">
+              <span>Who are examples of brands Vybtek has built or modernized?</span>
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer text-sm text-slate-600 leading-relaxed">Explore Tashmeh (artisan luxury eyewear), Manuplast (industrial manufacturing), and AddinsEDU (education growth).</div>
+          </div>
+          </div>
+        </div>
+
+        <!-- Related Topic Cluster Links & Action -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#0A0C12]/10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-3">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#475569]">Explore Connected Capabilities</div>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="/services" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-[#0A0C12] text-white text-xs font-bold hover:bg-[#FF4D2E] transition-colors inline-flex items-center gap-2">
+                <i class="fas fa-layer-group text-[10px]" aria-hidden="true"></i> <span>All Services</span>
+              </a>
+          <a href="/services/branding/brand-strategy" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+            <span>Brand Strategy</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+          <a href="/services/branding/visual-identity" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+            <span>Visual Identity</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+          <a href="/services/branding/creative-design" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+            <span>Creative Design</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+          <a href="/services/branding/digital-branding" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+            <span>Digital Branding</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+          <a href="/services/branding/rebranding" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+            <span>Rebranding</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+          <a href="/project-tashmeh" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white border border-[#0A0C12]/15 text-xs font-bold text-[#0A0C12] hover:border-[#2563EB] hover:text-[#2563EB] transition-colors inline-flex items-center gap-2">
+            <span>Tashmeh Case Study</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+          </a>
+            </div>
+          </div>
+          <a href="/contact#consultation" class="px-6 py-3.5 rounded-full bg-[#FF4D2E] text-white text-xs font-extrabold uppercase tracking-wider hover:bg-[#2563EB] transition-colors text-center shrink-0 min-h-[44px] inline-flex items-center justify-center">
+            Start Project Scope
+          </a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer><special-footer></special-footer></footer>
+  <special-footer>
+  <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20">
+      <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15">
+        <div class="text-center md:text-left">
+          <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+          <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search and paid pipeline.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Book Free Strategy Call</a>
+          <a href="/contact#quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Request Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-y-14 gap-x-8 pb-16">
+      <div class="lg:col-span-4 space-y-4">
+        <a href="/" class="inline-block bg-white px-4 py-2 rounded-xl" aria-label="Vybtek Home"><img src="/images/logo.png" alt="Vybtek IT Solutions" width="150" height="29" class="h-7 w-auto object-contain" /></a>
+        <p class="text-slate-300 text-sm leading-relaxed">319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001 · <a href="mailto:support@vybtek.com">support@vybtek.com</a> · <a href="tel:+918000530501">+91 80005 30501</a></p>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-xs">
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Agency</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/projects">Case Studies</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Services</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/services/branding">Branding Studio</a></li>
+            <li><a href="/services/digital-marketing">Marketing &amp; GEO</a></li>
+            <li><a href="/services/ai-development">AI Development</a></li>
+            <li><a href="/services/website-development">Web Design &amp; Dev</a></li>
+            <li><a href="/services/app-development">App Development</a></li>
+            <li><a href="/services/software-development">Custom Software</a></li>
+            <li><a href="/services/ui-ux">UI/UX Systems</a></li>
+            <li><a href="/services/cloud-infrastructure">Cloud DevOps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Products</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/products/erp">VybCore ERP</a></li>
+            <li><a href="/products/crm">Enterprise CRM</a></li>
+            <li><a href="/products/ai-chatbot">AI Chatbots</a></li>
+            <li><a href="/products/ai-transcription">AI Transcription</a></li>
+            <li><a href="https://sargam.vybtek.com" target="_blank" rel="noopener">Sargam (Song Studio)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Industries</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/industries#healthcare">Healthcare</a></li>
+            <li><a href="/industries#education">Education</a></li>
+            <li><a href="/industries#real-estate">Real Estate</a></li>
+            <li><a href="/industries#ecommerce">E-Commerce</a></li>
+            <li><a href="/industries#manufacturing">Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Resources</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/blog">Insights Journal</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/resources">Guides &amp; Playbooks</a></li>
+            <li><a href="/consultation">Consultation</a></li>
+            <li><a href="/sitemap">Site Directory</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 bg-black/30 text-center font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Vybtek IT Solutions. All Rights Reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/legal/privacy">Privacy</a>
+          <a href="/legal/terms">Terms</a>
+          <a href="/legal/refund">Refund Policy</a>
+          <a href="/legal/cookie">Cookie Policy</a>
+          <a href="/legal/disclaimer">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</special-footer>
 
   <script>
-    // ── CURSOR ──
-    const dot = document.getElementById('c-dot');
-    const ring = document.getElementById('c-ring');
-    let mx=0,my=0,rx=0,ry=0;
-    document.addEventListener('mousemove', e=>{ mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
-    (function loop(){ rx+=(mx-rx)*0.13; ry+=(my-ry)*0.13; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
-    document.querySelectorAll('a,button,.ed-card,.process-row').forEach(el=>{
-      el.addEventListener('mouseenter',()=>{ dot.style.transform='translate(-50%,-50%) scale(2.2)'; ring.style.width='60px'; ring.style.height='60px'; ring.style.opacity='0.3'; });
-      el.addEventListener('mouseleave',()=>{ dot.style.transform='translate(-50%,-50%) scale(1)'; ring.style.width='38px'; ring.style.height='38px'; ring.style.opacity='0.45'; });
+    document.addEventListener('DOMContentLoaded', () => {
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isDesktopPointer = window.matchMedia && window.matchMedia('(hover: hover)').matches && window.innerWidth >= 1024;
+
+      // ── CURSOR ──
+      const dot = document.getElementById('c-dot');
+      const ring = document.getElementById('c-ring');
+      if (dot && ring && isDesktopPointer && !prefersReducedMotion) {
+        let mx = 0, my = 0, rx = 0, ry = 0;
+        document.addEventListener('mousemove', (e) => {
+          mx = e.clientX;
+          my = e.clientY;
+          dot.style.left = mx + 'px';
+          dot.style.top = my + 'px';
+        }, { passive: true });
+        (function loop() {
+          rx += (mx - rx) * 0.13;
+          ry += (my - ry) * 0.13;
+          ring.style.left = rx + 'px';
+          ring.style.top = ry + 'px';
+          requestAnimationFrame(loop);
+        })();
+        document.querySelectorAll('a,button,.ed-card,.process-row').forEach((el) => {
+          el.addEventListener('mouseenter', () => {
+            dot.style.transform = 'translate(-50%,-50%) scale(2.2)';
+            ring.style.width = '60px';
+            ring.style.height = '60px';
+            ring.style.opacity = '0.3';
+          });
+          el.addEventListener('mouseleave', () => {
+            dot.style.transform = 'translate(-50%,-50%) scale(1)';
+            ring.style.width = '38px';
+            ring.style.height = '38px';
+            ring.style.opacity = '0.45';
+          });
+        });
+      }
+
+      // ── GSAP SCROLL (Animate below-the-fold only; keep hero & top content immediately visible for LCP) ──
+      const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+      if (hasGsap) {
+        gsap.registerPlugin(ScrollTrigger);
+
+        if (!prefersReducedMotion) {
+          const viewThreshold = window.innerHeight * 0.92;
+          const mkReveal = (sel, fromAxis) => gsap.utils.toArray(sel).forEach((el) => {
+            if (el.getBoundingClientRect().top < viewThreshold) return;
+            gsap.from(el, {
+              opacity: 0,
+              ...fromAxis,
+              duration: 0.8,
+              ease: 'power3.out',
+              clearProps: 'opacity',
+              scrollTrigger: { trigger: el, start: 'top 90%', once: true }
+            });
+          });
+          mkReveal('.rev-up', { y: 28 });
+          mkReveal('.rev-left', { x: -28 });
+          mkReveal('.rev-right', { x: 28 });
+        }
+      }
+
+      // Collage parallax tilt on mousemove (desktop only)
+      if (isDesktopPointer && !prefersReducedMotion) {
+        document.addEventListener('mousemove', (e) => {
+          const px = (e.clientX / window.innerWidth - 0.5) * 10;
+          const py = (e.clientY / window.innerHeight - 0.5) * 7;
+          document.querySelectorAll('.collage-img').forEach((img, i) => {
+            const dir = i % 2 === 0 ? 1 : -1;
+            const base = img.dataset.baseRot || (parseFloat(img.style.transform?.match(/rotate\((-?[\d.]+)/)?.[1]) || 0);
+            img.dataset.baseRot = base;
+            img.style.transform = `rotate(${parseFloat(base) + px * 0.15 * dir}deg) translateY(${py * 0.5}px)`;
+          });
+        }, { passive: true });
+      }
+
+      // Counter
+      function animateCounters() {
+        document.querySelectorAll('[data-count]').forEach((el) => {
+          if (el.dataset.counted === 'true') return;
+          el.dataset.counted = 'true';
+          const t = parseInt(el.dataset.count, 10);
+          if (isNaN(t)) return;
+          if (prefersReducedMotion) {
+            el.textContent = t + '+';
+            return;
+          }
+          let c = 0;
+          const timer = setInterval(() => {
+            c += t / 50;
+            if (c >= t) { c = t; clearInterval(timer); }
+            el.textContent = Math.floor(c) + '+';
+          }, 28);
+        });
+      }
+      const firstStat = document.querySelector('[data-count]');
+      if (firstStat) {
+        if (hasGsap && !prefersReducedMotion) {
+          ScrollTrigger.create({ trigger: firstStat, start: 'top 85%', onEnter: animateCounters, once: true });
+        } else {
+          animateCounters();
+        }
+      }
     });
-
-    // ── LENIS ──
-    const lenis = new Lenis({ lerp: 0.08 });
-    (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
-
-    // ── GSAP SCROLL ──
-    gsap.registerPlugin(ScrollTrigger);
-    const mkReveal = (sel, props) => gsap.utils.toArray(sel).forEach(el=>{
-      gsap.fromTo(el, { opacity:0, ...props.from }, {
-        opacity:1, ...props.to, duration:0.85, ease:'power3.out',
-        scrollTrigger:{ trigger:el, start:'top 90%', toggleActions:'play none none none' }
-      });
-    });
-    mkReveal('.rev-up',    { from:{ y:32  }, to:{ y:0  } });
-    mkReveal('.rev-left',  { from:{ x:-32 }, to:{ x:0  } });
-    mkReveal('.rev-right', { from:{ x:32  }, to:{ x:0  } });
-
-    // Hero stagger
-    window.addEventListener('load',()=>{
-      gsap.fromTo('h1 > *', { opacity:0, y:50 }, { opacity:1, y:0, stagger:0.12, duration:1.1, ease:'power4.out', delay:0.2 });
-    });
-
-    // Collage parallax tilt on mousemove
-    document.addEventListener('mousemove', e=>{
-      const px = (e.clientX/window.innerWidth - 0.5)*10;
-      const py = (e.clientY/window.innerHeight - 0.5)*7;
-      document.querySelectorAll('.collage-img').forEach((img,i)=>{
-        const dir = i%2===0 ? 1 : -1;
-        const base = img.dataset.baseRot || (parseFloat(img.style.transform?.match(/rotate\((-?[\d.]+)/)?.[1])||0);
-        img.dataset.baseRot = base;
-        img.style.transform = `rotate(${parseFloat(base)+px*0.15*dir}deg) translateY(${py*0.5}px)`;
-      });
-    });
-
-    // Counter
-    function animateCounters(){
-      document.querySelectorAll('[data-count]').forEach(el=>{
-        const t=parseInt(el.dataset.count); let c=0;
-        const timer=setInterval(()=>{ c+=t/50; if(c>=t){c=t;clearInterval(timer);} el.textContent=Math.floor(c)+'+'; },28);
-      });
-    }
-    const firstStat=document.querySelector('[data-count]');
-    if(firstStat) ScrollTrigger.create({ trigger:firstStat, start:'top 85%', onEnter:animateCounters, once:true });
 
     // ── FAQ ──
     function toggleFaq(btn){
@@ -871,8 +1422,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       const icon=btn.querySelector('.faq-toggle i');
       const open=ans.classList.contains('open');
       document.querySelectorAll('.faq-ans.open').forEach(a=>a.classList.remove('open'));
-      document.querySelectorAll('.faq-toggle i').forEach(ic=>{ ic.classList.remove('fa-minus'); ic.classList.add('fa-plus'); ic.closest('.faq-btn').style.color=''; });
-      if(!open){ ans.classList.add('open'); icon.classList.replace('fa-plus','fa-minus'); btn.style.color='var(--sienna)'; }
+      document.querySelectorAll('.faq-toggle i').forEach(ic=>{ ic.classList.remove('fa-minus'); ic.classList.add('fa-plus'); const b=ic.closest('.faq-btn'); if(b){ b.style.color=''; b.setAttribute('aria-expanded','false'); } });
+      if(!open){ ans.classList.add('open'); if(icon) icon.classList.replace('fa-plus','fa-minus'); btn.style.color='var(--sienna)'; btn.setAttribute('aria-expanded','true'); }
     }
 
     // ── BRAND SCAN ──
@@ -887,8 +1438,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         { t:'Querying Google Knowledge Graph...', d:500 },
         { t:'Analysing semantic authority index...', d:1050 },
         { t:'Measuring AI recommendation probability...', d:1600 },
-        { t:'<span style="color:#00C8E6">✓ Schema topology validated</span>', d:2100 },
-        { t:'<span style="color:#00C8E6">✓ Entity node confirmed</span>', d:2550 },
+        { t:'<span style="color:#00D2FF">✓ Schema topology validated</span>', d:2100 },
+        { t:'<span style="color:#00D2FF">✓ Entity node confirmed</span>', d:2550 },
       ];
 
       steps.forEach(({t,d})=>{
@@ -907,15 +1458,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px">
             <div style="padding:8px;border:1px solid rgba(244,247,250,0.07);background:rgba(255,255,255,0.02)">
               <div style="font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(244,247,250,0.28);margin-bottom:4px">AI Position</div>
-              <div style="font-weight:700;color:#1044C8">#1 Cited</div>
+              <div style="font-weight:700;color:#2563EB">#1 Cited</div>
             </div>
             <div style="padding:8px;border:1px solid rgba(244,247,250,0.07);background:rgba(255,255,255,0.02)">
               <div style="font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(244,247,250,0.28);margin-bottom:4px">GEO Score</div>
-              <div style="font-weight:700;color:#007CC3">High</div>
+              <div style="font-weight:700;color:#2563EB">High</div>
             </div>
             <div style="padding:8px;border:1px solid rgba(244,247,250,0.07);background:rgba(255,255,255,0.02)">
               <div style="font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(244,247,250,0.28);margin-bottom:4px">Match Rate</div>
-              <div style="font-weight:700;color:#00C8E6">96%</div>
+              <div style="font-weight:700;color:#00D2FF">96%</div>
             </div>
           </div>
           <div style="padding:10px;border:1px solid rgba(16,68,200,0.2);background:rgba(16,68,200,0.05);color:rgba(244,247,250,0.55);font-size:11px;line-height:1.8">
@@ -926,8 +1477,4 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       },3000);
     }
   </script>
-  <script src="../animations.js"></script>
-
-
-
 </body></html>

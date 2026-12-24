@@ -1,0 +1,90 @@
+# Vybtek IT Solutions
+
+> Vybtek IT Solutions is an enterprise software engineering, AI automation, digital product, and strategic branding agency headquartered in India, serving healthcare, FinTech, PropTech, EdTech, eCommerce, and manufacturing organizations globally.
+
+- Website: https://vybtek.com/
+- Email: support@vybtek.com
+- Phone / WhatsApp: +91 80005 30501
+- Address: 319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001, India
+
+## Core Services
+
+- [All Services](https://vybtek.com/services): End-to-end technology, AI engineering, software development, and brand growth.
+- [AI Development](https://vybtek.com/services/ai-development): Autonomous AI agents, enterprise RAG knowledge bases, chatbots, voicebots, and workflow automation.
+  - [AI Agents](https://vybtek.com/services/ai-dev/agents)
+  - [Workflow Automation](https://vybtek.com/services/ai-dev/automation)
+  - [AI Chatbots](https://vybtek.com/services/ai-dev/chatbot)
+  - [AI Consulting](https://vybtek.com/services/ai-dev/consulting)
+  - [LLM Integration](https://vybtek.com/services/ai-dev/llm-integration)
+  - [Enterprise RAG](https://vybtek.com/services/ai-dev/rag)
+  - [AI Voicebots](https://vybtek.com/services/ai-dev/voicebot)
+  - [AI Solutions Overview](https://vybtek.com/services/ai-solutions)
+- [Software Development](https://vybtek.com/services/software-development): Custom ERP platforms, cloud CRM builds, and scalable business applications.
+  - [Custom ERP Systems](https://vybtek.com/services/software-dev/custom-erp)
+  - [Custom CRM Systems](https://vybtek.com/services/software-dev/custom-crm)
+  - [ERP & CRM Integration](https://vybtek.com/services/erp-crm)
+- [Website & App Development](https://vybtek.com/services/website-development): High-converting corporate sites, custom web design, hosting, mobile apps, and web apps.
+  - [Custom Web Design](https://vybtek.com/services/web-dev/custom-design)
+  - [Hosting & Maintenance](https://vybtek.com/services/web-dev/hosting-maintenance)
+  - [App Development](https://vybtek.com/services/app-development)
+  - [Mobile App Development](https://vybtek.com/services/app-dev/mobile-app)
+  - [Web App Development (App Hub)](https://vybtek.com/services/app-dev/web-app)
+  - [Web Applications](https://vybtek.com/services/web-app)
+  - [UI/UX Design Systems](https://vybtek.com/services/ui-ux)
+- [Digital Marketing, SEO, AEO & GEO](https://vybtek.com/services/digital-marketing): Search engine optimization, AI answer engine optimization (AEO/GEO), performance ads, AI video, and omnichannel conversion systems.
+  - [SEO & Growth Systems](https://vybtek.com/services/digital-marketing/seo)
+  - [AI Video Production](https://vybtek.com/services/digital-marketing/ai-video)
+  - [Paid Search (PPC)](https://vybtek.com/services/digital-marketing/paid-search)
+  - [Paid Social Ads](https://vybtek.com/services/digital-marketing/social-paid)
+  - [Social Media Management](https://vybtek.com/services/digital-marketing/social-management)
+  - [Content Marketing](https://vybtek.com/services/digital-marketing/content-marketing)
+  - [Email Marketing](https://vybtek.com/services/digital-marketing/email-marketing)
+  - [SMS & Messaging Campaigns](https://vybtek.com/services/digital-marketing/sms-marketing)
+  - [Graphic Designing](https://vybtek.com/services/digital-marketing/graphic-designing)
+- [Branding & Creative Identity](https://vybtek.com/services/branding): Visual identity systems, brand positioning, digital branding, and rebrands.
+  - [Brand Strategy](https://vybtek.com/services/branding/brand-strategy)
+  - [Visual Identity](https://vybtek.com/services/branding/visual-identity)
+  - [Creative Design](https://vybtek.com/services/branding/creative-design)
+  - [Digital Branding](https://vybtek.com/services/branding/digital-branding)
+  - [Rebranding](https://vybtek.com/services/branding/rebranding)
+  - [Graphic Design Hub](https://vybtek.com/services/graphic-design)
+- [Cloud & Advisory](https://vybtek.com/services/it-consulting):
+  - [Cloud Infrastructure](https://vybtek.com/services/cloud-infrastructure)
+  - [IT Consulting](https://vybtek.com/services/it-consulting)
+
+## Proprietary Software Products
+
+- [All Products](https://vybtek.com/products): Enterprise software products engineered by Vybtek.
+- [Vybtek Custom ERP](https://vybtek.com/products/erp): Modular finance, inventory, procurement, and supply chain management.
+- [Vybtek Intelligent CRM](https://vybtek.com/products/crm): Omnichannel sales pipeline with WhatsApp sync and automated lead routing.
+- [Vybtek AI Support Chatbot](https://vybtek.com/products/ai-chatbot): 24/7 multilingual conversational AI assistant for support and booking.
+- [Vybtek AI Audio & Call Transcription](https://vybtek.com/products/ai-transcription): Real-time multilingual speech-to-text, diarization, and sentiment insights.
+
+## Flagship Case Studies
+
+- [PatientXpress](https://vybtek.com/project-patientxpress): Healthcare automation handling 20,000+ monthly AI patient communication interactions across dental DSOs.
+- [ListItNow](https://vybtek.com/project-listitnow): Vybtek subsidiary PropTech platform engineered from scratch to scale across 107 cities with AI-assisted discovery.
+- [Catalyst Financial](https://vybtek.com/project-catalyst): Institutional FinTech cloud modernization on Microsoft Azure and paperless client investor portals.
+- [Manuplast](https://vybtek.com/project-manuplast): Full-stack manufacturing digital transformation and industrial B2B rebrand.
+- [AddinsEDU](https://vybtek.com/project-addins): Strategic education brand growth, omnichannel demand generation, and web overhaul.
+- [Tashmeh](https://vybtek.com/project-tashmeh): Heritage luxury artisan eyewear digital launch achieving 4.2x organic digital reach growth.
+- [Sattva Yoga](https://vybtek.com/project-sattvayoga): Udaipur yoga and mindfulness studio digital presence, local GEO optimization, and 21-Day Challenge ad creatives.
+- [Sargam by Vybtek](https://vybtek.com/project-sargam) ([sargam.vybtek.com](https://sargam.vybtek.com)): Personalized custom audio song studio by Vybtek supporting 22 Indian languages and celebration occasions with interactive story and lyric approval workflows.
+
+## Company, Insights & Policies
+
+- [About Vybtek](https://vybtek.com/about)
+- [Industries](https://vybtek.com/industries)
+- [Portfolio](https://vybtek.com/portfolio)
+- [Projects](https://vybtek.com/projects)
+- [Insights Blog](https://vybtek.com/blog)
+- [Resources & Guides](https://vybtek.com/resources)
+- [FAQ](https://vybtek.com/faq)
+- [Careers](https://vybtek.com/careers)
+- [Book Free Consultation](https://vybtek.com/consultation)
+- [Contact Us](https://vybtek.com/contact)
+- [Privacy Policy](https://vybtek.com/legal/privacy)
+- [Terms of Service](https://vybtek.com/legal/terms)
+- [Refund & Cancellation Policy](https://vybtek.com/legal/refund)
+- [Cookie Policy](https://vybtek.com/legal/cookie)
+- [Disclaimer](https://vybtek.com/legal/disclaimer)

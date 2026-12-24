@@ -24,208 +24,367 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:image" content="https://vybtek.com/images/og-image-products.png" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://vybtek.com/products" />
-  <meta property="twitter:title" content="Enterprise Software Products & Custom Solutions | Vybtek" />
-  <meta property="twitter:description" content="Explore Vybtek's suite of proprietary enterprise software products, including AI Chatbots, Custom CRM systems, and Manufacturing ERPs. Secure and scalable." />
-  <meta property="twitter:image" content="https://vybtek.com/images/og-image-products.png" />
-
-  <link rel="icon" type="image/png" href="images/favicon.png" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link href="style.css" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Animation Libraries -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
-  <script defer src="headerFooter.js"></script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://vybtek.com/products" />
+  <meta name="twitter:title" content="Enterprise Software Products & Custom Solutions | Vybtek" />
+  <meta name="twitter:description" content="Explore Vybtek's suite of proprietary enterprise software products, including AI Chatbots, Custom CRM systems, and Manufacturing ERPs. Secure and scalable." />
+  <meta name="twitter:image" content="https://vybtek.com/images/og-image-products.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<!-- Animation Libraries -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://vybtek.com/products#webpage",
+      "url": "https://vybtek.com/products",
+      "name": "Enterprise Software Products",
+      "isPartOf": {
+        "@id": "https://vybtek.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vybtek.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Enterprise Software Products",
+          "item": "https://vybtek.com/products"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0A0C12" />
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/whatsapp.css" />
+  <script defer src="/headerFooter.js"></script>
+  <script defer src="/whatsapp.js"></script>
+  <script defer src="/animations.js"></script>
 </head>
-<body class="bg-mesh text-slate-800 selection:bg-[#007CC3]/30 overflow-x-hidden">
+<body class="bg-[#FAF8F5] text-[#0B0F19] selection:bg-[#FF4D2E]/20 overflow-x-hidden">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3BXLS28"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-  <header><special-header></special-header></header>
+  <special-header>
+  <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center shrink-0 bg-white px-3 py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
+        <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-6 md:h-7 w-auto object-contain" />
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden text-[#FAF8F5] hover:text-[#FF4D2E] text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 shrink-0">
+        <ul class="flex gap-5 lg:gap-6 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/services" class="block px-3.5 py-2.5 rounded-xl text-[#FF4D2E] font-extrabold text-xs uppercase">All Services Hub</a>
+              <a href="/services/branding" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Branding &amp; Creative Studio</a>
+              <a href="/services/digital-marketing" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Digital Marketing &amp; GEO</a>
+              <a href="/services/ai-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">AI Agents &amp; Automation</a>
+              <a href="/services/website-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Website Engineering</a>
+              <a href="/services/app-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Mobile Apps</a>
+              <a href="/services/software-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Custom ERP &amp; Software</a>
+              <a href="/products" class="block px-3.5 py-2.5 rounded-xl text-[#00D2FF] font-extrabold text-xs uppercase">Vybtek Products</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/about" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/about" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">About Us</a>
+              <a href="/portfolio" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Case Work</a>
+              <a href="/careers" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Careers</a>
+              <a href="/contact" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Contact Us</a>
+            </div>
+          </li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/resources" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/blog" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Insights Journal</a>
+              <a href="/resources" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Guides &amp; Playbooks</a>
+              <a href="/faq" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">FAQ</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+          <li class="shrink-0"><a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</special-header>
 
   <main id="main-content">
     
-    <!-- 1. CINEMATIC PRODUCT HERO -->
-    <section class="vt-hero relative min-h-screen flex items-center pt-32 overflow-hidden">
-      <!-- Ambient Glows -->
-      <div class="absolute top-1/4 -right-20 w-[800px] h-[800px] bg-[#007CC3]/5 rounded-full blur-[150px] animate-pulse"></div>
-      <div class="absolute bottom-1/4 -left-20 w-[600px] h-[600px] bg-indigo-600/5 rounded-full blur-[150px]"></div>
+    <!-- 1. OBSIDIAN PRODUCT ECOSYSTEM HERO -->
+    <section class="relative bg-[#0A0C12] text-[#FAF8F5] pt-28 md:pt-36 pb-16 md:pb-24 overflow-hidden vt-grid-dark">
+      <div class="absolute top-1/4 -right-24 w-[520px] h-[520px] bg-[#2563EB]/20 rounded-full blur-[140px] pointer-events-none"></div>
+      <div class="absolute bottom-0 -left-24 w-[460px] h-[460px] bg-[#FF4D2E]/15 rounded-full blur-[140px] pointer-events-none"></div>
 
-      <div class="vt-container relative z-10">
-        <div class="max-w-5xl">
-          <div class="vt-section-label !text-slate-500 reveal-up" id="hero-label">The Vybtek Ecosystem</div>
-          <h1 class="text-4xl md:text-6xl lg:text-9xl font-black text-slate-900 leading-[0.9] tracking-tighter reveal-up" id="hero-title">
-            Proprietary Software <br><span class="ai-gradient-text">Products</span>.
-          </h1>
-          <p class="text-xl md:text-2xl text-slate-600 mt-10 max-w-2xl leading-relaxed reveal-up" id="hero-sub">
-            Purpose-built software products engineered to replace legacy bottlenecks, automate custom workflows, and establish your brand authority.
-          </p>
-          <div class="flex flex-wrap gap-6 mt-12 reveal-up">
-             <a href="#catalog" class="vt-btn-primary">Explore Catalog</a>
-             <a href="contact.html" class="px-10 py-5 rounded-full border border-slate-200 text-slate-700 font-black uppercase text-[11px] tracking-widest hover:bg-slate-50 transition-all">Request Demo</a>
+      <div class="max-w-7xl mx-auto px-5 md:px-10 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 min-w-0">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/15 font-mono text-[11px] font-bold uppercase tracking-widest text-[#00D2FF] mb-7 reveal-up" id="hero-label">
+              <span class="w-2 h-2 rounded-full bg-[#FF4D2E]"></span>
+              The Vybtek Product Suite
+            </div>
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.15rem] xl:text-[3.65rem] font-extrabold text-white leading-[1.04] tracking-tight reveal-up" id="hero-title">
+              Proprietary Software <br><span class="text-[#FF4D2E]">Products</span>.
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-300 mt-8 max-w-2xl leading-relaxed reveal-up" id="hero-sub">
+              Purpose-built software products engineered to replace legacy bottlenecks, automate custom workflows, and compound your brand authority.
+            </p>
+            <div class="flex flex-wrap gap-4 mt-10 reveal-up">
+              <a href="#catalog" class="bg-[#FF4D2E] hover:bg-[#2563EB] text-white px-8 py-4 rounded-full font-extrabold uppercase text-xs tracking-wider transition-all shadow-xl inline-flex items-center gap-2.5 min-h-[44px]">
+                <span>Explore Catalog</span>
+                <i class="fas fa-arrow-down" aria-hidden="true"></i>
+              </a>
+              <a href="/contact#consultation" class="px-8 py-4 rounded-full bg-white/5 border border-white/20 text-white font-bold uppercase text-xs tracking-wider hover:border-[#00D2FF] hover:text-[#00D2FF] transition-all inline-flex items-center gap-2 min-h-[44px]">
+                <span>Request Live Demo</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 reveal-right">
+            <div class="vt-spotlight-card rounded-[32px] p-6 sm:p-8 bg-[#121622] border border-white/15 space-y-5 shadow-2xl">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-slate-300">
+                <span>Product Suite Directory</span>
+                <span class="text-[#00D2FF]">06 Flagship Systems</span>
+              </div>
+              <div class="grid grid-cols-1 gap-3">
+                <a href="/products/erp" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#00D2FF]/50 transition-colors">
+                  <div>
+                    <div class="font-display text-sm font-bold text-white">VybCore ERP</div>
+                    <div class="text-xs text-slate-300">Inventory, GST Ledger &amp; HR Ops</div>
+                  </div>
+                  <span class="font-mono text-[10px] font-bold uppercase text-[#00D2FF]">ERP <i class="fas fa-arrow-right ml-1" aria-hidden="true"></i></span>
+                </a>
+                <a href="/products/crm" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#FF4D2E]/50 transition-colors">
+                  <div>
+                    <div class="font-display text-sm font-bold text-white">VybProp &amp; Intelligent CRM</div>
+                    <div class="text-xs text-slate-300">Automated Sales &amp; WhatsApp Pipelines</div>
+                  </div>
+                  <span class="font-mono text-[10px] font-bold uppercase text-[#FF4D2E]">CRM <i class="fas fa-arrow-right ml-1" aria-hidden="true"></i></span>
+                </a>
+                <a href="/products/ai-chatbot" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:border-[#00D2FF]/50 transition-colors">
+                  <div>
+                    <div class="font-display text-sm font-bold text-white">VybChat 2.0 &amp; VybVoice</div>
+                    <div class="text-xs text-slate-300">Private RAG Support &amp; Speech AI</div>
+                  </div>
+                  <span class="font-mono text-[10px] font-bold uppercase text-[#00D2FF]">AI Suite <i class="fas fa-arrow-right ml-1" aria-hidden="true"></i></span>
+                </a>
+                <a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="flex items-center justify-between p-3.5 rounded-2xl bg-[#FF4D2E]/10 border border-[#FF4D2E]/30 hover:bg-[#FF4D2E]/20 transition-colors">
+                  <div>
+                    <div class="font-display text-sm font-bold text-white">Sargam Studio</div>
+                    <div class="text-xs text-slate-200">Personalized Songs in 22 Languages</div>
+                  </div>
+                  <span class="font-mono text-[10px] font-bold uppercase text-[#FF4D2E]">Live <i class="fas fa-arrow-up-right-from-square ml-1" aria-hidden="true"></i></span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-
-      <!-- Floating Tech Elements (Decorative) -->
-      <div class="absolute right-0 top-1/2 -translate-y-1/2 hidden lg:block opacity-20 pointer-events-none reveal-right">
-         <div class="w-[500px] h-[700px] border border-slate-200 rounded-[60px] rotate-12 bg-gradient-to-br from-white/5 to-transparent backdrop-blur-3xl"></div>
       </div>
     </section>
 
     <!-- 2. PRODUCT CATALOG -->
-    <section id="catalog" class="vt-section py-20 md:py-40 bg-slate-50/50">
+    <section id="catalog" class="vt-section py-20 md:py-32 bg-[#FAF8F5] vt-grid-ivory">
       <div class="vt-container">
         
-        <div class="grid grid-cols-1 gap-32">
+        <div class="grid grid-cols-1 gap-24 md:gap-32">
           
           <!-- Product 1: VybChat -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
              <div class="reveal-left">
-                <div class="flex items-center gap-4 mb-6">
-                   <div class="w-12 h-12 rounded-2xl bg-[#007CC3]/10 flex items-center justify-center text-[#007CC3]"><i class="fas fa-comment-dots text-xl"></i></div>
-                   <span class="text-[10px] font-black uppercase tracking-[0.3em] text-[#007CC3]">Enterprise AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                   <span class="vt-index-chip">01 // Enterprise AI</span>
                 </div>
-                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">VybChat <span class="text-slate-400 text-2xl ml-2 font-light">v2.0</span></h2>
-                <p class="text-slate-600 text-lg leading-relaxed mb-10 font-medium">
+                <h2 class="font-display text-4xl md:text-6xl font-extrabold text-[#0B0F19] mb-6 tracking-tight">VybChat <span class="text-slate-600 text-2xl ml-2 font-mono font-bold">v2.0</span></h2>
+                <p class="text-slate-700 text-lg leading-relaxed mb-8 font-medium">
                    Our flagship AI orchestration layer. Frame your brand as a modern authority with custom chat agents, connecting internal knowledge bases to advanced LLMs under VPC security.
                 </p>
-                <ul class="space-y-6 mb-12">
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-[#007CC3]"></i> Private VPC Deployment</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-[#007CC3]"></i> 50+ Tool Integrations</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-[#007CC3]"></i> Multi-Lingual Support</li>
+                <ul class="space-y-4 mb-10">
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Private VPC Deployment</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> 50+ Tool Integrations</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Multi-Lingual Support</li>
                 </ul>
-                <a href="products/ai-chatbot.html" class="inline-flex items-center gap-3 text-[#007CC3] font-black uppercase text-[10px] tracking-[0.3em] hover:gap-6 transition-all">Product Specs <i class="fas fa-arrow-right"></i></a>
+                <a href="/products/ai-chatbot" class="inline-flex items-center gap-3 text-[#2563EB] hover:text-[#C82B11] font-mono font-extrabold uppercase text-xs tracking-widest transition-all"><span>Product Specs</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
              </div>
              <div class="relative reveal-right">
-                <div class="aspect-square bg-gradient-to-br from-[#007CC3]/10 to-transparent rounded-[80px] border border-slate-200/60 p-8 md:p-12 relative overflow-hidden group">
-                   <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2070&auto=format&fit=crop')] bg-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000"></div>
-                   <div class="relative z-10 glass-card p-6 md:p-10 rounded-[40px] h-full flex flex-col justify-end border border-white/80 animate-hover">
-                      <h4 class="text-2xl font-black text-slate-800 mb-2">Cognitive Core</h4>
-                      <p class="text-slate-500 text-sm">Automating complex customer reasoning with zero hallucination protocols.</p>
+                <div class="vt-bento-card p-6 md:p-10 rounded-[36px] border border-[#0A0C12]/10 bg-white relative overflow-hidden group shadow-lg">
+                   <div class="aspect-video rounded-2xl bg-[#0A0C12] overflow-hidden relative mb-6">
+                      <img loading="lazy" decoding="async" src="/images/external/1677442136019-21780ecad995.webp" width="1200" height="800" alt="VybChat Cognitive Core Interface" class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700" />
+                      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0A0C12]/80 border border-white/20 font-mono text-[10px] font-bold uppercase text-[#00D2FF]">Zero-Hallucination RAG</span>
                    </div>
+                   <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">Cognitive Core</h3>
+                   <p class="text-slate-600 text-sm leading-relaxed">Automating complex customer reasoning with cited policy retrieval and instant human escalation rules.</p>
                 </div>
              </div>
           </div>
 
           <!-- Product 2: VybProp CRM -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
              <div class="order-2 md:order-1 relative reveal-left">
-                <div class="aspect-square bg-gradient-to-bl from-orange-600/10 to-transparent rounded-[80px] border border-slate-200/60 p-8 md:p-12 relative overflow-hidden group">
-                   <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=2073&auto=format&fit=crop')] bg-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000"></div>
-                   <div class="relative z-10 glass-card p-6 md:p-10 rounded-[40px] h-full flex flex-col justify-end border border-white/80 animate-hover">
-                      <h4 class="text-2xl font-black text-slate-800 mb-2">PropTech Core</h4>
-                      <p class="text-slate-500 text-sm">Automated property lifecycles for builders and agents.</p>
+                <div class="vt-bento-card p-6 md:p-10 rounded-[36px] border border-[#0A0C12]/10 bg-white relative overflow-hidden group shadow-lg">
+                   <div class="aspect-video rounded-2xl bg-[#0A0C12] overflow-hidden relative mb-6">
+                      <img loading="lazy" decoding="async" src="/images/external/1560518883-ce09059eeffa.webp" width="1200" height="800" alt="VybProp Real Estate CRM Lifecycle Platform" class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700" />
+                      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0A0C12]/80 border border-white/20 font-mono text-[10px] font-bold uppercase text-[#FF4D2E]">Pipeline Automation</span>
                    </div>
+                   <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">PropTech &amp; Sales Core</h3>
+                   <p class="text-slate-600 text-sm leading-relaxed">Automated property lifecycles, broker allocations, and high-velocity closing queues built for high-adoption sales teams.</p>
                 </div>
              </div>
              <div class="order-1 md:order-2 reveal-right">
-                <div class="flex items-center gap-4 mb-6">
-                   <div class="w-12 h-12 rounded-2xl bg-orange-600/10 flex items-center justify-center text-orange-600"><i class="fas fa-building text-xl"></i></div>
-                   <span class="text-[10px] font-black uppercase tracking-[0.3em] text-orange-600">Real Estate</span>
+                <div class="flex items-center gap-3 mb-5">
+                   <span class="vt-index-chip">02 // Revenue Ops</span>
                 </div>
-                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">VybProp CRM</h2>
-                <p class="text-slate-600 text-lg leading-relaxed mb-10 font-medium">
-                   Frame your property brand as a modern authority with our builder CRM. Manage listings, lead distributions, and construction milestones from a single sleek dashboard.
+                <h2 class="font-display text-4xl md:text-6xl font-extrabold text-[#0B0F19] mb-6 tracking-tight">Intelligent CRM</h2>
+                <p class="text-slate-700 text-lg leading-relaxed mb-8 font-medium">
+                   Frame your sales and property brand as a modern authority with Vybtek CRM. Manage inquiries, broker assignments, WhatsApp follow-ups, and construction milestones in one workspace.
                 </p>
-                <ul class="space-y-6 mb-12">
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-orange-600"></i> Automated Lead Allocation</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-orange-600"></i> Builder Milestone Tracking</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-orange-600"></i> Virtual Tour Integration</li>
+                <ul class="space-y-4 mb-10">
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> Automated Lead Allocation</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> Milestone &amp; Booking Tracking</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> WhatsApp &amp; Webhook Sync</li>
                 </ul>
-                <a href="contact.html" class="inline-flex items-center gap-3 text-orange-600 font-black uppercase text-[10px] tracking-[0.3em] hover:gap-6 transition-all">Request Access <i class="fas fa-arrow-right"></i></a>
+                <a href="/products/crm" class="inline-flex items-center gap-3 text-[#C82B11] hover:text-[#2563EB] font-mono font-extrabold uppercase text-xs tracking-widest transition-all"><span>Explore Enterprise CRM</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
              </div>
           </div>
 
-          <!-- Product 3: VybEdu CRM -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <!-- Product 3: VybEdu Core & ERP -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
              <div class="reveal-left">
-                <div class="flex items-center gap-4 mb-6">
-                   <div class="w-12 h-12 rounded-2xl bg-green-600/10 flex items-center justify-center text-green-600"><i class="fas fa-graduation-cap text-xl"></i></div>
-                   <span class="text-[10px] font-black uppercase tracking-[0.3em] text-green-600">Education Tech</span>
+                <div class="flex items-center gap-3 mb-5">
+                   <span class="vt-index-chip">03 // Operations &amp; EdTech</span>
                 </div>
-                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">VybEdu Core</h2>
-                <p class="text-slate-600 text-lg leading-relaxed mb-10 font-medium">
-                   Empower your educational brand authority. A comprehensive tutor and institute management dashboard to streamline student enrollment, fees, and performance metrics.
+                <h2 class="font-display text-4xl md:text-6xl font-extrabold text-[#0B0F19] mb-6 tracking-tight">VybCore ERP</h2>
+                <p class="text-slate-700 text-lg leading-relaxed mb-8 font-medium">
+                   Eliminate disconnected spreadsheets and operational lag. Unify multi-location inventory, vendor procurement, fee/billing ledgers, HR payroll, and academic cohorts cleanly.
                 </p>
-                <ul class="space-y-6 mb-12">
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-green-600"></i> Automated Fee Reminders</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-green-600"></i> Student Performance Analytics</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-green-600"></i> Class Scheduling Engine</li>
+                <ul class="space-y-4 mb-10">
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Automated Fee &amp; GST Invoicing</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Executive Performance Analytics</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Multi-Branch Access Governance</li>
                 </ul>
-                <a href="contact.html" class="inline-flex items-center gap-3 text-green-600 font-black uppercase text-[10px] tracking-[0.3em] hover:gap-6 transition-all">Learn More <i class="fas fa-arrow-right"></i></a>
+                <a href="/products/erp" class="inline-flex items-center gap-3 text-[#2563EB] hover:text-[#C82B11] font-mono font-extrabold uppercase text-xs tracking-widest transition-all"><span>Explore Vybtek ERP</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
              </div>
              <div class="relative reveal-right">
-                <div class="aspect-square bg-gradient-to-br from-green-600/10 to-transparent rounded-[80px] border border-slate-200/60 p-8 md:p-12 relative overflow-hidden group">
-                   <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2070&auto=format&fit=crop')] bg-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000"></div>
-                   <div class="relative z-10 glass-card p-6 md:p-10 rounded-[40px] h-full flex flex-col justify-end border border-white/80 animate-hover">
-                      <h4 class="text-2xl font-black text-slate-800 mb-2">Learning Ops</h4>
-                      <p class="text-slate-500 text-sm">Scaling tutoring businesses with zero operational friction.</p>
+                <div class="vt-bento-card p-6 md:p-10 rounded-[36px] border border-[#0A0C12]/10 bg-white relative overflow-hidden group shadow-lg">
+                   <div class="aspect-video rounded-2xl bg-[#0A0C12] overflow-hidden relative mb-6">
+                      <img loading="lazy" decoding="async" src="/images/external/1523240795612-9a054b0db644.webp" width="1200" height="800" alt="VybCore ERP Enterprise Resource Platform" class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700" />
+                      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0A0C12]/80 border border-white/20 font-mono text-[10px] font-bold uppercase text-[#00D2FF]">Multi-Branch Control</span>
                    </div>
+                   <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">Enterprise &amp; Learning Ops</h3>
+                   <p class="text-slate-600 text-sm leading-relaxed">Scaling manufacturing plants, institutes, and multi-site organizations without per-seat software bloat.</p>
                 </div>
              </div>
           </div>
 
           <!-- Product 4: VybSocial -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
              <div class="order-2 md:order-1 relative reveal-left">
-                <div class="aspect-square bg-gradient-to-bl from-purple-600/10 to-transparent rounded-[80px] border border-slate-200/60 p-8 md:p-12 relative overflow-hidden group">
-                   <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=2074&auto=format&fit=crop')] bg-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000"></div>
-                   <div class="relative z-10 glass-card p-6 md:p-10 rounded-[40px] h-full flex flex-col justify-end border border-white/80 animate-hover">
-                      <h4 class="text-2xl font-black text-slate-800 mb-2">Social Sync</h4>
-                      <p class="text-slate-500 text-sm">Unified cross-platform engagement and content scheduling.</p>
+                <div class="vt-bento-card p-6 md:p-10 rounded-[36px] border border-[#0A0C12]/10 bg-white relative overflow-hidden group shadow-lg">
+                   <div class="aspect-video rounded-2xl bg-[#0A0C12] overflow-hidden relative mb-6">
+                      <img loading="lazy" decoding="async" src="/images/external/1611162617474-5b21e879e113.webp" width="1200" height="800" alt="VybSocial Multi-Channel Distribution Engine" class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700" />
+                      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0A0C12]/80 border border-white/20 font-mono text-[10px] font-bold uppercase text-[#FF4D2E]">Content Distribution</span>
                    </div>
+                   <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">Social Sync Studio</h3>
+                   <p class="text-slate-600 text-sm leading-relaxed">Unified cross-platform campaign scheduling, brand voice guardrails, and social attribution analytics.</p>
                 </div>
              </div>
              <div class="order-1 md:order-2 reveal-right">
-                <div class="flex items-center gap-4 mb-6">
-                   <div class="w-12 h-12 rounded-2xl bg-purple-600/10 flex items-center justify-center text-purple-600"><i class="fas fa-share-nodes text-xl"></i></div>
-                   <span class="text-[10px] font-black uppercase tracking-[0.3em] text-purple-600">Social Media</span>
+                <div class="flex items-center gap-3 mb-5">
+                   <span class="vt-index-chip">04 // Social Media Ops</span>
                 </div>
-                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">VybSocial</h2>
-                <p class="text-slate-600 text-lg leading-relaxed mb-10 font-medium">
-                   Orchestrate your multi-channel social brand dominance. Schedule posts, track live sentiment analytics, and run AI-powered captioning to scale organic authority.
+                <h2 class="font-display text-4xl md:text-6xl font-extrabold text-[#0B0F19] mb-6 tracking-tight">VybSocial</h2>
+                <p class="text-slate-700 text-lg leading-relaxed mb-8 font-medium">
+                   Coordinate your multi-channel social brand authority. Schedule campaigns, analyze audience engagement signals, and automate brand-consistent captions cleanly.
                 </p>
-                <ul class="space-y-6 mb-12">
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-purple-600"></i> AI-Powered Captioning</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-purple-600"></i> Real-time Sentiment Analysis</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-purple-600"></i> Multi-Network Posting</li>
+                <ul class="space-y-4 mb-10">
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> Brand-Voice Caption Workflows</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> Multi-Network Publishing</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#C82B11]" aria-hidden="true"></i> Engagement Telemetry Signals</li>
                 </ul>
-                <a href="contact.html" class="inline-flex items-center gap-3 text-purple-600 font-black uppercase text-[10px] tracking-[0.3em] hover:gap-6 transition-all">Start Managing <i class="fas fa-arrow-right"></i></a>
+                <a href="/services/digital-marketing/social-management" class="inline-flex items-center gap-3 text-[#C82B11] hover:text-[#2563EB] font-mono font-extrabold uppercase text-xs tracking-widest transition-all"><span>Explore Social Management</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
              </div>
           </div>
 
           <!-- Product 5: VybVoice AI -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
              <div class="reveal-left">
-                <div class="flex items-center gap-4 mb-6">
-                   <div class="w-12 h-12 rounded-2xl bg-cyan-600/10 flex items-center justify-center text-cyan-600"><i class="fas fa-microphone-lines text-xl"></i></div>
-                   <span class="text-[10px] font-black uppercase tracking-[0.3em] text-cyan-400">AI Transcription</span>
+                <div class="flex items-center gap-3 mb-5">
+                   <span class="vt-index-chip">05 // Voice Intelligence</span>
                 </div>
-                <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">VybVoice AI</h2>
-                <p class="text-slate-600 text-lg leading-relaxed mb-10 font-medium">
-                   Transcribe meetings, calls, and digital media assets into structured brand intelligence. The perfect tool for capturing and analyzing executive brand strategies.
+                <h2 class="font-display text-4xl md:text-6xl font-extrabold text-[#0B0F19] mb-6 tracking-tight">VybVoice AI</h2>
+                <p class="text-slate-700 text-lg leading-relaxed mb-8 font-medium">
+                   Transcribe meetings, customer support calls, and consultations into structured intelligence—delivering multi-speaker diarization and QA compliance extraction automatically.
                 </p>
-                <ul class="space-y-6 mb-12">
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-cyan-600"></i> High Accuracy Engine</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-cyan-600"></i> Speaker Diarization</li>
-                   <li class="flex items-center gap-4 text-sm font-bold text-slate-700"><i class="fas fa-check text-cyan-600"></i> Instant Action Item Extraction</li>
+                <ul class="space-y-4 mb-10">
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> High-Accuracy Multilingual ASR</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Agent vs Customer Diarization</li>
+                   <li class="flex items-center gap-3 text-sm font-bold text-[#0B0F19]"><i class="fas fa-check text-[#2563EB]" aria-hidden="true"></i> Instant Action Item Extraction</li>
                 </ul>
-                <a href="contact.html" class="inline-flex items-center gap-3 text-cyan-600 font-black uppercase text-[10px] tracking-[0.3em] hover:gap-6 transition-all">Try Transcription <i class="fas fa-arrow-right"></i></a>
+                <a href="/products/ai-transcription" class="inline-flex items-center gap-3 text-[#2563EB] hover:text-[#C82B11] font-mono font-extrabold uppercase text-xs tracking-widest transition-all"><span>Explore VybVoice AI</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
              </div>
              <div class="relative reveal-right">
-                <div class="aspect-square bg-gradient-to-br from-cyan-600/10 to-transparent rounded-[80px] border border-slate-200/60 p-8 md:p-12 relative overflow-hidden group">
-                   <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=2070&auto=format&fit=crop')] bg-cover opacity-20 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000"></div>
-                   <div class="relative z-10 glass-card p-6 md:p-10 rounded-[40px] h-full flex flex-col justify-end border border-white/80 animate-hover">
-                      <h4 class="text-2xl font-black text-slate-800 mb-2">Audio Intelligence</h4>
-                      <p class="text-slate-500 text-sm">From raw audio to structured business intelligence in seconds.</p>
+                <div class="vt-bento-card p-6 md:p-10 rounded-[36px] border border-[#0A0C12]/10 bg-white relative overflow-hidden group shadow-lg">
+                   <div class="aspect-video rounded-2xl bg-[#0A0C12] overflow-hidden relative mb-6">
+                      <img loading="lazy" decoding="async" src="/images/external/1589254065878-42c9da997008.webp" width="1200" height="800" alt="VybVoice Speech-to-Text Analytics Engine" class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700" />
+                      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0A0C12]/80 border border-white/20 font-mono text-[10px] font-bold uppercase text-[#00D2FF]">Speaker Diarization</span>
                    </div>
+                   <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">Audio Intelligence</h3>
+                   <p class="text-slate-600 text-sm leading-relaxed">Turn unsearchable MP3 and VoIP call archives into audited sales insights synced straight into CRM timelines.</p>
+                </div>
+             </div>
+          </div>
+
+          <!-- Product 6: Sargam Studio -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+             <div class="order-2 md:order-1">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF4D2E]/10 border border-[#FF4D2E]/25 text-[#C82B11] font-mono text-[10px] font-bold uppercase tracking-widest mb-5">
+                   06 // Consumer Product &bull; 22 Languages
+                </div>
+                <h2 class="font-display text-3xl md:text-5xl font-extrabold text-[#0A0C12] mb-5 tracking-tight">Sargam Studio</h2>
+                <p class="text-slate-700 text-base md:text-lg leading-relaxed mb-8 font-medium">
+                   Sargam by Vybtek turns personal family memories, wedding stories, Sangeet scripts, birthdays, and anniversaries into custom multi-language studio songs with an interactive story and lyric approval workflow.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                   <a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-extrabold uppercase text-xs tracking-wider hover:bg-[#2563EB] transition-all inline-flex items-center gap-2 shadow-lg min-h-[44px]">
+                      <span>Launch sargam.vybtek.com</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                   </a>
+                   <a href="/project-sargam" class="bg-white border border-[#0A0C12]/15 text-[#0A0C12] px-7 py-4 rounded-full font-extrabold uppercase text-xs tracking-wider hover:border-[#2563EB] hover:text-[#2563EB] transition-all inline-flex items-center gap-2 min-h-[44px]">
+                      <span>Case Study</span><i class="fas fa-arrow-right" aria-hidden="true"></i>
+                   </a>
+                </div>
+             </div>
+             <div class="order-1 md:order-2">
+                <div class="vt-bento-card rounded-[32px] overflow-hidden border border-[#0A0C12]/15 bg-[#0A0C12] p-5 sm:p-6 shadow-2xl">
+                   <img loading="lazy" decoding="async" src="/images/creatives/sargam_launch_linkedin.webp" width="1200" height="675" alt="Sargam by Vybtek Custom Celebration Songs Platform Preview" class="w-full h-auto rounded-2xl object-cover" />
                 </div>
              </div>
           </div>
@@ -234,52 +393,182 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-    <!-- 3. ARCHITECTURE SECTION -->
-    <section class="vt-section bg-slate-50 relative overflow-hidden border-t border-b border-slate-100 py-20 md:py-40">
-      <div class="vt-container">
-        <div class="text-center max-w-3xl mx-auto mb-24 reveal-up">
-           <h2 class="text-4xl md:text-6xl font-black text-slate-900 mb-8">The Vybtek <span class="vt-accent text-[#007CC3]">Standard</span></h2>
-           <p class="text-slate-600 text-lg font-medium">Every product we launch is engineered with three core pillars that guarantee enterprise-grade performance.</p>
+    <!-- 3. OBSIDIAN ARCHITECTURE PILLARS -->
+    <section class="relative bg-[#0A0C12] text-[#FAF8F5] py-20 md:py-28 overflow-hidden vt-grid-dark border-t border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-5 md:px-10 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-up">
+           <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#00D2FF] block mb-4">Engineering Benchmark</span>
+           <h2 class="font-display text-4xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">The Vybtek <span class="text-[#FF4D2E]">Standard</span></h2>
+           <p class="text-slate-300 text-lg font-medium">Every software product we launch is built around three architectural pillars for sustained reliability.</p>
         </div>
         
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-           <div class="glass-card p-8 md:p-12 rounded-[40px] border border-slate-200/60 hover:border-[#007CC3]/20 hover:bg-white/95 transition-all shadow-md reveal-up bg-white/80">
-              <i class="fas fa-shield-halved text-4xl text-[#007CC3] mb-8"></i>
-              <h4 class="text-xl font-black text-slate-800 mb-4">Hardened Security</h4>
-              <p class="text-sm text-slate-500 leading-relaxed font-medium">SOC2 Type II compliant architectures with end-to-end AES-256 encryption for all data at rest and in transit.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+           <div class="vt-spotlight-card p-8 md:p-10 rounded-[32px] bg-[#121622] border border-white/15 reveal-up">
+              <div class="w-12 h-12 rounded-2xl bg-[#00D2FF]/15 border border-[#00D2FF]/30 flex items-center justify-center text-[#00D2FF] text-xl mb-7"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+              <h3 class="font-display text-2xl font-extrabold text-white mb-3">Hardened Security</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Role-based access control, encrypted data transit, and isolated tenant storage built for enterprise security compliance.</p>
            </div>
-           <div class="glass-card p-8 md:p-12 rounded-[40px] border border-slate-200/60 hover:border-[#007CC3]/20 hover:bg-white/95 transition-all shadow-md reveal-up bg-white/80" style="transition-delay: 100ms">
-              <i class="fas fa-bolt-lightning text-4xl text-yellow-500 mb-8"></i>
-              <h4 class="text-xl font-black text-slate-800 mb-4">Hyper-Performance</h4>
-              <p class="text-sm text-slate-500 leading-relaxed font-medium">Built on modern stacks like Rust and Next.js to ensure ultra-low latency even under extreme enterprise loads.</p>
+           <div class="vt-spotlight-card p-8 md:p-10 rounded-[32px] bg-[#121622] border border-white/15 reveal-up" style="transition-delay: 100ms">
+              <div class="w-12 h-12 rounded-2xl bg-[#FF4D2E]/15 border border-[#FF4D2E]/30 flex items-center justify-center text-[#FF4D2E] text-xl mb-7"><i class="fas fa-bolt-lightning" aria-hidden="true"></i></div>
+              <h3 class="font-display text-2xl font-extrabold text-white mb-3">Hyper-Performance</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Optimized queries, edge-cached interfaces, and asynchronous pipelines that stay responsive under concurrent daily usage.</p>
            </div>
-           <div class="glass-card p-8 md:p-12 rounded-[40px] border border-slate-200/60 hover:border-[#007CC3]/20 hover:bg-white/95 transition-all shadow-md reveal-up bg-white/80" style="transition-delay: 200ms">
-              <i class="fas fa-puzzle-piece text-4xl text-purple-500 mb-8"></i>
-              <h4 class="text-xl font-black text-slate-800 mb-4">Modular Scaling</h4>
-              <p class="text-sm text-slate-500 leading-relaxed font-medium">Microservices-based architectures that grow with your business, allowing for seamless custom modules.</p>
+           <div class="vt-spotlight-card p-8 md:p-10 rounded-[32px] bg-[#121622] border border-white/15 reveal-up" style="transition-delay: 200ms">
+              <div class="w-12 h-12 rounded-2xl bg-[#2563EB]/20 border border-[#2563EB]/40 flex items-center justify-center text-[#00D2FF] text-xl mb-7"><i class="fas fa-puzzle-piece" aria-hidden="true"></i></div>
+              <h3 class="font-display text-2xl font-extrabold text-white mb-3">Modular Scaling</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">API-first modules that integrate cleanly with your existing accounting, CRM, WhatsApp, and payment workflows.</p>
            </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. FINAL CTA -->
-    <section class="vt-section py-20 md:py-40">
-      <div class="vt-container text-center">
-         <div class="glass-card p-8 md:p-20 rounded-[60px] bg-gradient-to-br from-[#007CC3]/10 to-transparent border border-slate-200/60 shadow-xl reveal-up bg-white/85">
-            <h2 class="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 mb-10 tracking-tighter">Ready for <br><span class="text-[#007CC3]">Transformation?</span></h2>
-            <p class="text-slate-600 text-xl max-w-2xl mx-auto mb-12">Schedule a technical consultation with our engineering team to see how our products can integrate into your ecosystem.</p>
-            <div class="flex justify-center gap-6">
-               <a href="contact.html" class="vt-btn-primary">Book Technical Demo</a>
-            </div>
-         </div>
+    <!-- 4. AEO SUMMARY & SUITE COMPARISON MATRIX -->
+    <section class="py-16 md:py-24 bg-[#FAF8F5] text-[#0B0F19]">
+      <div class="vt-container max-w-5xl mx-auto px-4 space-y-10">
+        <div class="vt-aeo-summary bg-white p-6 sm:p-8 rounded-3xl border border-[#0A0C12]/10 shadow-sm">
+          <p class="text-slate-700 text-base leading-relaxed font-medium">
+            <strong>What proprietary software products does Vybtek build?</strong> Vybtek delivers modular business platforms—including <strong>Vybtek ERP</strong>, <strong>Intelligent CRM</strong>, <strong>VybChat 2.0 AI Support Agent</strong>, and <strong>VybVoice AI Transcription</strong>—built to deploy standalone or integrate cleanly with your existing cloud stack.
+          </p>
+        </div>
+        <div class="vt-table-wrap shadow-sm">
+          <table class="vt-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Core Capability</th>
+                <th>Ideal Organization</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">Vybtek ERP</td>
+                <td>Finance, Multi-Location Inventory &amp; Procurement Control</td>
+                <td>Manufacturing, Distribution &amp; Education Groups</td>
+                <td><a href="/products/erp" class="text-[#2563EB] font-bold underline">View ERP</a></td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">Intelligent CRM</td>
+                <td>Pipeline Tracking, Automated Follow-Ups &amp; WhatsApp Sync</td>
+                <td>B2B Sales, PropTech &amp; Multi-Site Franchises</td>
+                <td><a href="/products/crm" class="text-[#2563EB] font-bold underline">View CRM</a></td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">AI Chatbot (VybChat)</td>
+                <td>24/7 RAG Q&amp;A, Appointment Booking &amp; Ticket Deflection</td>
+                <td>SaaS, Healthcare, E-Commerce &amp; Support Desks</td>
+                <td><a href="/products/ai-chatbot" class="text-[#2563EB] font-bold underline">View Chatbot</a></td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">AI Transcription (VybVoice)</td>
+                <td>Multilingual Speech-to-Text, Diarization &amp; QA Insights</td>
+                <td>Call Centers, Legal, Healthcare &amp; Leadership Teams</td>
+                <td><a href="/products/ai-transcription" class="text-[#2563EB] font-bold underline">View Transcription</a></td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0A0C12]">Sargam Studio (<a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="text-[#2563EB] underline">sargam.vybtek.com</a>)</td>
+                <td>Personalized Song Creation, Story &amp; Lyric Approval Across 22 Languages</td>
+                <td>Weddings, Sangeets, Birthdays, Anniversaries &amp; Families</td>
+                <td><a href="https://sargam.vybtek.com" target="_blank" rel="noopener" class="text-[#C82B11] font-bold underline">Launch Sargam</a> &middot; <a href="/project-sargam" class="text-[#2563EB] font-bold underline">Case Study</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <footer><special-footer></special-footer></footer>
-
-  <script src="animations.js"></script>
+  <special-footer>
+  <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20">
+      <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15">
+        <div class="text-center md:text-left">
+          <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+          <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search and paid pipeline.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Book Free Strategy Call</a>
+          <a href="/contact#quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Request Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-y-14 gap-x-8 pb-16">
+      <div class="lg:col-span-4 space-y-4">
+        <a href="/" class="inline-block bg-white px-4 py-2 rounded-xl" aria-label="Vybtek Home"><img src="/images/logo.png" alt="Vybtek IT Solutions" width="150" height="29" class="h-7 w-auto object-contain" /></a>
+        <p class="text-slate-300 text-sm leading-relaxed">319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001 · <a href="mailto:support@vybtek.com">support@vybtek.com</a> · <a href="tel:+918000530501">+91 80005 30501</a></p>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-xs">
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Agency</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/projects">Case Studies</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Services</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/services/branding">Branding Studio</a></li>
+            <li><a href="/services/digital-marketing">Marketing &amp; GEO</a></li>
+            <li><a href="/services/ai-development">AI Development</a></li>
+            <li><a href="/services/website-development">Web Design &amp; Dev</a></li>
+            <li><a href="/services/app-development">App Development</a></li>
+            <li><a href="/services/software-development">Custom Software</a></li>
+            <li><a href="/services/ui-ux">UI/UX Systems</a></li>
+            <li><a href="/services/cloud-infrastructure">Cloud DevOps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Products</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/products/erp">VybCore ERP</a></li>
+            <li><a href="/products/crm">Enterprise CRM</a></li>
+            <li><a href="/products/ai-chatbot">AI Chatbots</a></li>
+            <li><a href="/products/ai-transcription">AI Transcription</a></li>
+            <li><a href="https://sargam.vybtek.com" target="_blank" rel="noopener">Sargam (Song Studio)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Industries</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/industries#healthcare">Healthcare</a></li>
+            <li><a href="/industries#education">Education</a></li>
+            <li><a href="/industries#real-estate">Real Estate</a></li>
+            <li><a href="/industries#ecommerce">E-Commerce</a></li>
+            <li><a href="/industries#manufacturing">Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Resources</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/blog">Insights Journal</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/resources">Guides &amp; Playbooks</a></li>
+            <li><a href="/consultation">Consultation</a></li>
+            <li><a href="/sitemap">Site Directory</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 bg-black/30 text-center font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Vybtek IT Solutions. All Rights Reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/legal/privacy">Privacy</a>
+          <a href="/legal/terms">Terms</a>
+          <a href="/legal/refund">Refund Policy</a>
+          <a href="/legal/cookie">Cookie Policy</a>
+          <a href="/legal/disclaimer">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</special-footer>
 </body>
 </html>
 

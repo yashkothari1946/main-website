@@ -118,7 +118,7 @@ const schemaData = activeBlogs.map(blog => ({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": blog.title,
-  "image": [blog.image || "images/favicon.png"],
+  "image": ["https://vybtek.com/" + (blog.image || "images/og-image-blog.png")],
   "datePublished": blog.publish_date,
   "author": [{
     "@type": "Person",

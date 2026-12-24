@@ -1,396 +1,780 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K3BXLS28');</script>
+<!-- End Google Tag Manager -->
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>AI Development Services | VybTek</title>
-  <link rel="canonical" href="https://vybtek.com/services/ai-development.html" />
+  <title>AI Development Services | Vybtek</title>
+  <link rel="canonical" href="https://vybtek.com/services/ai-development" />
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vybtek.com/services/ai-development.html" />
-  <meta property="og:title" content="AI Development Services | VybTek" />
+  <meta property="og:url" content="https://vybtek.com/services/ai-development" />
+  <meta property="og:title" content="AI Development Services | Vybtek" />
   <meta property="og:description" content="Custom AI development, intelligent chatbots, AI agents, LLM integrations, RAG, and automation services for forward-thinking brands." />
   <meta property="og:image" content="https://vybtek.com/images/og-image.png" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://vybtek.com/services/ai-development.html" />
-  <meta property="twitter:title" content="AI Development Services | VybTek" />
-  <meta property="twitter:description" content="Custom AI development, intelligent chatbots, AI agents, LLM integrations, RAG, and automation services for forward-thinking brands." />
-  <meta property="twitter:image" content="https://vybtek.com/images/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://vybtek.com/services/ai-development" />
+  <meta name="twitter:title" content="AI Development Services | Vybtek" />
+  <meta name="twitter:description" content="Custom AI development, intelligent chatbots, AI agents, LLM integrations, RAG, and automation services for forward-thinking brands." />
+  <meta name="twitter:image" content="https://vybtek.com/images/og-image.png" />
   <meta name="description" content="Custom AI development, intelligent chatbots, AI agents, LLM integrations, RAG, and automation services for forward-thinking brands." />
 
   <!-- Preconnect & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
   
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- Tailwind via CDN for quick styling -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <link href="../style.css" rel="stylesheet">
-  <script defer src="../headerFooter.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   
   <!-- Animation Libraries -->
-  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-  <style>
-  body {
-    font-family: 'Inter', sans-serif;
-  }
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Space Grotesk', sans-serif;
-  }
-  .brand-gradient-text {
-    background: linear-gradient(90deg, #00C8E6, #007CC3, #1044C8);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-  .vt-btn-primary {
-    display: inline-flex; align-items: center; justify-content: center;
-    background: linear-gradient(135deg, #00C8E6, #007CC3);
-    color: #fff; font-weight: 800; padding: 0.85rem 2rem; border-radius: 999px;
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
-  .vt-btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 25px -5px rgba(0, 124, 195, 0.4);
-  }
-  .vt-btn-outline {
-    display: inline-flex; align-items: center; justify-content: center;
-    border: 2px solid #e2e8f0; color: #0D1B3E; font-weight: 800;
-    padding: 0.85rem 2rem; border-radius: 999px; background: transparent;
-    transition: border-color 0.3s, color 0.3s;
-  }
-  .vt-btn-outline:hover {
-    border-color: #00C8E6; color: #007CC3;
-  }
-  
-  /* Reveal classes */
-  .reveal-up { opacity: 0; transform: translateY(30px); }
-  .reveal-left { opacity: 0; transform: translateX(-30px); }
-  .reveal-right { opacity: 0; transform: translateX(30px); }
-  .is-revealed { opacity: 1; transform: translate(0,0); transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
-  </style>
+  <script defer src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://vybtek.com/services/ai-development#service",
+      "name": "AI Development & Autonomous Systems",
+      "serviceType": "Services",
+      "description": "Custom AI development, intelligent chatbots, AI agents, LLM integrations, RAG, and automation services for forward-thinking brands.",
+      "url": "https://vybtek.com/services/ai-development",
+      "provider": {
+        "@id": "https://vybtek.com/#organization"
+      },
+      "areaServed": [
+        "IN",
+        "US",
+        "GB",
+        "AE"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vybtek.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://vybtek.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Development & Autonomous Systems",
+          "item": "https://vybtek.com/services/ai-development"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a generic AI wrapper and a Vybtek system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generic wrappers expose raw prompt windows with zero data isolation. Vybtek builds permissioned API agents, private RAG search with citations, fallback validation, and full CRM integration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect proprietary company data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We deploy over commercial enterprise API tiers or private cloud endpoints with zero training retention, PII scrubbing, and strict tenant RBAC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can we ship a production AI workflow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Focused single-workflow pilots typically move from discovery to live staging in 3 to 5 weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI agents work alongside WhatsApp, Slack, and custom ERPs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our agents trigger verified REST/webhook actions across customer channels and back-office databases."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0A0C12" />
+  <link rel="stylesheet" href="/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/whatsapp.css" />
+  <script defer src="/headerFooter.js"></script>
+  <script defer src="/whatsapp.js"></script>
+  <script defer src="/animations.js"></script>
 </head>
-<body class="bg-slate-50 text-slate-900 overflow-x-hidden selection:bg-[#007CC3] selection:text-white">
+<body class="bg-[#FAF8F5] text-[#0B0F19] overflow-x-hidden font-sans selection:bg-[#2563EB] selection:text-white">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3BXLS28"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <header><special-header></special-header></header>
+  <special-header>
+  <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center shrink-0 bg-white px-3 py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
+        <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-6 md:h-7 w-auto object-contain" />
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden text-[#FAF8F5] hover:text-[#FF4D2E] text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 shrink-0">
+        <ul class="flex gap-5 lg:gap-6 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/services" class="block px-3.5 py-2.5 rounded-xl text-[#FF4D2E] font-extrabold text-xs uppercase">All Services Hub</a>
+              <a href="/services/branding" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Branding &amp; Creative Studio</a>
+              <a href="/services/digital-marketing" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Digital Marketing &amp; GEO</a>
+              <a href="/services/ai-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">AI Agents &amp; Automation</a>
+              <a href="/services/website-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Website Engineering</a>
+              <a href="/services/app-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Mobile Apps</a>
+              <a href="/services/software-development" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Custom ERP &amp; Software</a>
+              <a href="/products" class="block px-3.5 py-2.5 rounded-xl text-[#00D2FF] font-extrabold text-xs uppercase">Vybtek Products</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/about" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/about" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">About Us</a>
+              <a href="/portfolio" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Case Work</a>
+              <a href="/careers" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Careers</a>
+              <a href="/contact" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Contact Us</a>
+            </div>
+          </li>
+          <li class="relative group nav-dropdown-item shrink-0">
+            <a href="/resources" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap">Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i></a>
+            <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden group-hover:block font-sans normal-case">
+              <a href="/blog" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Insights Journal</a>
+              <a href="/resources" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">Guides &amp; Playbooks</a>
+              <a href="/faq" class="block px-3.5 py-2 rounded-xl text-white font-semibold text-sm">FAQ</a>
+            </div>
+          </li>
+          <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+          <li class="shrink-0"><a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</special-header>
 
   <main id="main-content">
-    
-    <!-- 1. HERO -->
-    <section class="relative w-full bg-white overflow-hidden" style="min-height:100vh;display:flex;align-items:center;padding:120px 0 64px;">
-      <!-- Ambient blobs -->
-      <div class="absolute pointer-events-none" style="top:-10%;right:-8%;width:520px;height:520px;background:rgba(0,200,230,0.08);border-radius:50%;filter:blur(110px);"></div>
-      <div class="absolute pointer-events-none" style="bottom:-12%;left:-8%;width:400px;height:400px;background:rgba(0,124,195,0.06);border-radius:50%;filter:blur(90px);"></div>
-      <!-- Dot grid -->
-      <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(circle,rgba(0,124,195,0.06) 1px,transparent 1px);background-size:28px 28px;"></div>
 
-      <div class="relative z-10 w-full max-w-[1200px] mx-auto px-6 md:px-10">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+    <!-- 1. ARCHITECTURAL AI SYSTEMS HERO (OBSIDIAN #0A0C12) -->
+    <section class="relative bg-[#0A0C12] text-[#FAF8F5] pt-28 md:pt-36 pb-16 md:pb-24 overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none vt-grid-dark opacity-70"></div>
+      <div class="absolute -top-32 right-0 w-[620px] h-[620px] rounded-full blur-[140px] opacity-25 pointer-events-none" style="background:radial-gradient(circle,#FF4D2E 0%,transparent 70%);"></div>
+      <div class="absolute bottom-0 -left-24 w-[520px] h-[520px] rounded-full blur-[140px] opacity-20 pointer-events-none" style="background:radial-gradient(circle,#2563EB 0%,transparent 70%);"></div>
 
-          <!-- LEFT -->
-          <div class="reveal-left">
-            <!-- Badge -->
-            <div class="inline-flex items-center gap-2 mb-5 px-4 py-2 rounded-full border border-[#00C8E6]/30" style="background:rgba(0,200,230,0.05);">
-              <span class="w-2 h-2 rounded-full bg-[#00C8E6] animate-pulse"></span>
-              <span style="font-size:10px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#007CC3;">Artificial Intelligence</span>
+      <div class="max-w-7xl mx-auto px-5 md:px-10 relative z-10">
+        <!-- Breadcrumb -->
+        <nav aria-label="Breadcrumb" class="mb-6 font-mono text-[11px] font-bold uppercase tracking-wider text-slate-300 flex flex-wrap items-center gap-2">
+          <a href="/" class="hover:text-[#FF4D2E] transition-colors">Home</a>
+          <span class="text-slate-500" aria-hidden="true">/</span>
+          <a href="/services" class="hover:text-[#FF4D2E] transition-colors">Services</a>
+          <span class="text-slate-500" aria-hidden="true">/</span>
+          <span class="text-[#00D2FF]">AI Development</span>
+        </nav>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left: Editorial Pitch -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 border border-white/15 backdrop-blur-md">
+              <span class="w-2 h-2 rounded-full bg-[#FF4D2E] animate-pulse"></span>
+              <span class="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-slate-200">AI Engineering Lab · Autonomous Systems</span>
             </div>
 
-            <!-- H1 -->
-            <h1 class="font-black text-[#0D1B3E]" style="font-size:clamp(1.8rem,3.8vw,3rem);line-height:1.1;">
-              AI Development Services: Where Human Vision Meets <br>
-              <span class="brand-gradient-text">Artificial Intelligence</span>
+            <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4.2rem] font-extrabold text-white leading-[1.03] tracking-tight">
+              AI Development:<br />
+              <span class="text-[#FF4D2E]">Where Vision Meets</span><br />
+              <span class="text-[#00D2FF]">Autonomous Scale.</span>
             </h1>
 
-            <p class="text-slate-500 mt-5 leading-relaxed" style="font-size:clamp(0.88rem,1.2vw,1rem);max-width:460px;">
-              We create intelligent AI solutions that think, learn, and adapt through custom chatbots, voice bots, AI agents, LLM integration and fine tuning, AI powered automation, RAG solutions, and strategic AI consulting that transforms complex challenges into effortless experiences.
+            <p class="text-base sm:text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed font-normal">
+              We engineer production AI systems that retrieve, reason, and execute—custom chatbots, conversational voice agents, multi-step tool-calling agents, LLM integrations, private RAG search, and workflow automation tied directly to your CRM and ERP.
             </p>
 
-            <!-- Metrics Strip -->
-            <div class="flex items-center gap-6 mt-8 py-6 border-t border-b border-slate-100">
-              <div>
-                <div class="text-2xl font-black text-[#0D1B3E]">100%</div>
-                <div class="text-[10px] text-slate-400 uppercase tracking-widest mt-1">Custom Built</div>
-              </div>
-              <div style="width:1px;background:#e2e8f0;height:40px;"></div>
-              <div>
-                <div class="text-2xl font-black text-[#00C8E6]">24/7</div>
-                <div class="text-[10px] text-slate-400 uppercase tracking-widest mt-1">Autonomous</div>
-              </div>
-              <div style="width:1px;background:#e2e8f0;height:40px;"></div>
-              <div>
-                <div class="text-2xl font-black text-[#0D1B3E]">10x</div>
-                <div class="text-[10px] text-slate-400 uppercase tracking-widest mt-1">Efficiency</div>
-              </div>
-            </div>
-
-            <!-- CTAs -->
-            <div class="flex flex-wrap gap-4 mt-8">
-              <a href="../contact.html" class="vt-btn-primary shadow-lg shadow-[#007CC3]/20">Discuss Your AI Project</a>
-              <a href="../contact.html" class="vt-btn-outline">
-                Book a Free AI Consultation <i class="fas fa-arrow-right" style="font-size:0.7rem;margin-left:4px;"></i>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="/contact#consultation" data-cta="ai_hero_consult" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-[#FF4D2E] text-white font-extrabold text-xs uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg min-h-[48px]">
+                <span>Discuss Your AI Project</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#ai-capabilities" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full border border-white/25 bg-white/5 text-white font-bold text-xs uppercase tracking-wider hover:bg-white hover:text-[#0A0C12] transition-all min-h-[48px]">
+                <span>Explore 7 AI Pillars</span>
+                <i class="fas fa-arrow-down text-[10px]" aria-hidden="true"></i>
               </a>
             </div>
-          </div>
 
-          <!-- RIGHT -->
-          <div class="reveal-right w-full min-w-0">
-            <!-- Main image card -->
-            <div class="relative w-full rounded-2xl overflow-hidden border border-slate-200" style="box-shadow:0 24px 60px -12px rgba(0,124,195,0.15);">
-              <!-- Top gradient bar -->
-              <div class="absolute top-0 left-0 right-0 z-10" style="height:3px;background:linear-gradient(90deg,#00C8E6,#007CC3,#1044C8);"></div>
-              <!-- Live badge -->
-              <div class="absolute top-4 right-4 z-20 bg-white rounded-xl px-3 py-1.5 flex items-center gap-2 shadow-md border border-slate-100">
-                <span class="w-2 h-2 rounded-full bg-cyan-500 animate-pulse"></span>
-                <span style="font-size:11px;font-weight:700;color:#0D1B3E;">AI System Active</span>
+            <!-- Telemetry KPI Strip -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
+              <div>
+                <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">Custom Architected</div>
               </div>
-              <!-- Placeholder image -->
-              <img
-                src="../images/ai_hero.png"
-                alt="AI Development Services"
-                class="w-full block object-cover"
-                style="aspect-ratio:1/1;max-height:520px;object-position:center;"
-              >
-              <div class="absolute inset-0 pointer-events-none" style="background:linear-gradient(135deg,rgba(0,200,230,0.05) 0%,transparent 60%);"></div>
-            </div>
-
-            <!-- Metric cards below image -->
-            <div class="grid grid-cols-2 gap-3 mt-3">
-              <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 flex items-center gap-3 shadow-sm">
-                <div class="w-9 h-9 rounded-lg flex items-center justify-center text-[#00C8E6] flex-shrink-0" style="background:rgba(0,200,230,0.1);font-size:1rem;"><i class="fas fa-brain"></i></div>
-                <div>
-                  <div class="font-black text-[#0D1B3E]" style="font-size:1.1rem;">LLM</div>
-                  <div style="font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:.12em;">Integration</div>
-                </div>
+              <div>
+                <div class="font-display text-2xl sm:text-3xl font-extrabold text-[#FF4D2E]">24/7</div>
+                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">Autonomous Ops</div>
               </div>
-              <div class="rounded-xl px-4 py-3 flex items-center gap-3 shadow-sm" style="background:#0D1B3E;border:1px solid rgba(16,68,200,0.4);">
-                <div class="w-9 h-9 rounded-lg flex items-center justify-center text-[#00C8E6] flex-shrink-0" style="background:rgba(255,255,255,0.1);font-size:1rem;"><i class="fas fa-robot"></i></div>
-                <div>
-                  <div class="font-black text-white" style="font-size:1.1rem;">Agents</div>
-                  <div style="font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:.12em;">Autonomous</div>
-                </div>
+              <div>
+                <div class="font-display text-2xl sm:text-3xl font-extrabold text-[#00D2FF]">20K+</div>
+                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">Monthly AI Calls</div>
               </div>
             </div>
           </div>
 
-        </div>
-      </div>
-    </section>
+          <!-- Right: Architectural AI Pipeline Visual Frame -->
+          <div class="lg:col-span-5">
+            <div class="bg-[#121622] border border-white/15 rounded-[28px] p-5 sm:p-6 shadow-2xl space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">SYS // AI PIPELINE ARCHITECTURE</span>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00D2FF]/15 border border-[#00D2FF]/30 font-mono text-[10px] font-bold text-[#00D2FF] uppercase">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#00D2FF] animate-pulse"></span>
+                  AI System Active
+                </span>
+              </div>
 
-    <!-- 2. WHY CHOOSE US -->
-    <section class="py-24 bg-white border-t border-slate-100">
-      <div class="max-w-[1200px] mx-auto px-6 md:px-10">
-        <div class="text-center mb-16 reveal-up">
-          <h2 class="text-3xl md:text-5xl font-black text-[#0D1B3E] mb-4">Why Choose <span class="text-[#00C8E6]">Us</span></h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#00C8E6]/10 rounded-xl flex items-center justify-center text-[#00C8E6] mb-4"><i class="fas fa-piggy-bank"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Affordable</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Intelligent AI solutions built to match your budget.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#007CC3]/10 rounded-xl flex items-center justify-center text-[#007CC3] mb-4"><i class="fas fa-lightbulb"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Intelligent</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">AI built to think, learn, and improve continuously.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#1044C8]/10 rounded-xl flex items-center justify-center text-[#1044C8] mb-4"><i class="fas fa-tools"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Custom Built</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Tailored AI solutions for your unique workflows.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#00C8E6]/10 rounded-xl flex items-center justify-center text-[#00C8E6] mb-4"><i class="fas fa-expand-arrows-alt"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Scalable</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Technology that grows with your business.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#007CC3]/10 rounded-xl flex items-center justify-center text-[#007CC3] mb-4"><i class="fas fa-lock"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Secure</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Enterprise grade security for your AI systems.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 p-8 rounded-3xl reveal-up">
-            <div class="w-12 h-12 bg-[#1044C8]/10 rounded-xl flex items-center justify-center text-[#1044C8] mb-4"><i class="fas fa-cogs"></i></div>
-            <h3 class="text-xl font-bold text-[#0D1B3E] mb-2">Automation Ready</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">Reduce manual work with intelligent automation.</p>
+              <div class="relative rounded-2xl overflow-hidden bg-[#0A0C12] border border-white/10 aspect-[16/10]">
+                <img src="/images/ai_hero.webp" width="1024" height="1024" alt="Vybtek AI Development Services and Autonomous Systems Architecture" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A0C12]/90 via-transparent to-transparent"></div>
+                <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-3 py-1.5 rounded-full bg-[#0A0C12]/90 border border-white/20 font-mono text-[10px] font-bold text-[#00D2FF]">
+                    OpenAI · Claude · Gemini · Private RAG
+                  </span>
+                  <span class="px-2.5 py-1 rounded-md bg-[#FF4D2E]/20 border border-[#FF4D2E]/40 font-mono text-[10px] font-bold text-[#FF4D2E]">
+                    &lt; 450ms P95
+                  </span>
+                </div>
+              </div>
+
+              <!-- 4-Node Pipeline Preview -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 font-mono text-[10px]">
+                <div class="p-2.5 rounded-xl bg-[#0A0C12] border border-white/10">
+                  <span class="text-[#FF4D2E] font-bold block">01 //</span>
+                  <span class="text-white font-bold uppercase tracking-wider">Ingest</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#0A0C12] border border-white/10">
+                  <span class="text-[#00D2FF] font-bold block">02 //</span>
+                  <span class="text-white font-bold uppercase tracking-wider">Reason</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#0A0C12] border border-white/10">
+                  <span class="text-[#60A5FA] font-bold block">03 //</span>
+                  <span class="text-white font-bold uppercase tracking-wider">Act</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-[#0A0C12] border border-white/10">
+                  <span class="text-[#10B981] font-bold block">04 //</span>
+                  <span class="text-white font-bold uppercase tracking-wider">Verify</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. FEATURES SECTION — Fullscreen Split Pin -->
-    <section id="services-pin-wrapper" class="relative" style="background:#0a1020; border-top:1px solid rgba(255,255,255,0.05);">
-      <div id="services-pin-panel" style="height:100vh; display:flex; align-items:center; position:relative; overflow:hidden;">
-        
-        <!-- BG Elements -->
-        <div style="position:absolute; inset:0; background:radial-gradient(circle at 70% 50%, rgba(0,200,230,0.05) 0%, transparent 60%); pointer-events:none;"></div>
-        <div style="position:absolute; inset:0; background-image:radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px); background-size:30px 30px; pointer-events:none; opacity:0.5;"></div>
+    <!-- 2. SEVEN SPECIALIZED AI PILLARS BENTO MATRIX (WARM IVORY #FAF8F5) -->
+    <section id="ai-capabilities" class="py-20 md:py-28 bg-[#FAF8F5]">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div class="max-w-2xl">
+            <span class="vt-section-label">01 // Specialized AI Suite</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0B0F19] leading-tight">
+              Seven Production AI Systems.<br />Engineered to Execute.
+            </h2>
+          </div>
+          <a href="/services/ai-solutions" class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-[#0B0F19] border-b-2 border-[#FF4D2E] pb-1 hover:text-[#C82B11] transition-colors shrink-0">
+            Explore Enterprise AI Solutions <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
 
-        <div class="max-w-[1400px] w-full mx-auto px-6 md:px-12 relative z-10 flex flex-col md:flex-row items-center h-full max-h-[850px] gap-12">
-          
-          <!-- LEFT: Content -->
-          <div class="w-full md:w-[45%] flex flex-col justify-center text-white">
-            
-            <div style="display:inline-flex;align-items:center;gap:10px;margin-bottom:2rem;">
-              <span style="width:24px;height:1px;background:#00C8E6;display:inline-block;"></span>
-              <span style="font-size:10px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#00C8E6;">Capabilities</span>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <!-- Pillar 01: AI Agents (6 cols) -->
+          <a href="/services/ai-dev/agents" class="md:col-span-6 vt-bento-card p-7 sm:p-8 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C82B11]">01 / Multi-Step Autonomy</span>
+                <span class="w-10 h-10 rounded-xl bg-[#FF4D2E]/10 text-[#C82B11] flex items-center justify-center"><i class="fas fa-robot" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-3 group-hover:text-[#2563EB] transition-colors">Autonomous AI Agents</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5">Tool-calling sales, support, and operations agents capable of multi-step reasoning, API execution, and CRM/ERP updates inside strict approval guardrails.</p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-[#0A0C12]/10 font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#C82B11]">
+              <span>Inspect AI Agents Architecture</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </div>
+          </a>
+
+          <!-- Pillar 02: Enterprise RAG (6 cols) -->
+          <a href="/services/ai-dev/rag" class="md:col-span-6 vt-bento-card p-7 sm:p-8 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#2563EB]">02 / Zero-Hallucination Search</span>
+                <span class="w-10 h-10 rounded-xl bg-[#2563EB]/10 text-[#2563EB] flex items-center justify-center"><i class="fas fa-database" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-3 group-hover:text-[#2563EB] transition-colors">Enterprise RAG Knowledge Systems</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5">Private ChatGPT over internal PDFs, SOPs, product manuals, and SQL knowledge bases—pairing hybrid vector + BM25 search with page-level citations and RBAC permissions.</p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-[#0A0C12]/10 font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#2563EB]">
+              <span>Inspect Enterprise RAG Systems</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </div>
+          </a>
+
+          <!-- Pillar 03: Custom Chatbots (4 cols) -->
+          <a href="/services/ai-dev/chatbot" class="md:col-span-4 vt-bento-card p-7 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#C82B11]">03 / Conversational</span>
+                <i class="fas fa-comments text-[#C82B11]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-[#0B0F19] mb-2 group-hover:text-[#2563EB] transition-colors">Custom AI Chatbots</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">24/7 website, WhatsApp Business, and multilingual support assistants with live calendar booking and CRM lead capture.</p>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#C82B11] mt-6 uppercase tracking-wider inline-flex items-center gap-2">Explore Chatbots <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
+          </a>
+
+          <!-- Pillar 04: AI Voicebots (4 cols) -->
+          <a href="/services/ai-dev/voicebot" class="md:col-span-4 vt-bento-card p-7 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#2563EB]">04 / Telephony AI</span>
+                <i class="fas fa-phone-volume text-[#2563EB]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-[#0B0F19] mb-2 group-hover:text-[#2563EB] transition-colors">AI Voicebots &amp; Reception</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Low-latency voice receptionists, inbound appointment booking, outbound reminders, and call transcription logs.</p>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#2563EB] mt-6 uppercase tracking-wider inline-flex items-center gap-2">Explore Voicebots <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
+          </a>
+
+          <!-- Pillar 05: Workflow Automation (4 cols) -->
+          <a href="/services/ai-dev/automation" class="md:col-span-4 vt-bento-card p-7 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#C82B11]">05 / Operations</span>
+                <i class="fas fa-gears text-[#C82B11]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-[#0B0F19] mb-2 group-hover:text-[#2563EB] transition-colors">AI Workflow Automation</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Self-healing event queues automating invoice extraction, CRM triage, email routing, and ERP data reconciliation.</p>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#C82B11] mt-6 uppercase tracking-wider inline-flex items-center gap-2">Explore Automation <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
+          </a>
+
+          <!-- Pillar 06: LLM API Integration (6 cols) -->
+          <a href="/services/ai-dev/llm-integration" class="md:col-span-6 vt-bento-card p-7 sm:p-8 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#2563EB]">06 / Model Engineering</span>
+                <i class="fas fa-microchip text-[#2563EB]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2 group-hover:text-[#2563EB] transition-colors">LLM Integration &amp; Fine-Tuning</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Unified OpenAI, Anthropic Claude, Google Gemini, and private open-weight gateways featuring streaming SSE, strict JSON schemas, semantic caching, and zero-retention security.</p>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#2563EB] mt-6 uppercase tracking-wider inline-flex items-center gap-2">Explore LLM Integration <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
+          </a>
+
+          <!-- Pillar 07: AI Consulting (6 cols) -->
+          <a href="/services/ai-dev/consulting" class="md:col-span-6 vt-bento-card p-7 sm:p-8 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#C82B11]">07 / Strategic Roadmap</span>
+                <i class="fas fa-compass text-[#C82B11]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-[#0B0F19] mb-2 group-hover:text-[#2563EB] transition-colors">AI Consulting &amp; Readiness Audits</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Vendor-neutral feasibility sprints ranking high-ROI AI opportunities, modeling token TCO, auditing data readiness, and architecting security guardrails before full build.</p>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-[#0B0F19] group-hover:text-[#C82B11] mt-6 uppercase tracking-wider inline-flex items-center gap-2">Explore AI Consulting <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
+          </a>
+        </div>
+
+        <!-- Engineering Guarantees Strip -->
+        <div class="mt-14 pt-12 border-t border-[#0A0C12]/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="vt-bento-card p-6 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-[#FF4D2E]/10 text-[#C82B11] flex items-center justify-center shrink-0"><i class="fas fa-piggy-bank" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="font-display text-lg font-extrabold text-[#0B0F19] mb-1">Predictable Economics</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Hybrid model routing &amp; semantic caching eliminate runaway per-token bills.</p>
+            </div>
+          </div>
+          <div class="vt-bento-card p-6 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-[#2563EB]/10 text-[#2563EB] flex items-center justify-center shrink-0"><i class="fas fa-lock" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="font-display text-lg font-extrabold text-[#0B0F19] mb-1">Zero Data Training</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Enterprise API tiers, private VPC endpoints, PII redaction, and tenant RBAC.</p>
+            </div>
+          </div>
+          <div class="vt-bento-card p-6 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-[#FF4D2E]/10 text-[#C82B11] flex items-center justify-center shrink-0"><i class="fas fa-tools" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="font-display text-lg font-extrabold text-[#0B0F19] mb-1">Built Around Your Stack</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Native REST/webhook adapters for CRM, ERP, WhatsApp, Tally, and Slack.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE CAPABILITIES EXPLORER — Fullscreen Split Pin (PRESERVED IDS & JS HOOKS) -->
+    <section id="services-pin-wrapper" class="relative bg-[#0A0C12] border-y border-white/10">
+      <div id="services-pin-panel" style="min-height:100vh; display:flex; align-items:center; position:relative; overflow:hidden;">
+        <div class="absolute inset-0 vt-grid-dark opacity-60 pointer-events-none"></div>
+        <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(circle at 75% 45%, rgba(255,77,46,0.12) 0%, transparent 55%), radial-gradient(circle at 20% 80%, rgba(37,99,235,0.12) 0%, transparent 55%);"></div>
+
+        <div class="max-w-7xl w-full mx-auto px-5 md:px-10 py-16 relative z-10 flex flex-col md:flex-row items-center gap-10 lg:gap-12">
+          <!-- LEFT: Dynamic Content -->
+          <div class="w-full md:w-[46%] flex flex-col justify-center text-white">
+            <div class="inline-flex items-center gap-2.5 mb-6 w-fit px-3.5 py-1.5 rounded-full bg-[#FF4D2E]/15 border border-[#FF4D2E]/30">
+              <span class="w-2 h-2 rounded-full bg-[#FF4D2E]"></span>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#FF4D2E]">Interactive Capability Deck</span>
             </div>
 
             <div id="split-content-wrap" style="transition: opacity 0.4s ease, transform 0.4s ease;">
-              <!-- Dynamic Content -->
-              <div id="split-num" style="font-size:5rem; font-weight:900; line-height:0.9; color:rgba(255,255,255,0.05); margin-bottom:1rem;">01</div>
-              <h3 id="split-title" class="text-3xl lg:text-4xl font-black mb-6 leading-tight text-white">AI Chatbot Development</h3>
-              <p id="split-desc" class="text-slate-400 text-lg leading-relaxed mb-8">We build customer support chatbots, WhatsApp bots, website live chat and multilingual assistants that speak your customers' language, plus appointment booking bots, so conversations happen and resolve, even while your team sleeps.</p>
+              <div id="split-num" class="font-mono text-6xl sm:text-7xl font-extrabold text-white/10 leading-none mb-3">01</div>
+              <h2 id="split-title" class="font-display text-3xl lg:text-4xl font-extrabold mb-5 leading-tight text-white">AI Chatbot Development</h2>
+              <p id="split-desc" class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">We build customer support chatbots, WhatsApp bots, website live chat and multilingual assistants that speak your customers' language, plus appointment booking bots, so conversations happen and resolve, even while your team sleeps.</p>
             </div>
 
             <!-- Progress Bar -->
-            <div class="mt-auto pt-8 border-t border-slate-800/50 w-full max-w-md">
-              <div class="flex justify-between text-xs font-bold uppercase tracking-widest text-slate-500 mb-3">
+            <div class="mt-auto pt-6 border-t border-white/15 w-full max-w-md">
+              <div class="flex justify-between font-mono text-xs font-bold uppercase tracking-widest text-slate-300 mb-3">
                 <span id="split-prog-label">1 of 7 Services</span>
-                <span id="split-prog-pct" class="text-[#00C8E6]">14%</span>
+                <span id="split-prog-pct" class="text-[#00D2FF]">14%</span>
               </div>
-              <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
-                <div id="split-prog-bar" class="h-full bg-gradient-to-r from-[#00C8E6] to-[#007CC3] rounded-full transition-all duration-300 w-[14%]"></div>
+              <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+                <div id="split-prog-bar" class="h-full bg-[#FF4D2E] rounded-full transition-all duration-300" style="width:14%;"></div>
               </div>
             </div>
-
           </div>
 
-          <!-- RIGHT: Image -->
-          <div class="w-full md:w-[55%] h-[50vh] md:h-[80%] relative rounded-[2rem] overflow-hidden shadow-2xl border border-slate-800 group">
-            <!-- Decorative corner accent -->
-            <div class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-[#00C8E6]/20 to-transparent z-20"></div>
-            
-            <div class="absolute inset-0 bg-[#0a1020]/20 z-10 group-hover:bg-transparent transition-colors duration-500"></div>
-            
+          <!-- RIGHT: Visual Frame -->
+          <div class="w-full md:w-[54%] relative rounded-[28px] overflow-hidden shadow-2xl border border-white/15 bg-[#121622] aspect-[16/10] group">
+            <div class="absolute inset-0 bg-[#0A0C12]/20 z-10 group-hover:bg-transparent transition-colors duration-500 pointer-events-none"></div>
             <div id="split-img-wrap" class="w-full h-full relative" style="transition: opacity 0.4s ease, transform 0.6s ease-out;">
-              <img id="split-img" src="../images/ai_chatbot.png" alt="AI Chatbot Development" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" />
+              <img loading="lazy" decoding="async" width="1024" height="1024" id="split-img" src="/images/ai_chatbot.webp" alt="AI Development Interactive Service Preview" class="w-full h-full object-cover" />
             </div>
-            
-            <!-- Scroll Hint -->
-            <div id="split-scroll-hint" class="absolute bottom-6 right-6 z-20 bg-black/50 backdrop-blur-md border border-white/10 text-white text-xs font-bold uppercase tracking-widest px-5 py-3 rounded-full flex items-center gap-3 transition-opacity duration-500">
-              <i class="fas fa-mouse text-[#00C8E6]"></i> Scroll to explore
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Post-pin spacer to transition back to white background smoothly -->
-    <div style="height:120px; background:linear-gradient(to bottom, #0a1020, #ffffff); text-align:center; padding-top:40px;">
-        <a href="../contact.html" class="vt-btn-primary shadow-lg shadow-[#007CC3]/20">Discuss Your AI Project</a>
-    </div>
-
-    <!-- 4. WHO IT'S FOR -->
-    <section class="py-24 bg-[#0D1B3E] text-white border-t border-[#1044C8]/30">
-      <div class="max-w-[900px] mx-auto px-6 md:px-10 text-center reveal-up">
-        <span class="inline-block py-1 px-3 rounded-full border border-[#00C8E6]/30 text-[#00C8E6] text-xs font-bold uppercase tracking-widest mb-6">Who It's For</span>
-        <h2 class="text-4xl md:text-5xl font-black mb-8">Built for Ambitious Brands</h2>
-        <p class="text-lg text-slate-300 leading-relaxed mb-10 mx-auto">For startups, growing businesses, and established brands ready to leverage artificial intelligence to automate workflows, scale operations, and deliver next-generation experiences.</p>
-        <a href="../contact.html" class="vt-btn-primary shadow-lg shadow-[#00C8E6]/20 bg-[#00C8E6] hover:bg-white hover:text-[#0D1B3E] transition-colors border-none">Book a Free Product Demo</a>
-      </div>
-    </section>
-
-    <!-- 5. FAQ SECTION -->
-    <section class="py-24 bg-white border-t border-slate-100">
-      <div class="max-w-[900px] mx-auto px-6 md:px-10">
-        <div class="text-center mb-16 reveal-up">
-          <h2 class="text-3xl md:text-5xl font-black text-[#0D1B3E]">Frequently Asked <span class="text-[#00C8E6]">Questions</span></h2>
-        </div>
-
-        <div class="space-y-4">
-          <!-- FAQ 1 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">What can an AI chatbot actually handle for my business?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">It can answer customer questions, book appointments, qualify leads and provide support instantly, handling repetitive conversations so your team can focus on what needs a human.</p>
-            </div>
-          </div>
-          <!-- FAQ 2 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">Do you build AI on our existing data, or is it generic?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">We train and fine-tune the AI on your actual business data, documents and processes, so responses are accurate and specific to you, not generic.</p>
-            </div>
-          </div>
-          <!-- FAQ 3 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">How long does it take to build and deploy an AI solution?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">Timelines vary by complexity, but most chatbot or automation projects are live within 3-6 weeks.</p>
-            </div>
-          </div>
-          <!-- FAQ 4 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">Is our business data kept private and secure?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">Yes, your data is handled securely and used only to power your specific AI solution, never shared or used elsewhere.</p>
-            </div>
-          </div>
-          <!-- FAQ 5 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">Can AI integrate with tools we already use, like our CRM?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">Yes, we integrate AI directly with your existing CRM, calendar, WhatsApp and other business tools.</p>
-            </div>
-          </div>
-          <!-- FAQ 6 -->
-          <div class="border border-slate-200 rounded-2xl bg-white overflow-hidden reveal-up">
-            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center bg-slate-50 hover:bg-slate-100 transition-colors">
-              <span class="font-bold text-[#0D1B3E]">Do we need technical knowledge to use or manage the AI once it's built?</span>
-              <i class="fas fa-plus text-[#00C8E6] transition-transform duration-300"></i>
-            </button>
-            <div class="faq-content px-6 py-0 max-h-0 opacity-0 transition-all duration-300">
-              <p class="text-slate-600 pb-5 leading-relaxed">No, we build these to be simple to manage, and provide training and support so your team can run it confidently.</p>
+            <div id="split-scroll-hint" class="absolute bottom-5 right-5 z-20 bg-[#0A0C12]/90 backdrop-blur-md border border-white/20 text-white font-mono text-[11px] font-bold uppercase tracking-widest px-4 py-2.5 rounded-full flex items-center gap-2.5 transition-opacity duration-500">
+              <i class="fas fa-mouse text-[#00D2FF]" aria-hidden="true"></i> <span>Scroll to explore</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. FINAL CTA -->
-    <section class="py-32 bg-white text-center border-t border-slate-100">
-      <div class="max-w-[800px] mx-auto px-6 md:px-10 reveal-up">
-        <h2 class="text-3xl md:text-5xl font-black text-[#0D1B3E] mb-6 leading-tight">The future is written by those who build it today.</h2>
-        <p class="text-lg text-slate-500 mb-10">Let's create intelligent experiences that think, learn, and grow with your business.</p>
-        <a href="../contact.html" class="vt-btn-primary shadow-xl shadow-[#00C8E6]/20 px-10 py-4 text-lg">Discuss Your AI Project</a>
+    <!-- 4. ARCHITECTURE PIPELINE BLUEPRINT (OBSIDIAN #0A0C12) -->
+    <section class="relative py-20 md:py-28 bg-[#0A0C12] text-[#FAF8F5] border-b border-white/10 overflow-hidden">
+      <div class="absolute inset-0 vt-grid-dark opacity-50 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-5 md:px-10 relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#00D2FF] block mb-3">02 // Architecture Blueprint</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-tight">Four-Layer AI Execution Pipeline</h2>
+          </div>
+          <a href="/contact#consultation" class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-white border border-white/25 px-5 py-3 rounded-full hover:bg-[#FF4D2E] hover:border-[#FF4D2E] transition-colors shrink-0">
+            Book Architecture Review <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="vt-spotlight-card p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="px-3 py-1 rounded-full bg-[#FF4D2E]/15 border border-[#FF4D2E]/30 font-mono text-[10px] font-bold text-[#FF4D2E] uppercase">01 // Ingest</span>
+                <i class="fas fa-layer-group text-[#FF4D2E]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-white mb-3">Context &amp; Streams</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Normalize PDFs, SQL schemas, WhatsApp payloads, and live VoIP audio into clean, permission-tagged embeddings and structured triggers.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-[10px] text-slate-300 uppercase tracking-wider">Webhooks · OCR · Chunking</div>
+          </div>
+
+          <div class="vt-spotlight-card p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="px-3 py-1 rounded-full bg-[#00D2FF]/15 border border-[#00D2FF]/30 font-mono text-[10px] font-bold text-[#00D2FF] uppercase">02 // Reason</span>
+                <i class="fas fa-brain text-[#00D2FF]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-white mb-3">Retrieval &amp; Routing</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Combine hybrid vector + keyword retrieval with intelligent multi-model routing across OpenAI, Claude, and Gemini for optimal speed and cost.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-[10px] text-slate-300 uppercase tracking-wider">Hybrid RAG · Model Router</div>
+          </div>
+
+          <div class="vt-spotlight-card p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="px-3 py-1 rounded-full bg-[#2563EB]/20 border border-[#2563EB]/40 font-mono text-[10px] font-bold text-[#60A5FA] uppercase">03 // Coordinate</span>
+                <i class="fas fa-network-wired text-[#60A5FA]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-white mb-3">Deterministic Actions</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Execute schema-validated tool calls—updating CRM records, booking calendars, issuing quotes, and syncing ERP tables reliably.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-[10px] text-slate-300 uppercase tracking-wider">JSON Schema · Retry Queues</div>
+          </div>
+
+          <div class="vt-spotlight-card p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="px-3 py-1 rounded-full bg-[#FF4D2E]/15 border border-[#FF4D2E]/30 font-mono text-[10px] font-bold text-[#FF4D2E] uppercase">04 // Guardrail</span>
+                <i class="fas fa-shield-halved text-[#FF4D2E]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-white mb-3">Eval &amp; Governance</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Enforce tenant RBAC filters, PII redaction, golden evaluation tests, token budget limits, and warm human-in-the-loop escalation.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-[10px] text-slate-300 uppercase tracking-wider">RBAC · Audit Logs · Evals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AEO SUMMARY, COMPARISON, UNIFIED FAQ & CLUSTER LINKS (WARM IVORY #FAF8F5) -->
+    <section class="py-20 md:py-28 bg-[#FAF8F5] text-[#0B0F19]" data-vt-enriched="true">
+      <div class="max-w-7xl mx-auto px-5 md:px-10 space-y-16">
+        <!-- Answer-First Direct Definition -->
+        <div class="max-w-5xl mx-auto space-y-6">
+          <div class="text-center">
+            <span class="vt-section-label">03 // Overview &amp; Standards</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B0F19]">Production AI Systems vs. Generic Wrappers</h2>
+          </div>
+          <div class="vt-aeo-summary">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#C82B11] mb-2">
+              <i class="fas fa-compass" aria-hidden="true"></i> <span>Overview · AI Development &amp; Autonomous Systems</span>
+            </div>
+            <p class="text-[#0B0F19] text-base leading-relaxed font-medium">Vybtek engineers custom AI systems that execute real operational work—building autonomous tool-calling agents, private enterprise RAG search, 24/7 AI receptionists, and automated CRM/WhatsApp pipelines on OpenAI, Anthropic Claude, and Google Gemini.</p>
+          </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="vt-table-wrap max-w-5xl mx-auto shadow-sm">
+          <table class="vt-table">
+            <thead>
+              <tr>
+                <th>Engineering Layer</th>
+                <th>Generic Prompt Wrapper</th>
+                <th>Vybtek Production AI Standard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-bold text-[#0B0F19]">Knowledge Grounding</td>
+                <td>Unverified model guesses without document proof</td>
+                <td class="font-semibold text-[#2563EB]">Private hybrid RAG with inline page citations &amp; RBAC filtering</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0B0F19]">System Integration</td>
+                <td>Isolated chat window detached from company databases</td>
+                <td class="font-semibold text-[#2563EB]">Authenticated API/webhook actions across CRM, ERP, WhatsApp &amp; calendars</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0B0F19]">Data Security</td>
+                <td>Prompts exposed to public training or unlogged channels</td>
+                <td class="font-semibold text-[#2563EB]">Zero-retention enterprise API tiers, PII scrubbing, and audit logs</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0B0F19]">Reliability &amp; Cost</td>
+                <td>Single-provider outages and unmonitored flagship token spend</td>
+                <td class="font-semibold text-[#2563EB]">Multi-model failover, semantic caching, and per-workflow telemetry</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Unified Interactive FAQ Grid -->
+        <div class="max-w-5xl mx-auto space-y-8">
+          <div class="text-center">
+            <span class="vt-section-label">04 // Frequently Asked Questions</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0B0F19]">AI Engineering &amp; Deployment FAQ</h2>
+          </div>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <button type="button" class="faq-question">What is the difference between a generic AI wrapper and a Vybtek system?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">Generic wrappers expose raw prompt windows with zero data isolation. Vybtek builds permissioned API agents, private RAG search with citations, fallback validation, and full CRM integration.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">How do you protect proprietary company data?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">We deploy over commercial enterprise API tiers or private cloud endpoints with zero training retention, PII scrubbing, and strict tenant RBAC.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">How fast can we ship a production AI workflow?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">Focused single-workflow pilots typically move from discovery to live staging in 3 to 5 weeks.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">Can AI agents work alongside WhatsApp, Slack, and custom ERPs?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">Yes, our agents trigger verified REST/webhook actions across customer channels and back-office databases.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">Do you build AI on our existing data, or is it generic?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">We index and ground the AI strictly on your business documents, pricing matrices, and CRM processes so responses stay accurate and specific to your organization.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">Do we need technical staff to manage the AI once deployed?<i class="fas fa-plus faq-icon" aria-hidden="true"></i></button>
+              <div class="faq-answer">No. We ship clean admin controls for updating documents, reviewing agent logs, and adjusting escalations, backed by team onboarding and support.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connected Sub-Capabilities Cluster -->
+        <div class="max-w-5xl mx-auto bg-white rounded-[28px] p-6 sm:p-8 border border-[#0A0C12]/10 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-3">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#C82B11]">Specialized AI Services &amp; Case Proof</div>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="/services/ai-dev/agents" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>AI Agents</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/rag" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>Enterprise RAG</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/automation" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>Workflow Automation</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/chatbot" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>Custom Chatbots</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/voicebot" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>AI Voicebots</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/llm-integration" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>LLM Integration</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/services/ai-dev/consulting" class="px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#0A0C12]/10 text-xs font-bold text-[#0B0F19] hover:border-[#FF4D2E] hover:text-[#C82B11] transition-colors inline-flex items-center gap-2">
+                <span>AI Consulting</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+              <a href="/project-patientxpress" class="px-4 py-2.5 rounded-xl bg-[#0A0C12] text-white text-xs font-bold hover:bg-[#2563EB] transition-colors inline-flex items-center gap-2">
+                <span>PatientXpress Case Study</span> <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <a href="/contact#consultation" class="px-6 py-3.5 rounded-full bg-[#FF4D2E] text-white text-xs font-extrabold uppercase tracking-wider hover:bg-[#2563EB] transition-colors text-center shrink-0 min-h-[44px] inline-flex items-center justify-center">
+            Start AI Scope
+          </a>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <footer><special-footer></special-footer></footer>
-
-  <script src="../animations.js"></script>
-  
-  <script>
+  <special-footer>
+  <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20">
+      <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15">
+        <div class="text-center md:text-left">
+          <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+          <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search and paid pipeline.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/contact#consultation" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Book Free Strategy Call</a>
+          <a href="/contact#quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider">Request Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-y-14 gap-x-8 pb-16">
+      <div class="lg:col-span-4 space-y-4">
+        <a href="/" class="inline-block bg-white px-4 py-2 rounded-xl" aria-label="Vybtek Home"><img src="/images/logo.png" alt="Vybtek IT Solutions" width="150" height="29" class="h-7 w-auto object-contain" /></a>
+        <p class="text-slate-300 text-sm leading-relaxed">319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001 · <a href="mailto:support@vybtek.com">support@vybtek.com</a> · <a href="tel:+918000530501">+91 80005 30501</a></p>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 text-xs">
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Agency</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/careers">Careers</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/projects">Case Studies</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Services</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/services/branding">Branding Studio</a></li>
+            <li><a href="/services/digital-marketing">Marketing &amp; GEO</a></li>
+            <li><a href="/services/ai-development">AI Development</a></li>
+            <li><a href="/services/website-development">Web Design &amp; Dev</a></li>
+            <li><a href="/services/app-development">App Development</a></li>
+            <li><a href="/services/software-development">Custom Software</a></li>
+            <li><a href="/services/ui-ux">UI/UX Systems</a></li>
+            <li><a href="/services/cloud-infrastructure">Cloud DevOps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Products</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/products/erp">VybCore ERP</a></li>
+            <li><a href="/products/crm">Enterprise CRM</a></li>
+            <li><a href="/products/ai-chatbot">AI Chatbots</a></li>
+            <li><a href="/products/ai-transcription">AI Transcription</a></li>
+            <li><a href="https://sargam.vybtek.com" target="_blank" rel="noopener">Sargam (Song Studio)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Industries</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/industries#healthcare">Healthcare</a></li>
+            <li><a href="/industries#education">Education</a></li>
+            <li><a href="/industries#real-estate">Real Estate</a></li>
+            <li><a href="/industries#ecommerce">E-Commerce</a></li>
+            <li><a href="/industries#manufacturing">Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-4">Resources</h3>
+          <ul class="space-y-2.5 text-slate-300">
+            <li><a href="/blog">Insights Journal</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/resources">Guides &amp; Playbooks</a></li>
+            <li><a href="/consultation">Consultation</a></li>
+            <li><a href="/sitemap">Site Directory</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 bg-black/30 text-center font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Vybtek IT Solutions. All Rights Reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/legal/privacy">Privacy</a>
+          <a href="/legal/terms">Terms</a>
+          <a href="/legal/refund">Refund Policy</a>
+          <a href="/legal/cookie">Cookie Policy</a>
+          <a href="/legal/disclaimer">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</special-footer>
+<script>
     // FAQ Accordion Logic
     document.querySelectorAll('.faq-btn').forEach(btn => {
       btn.addEventListener('click', () => {

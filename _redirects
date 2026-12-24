@@ -1,0 +1,23 @@
+# Legacy deleted service URLs -> clean canonical service hubs (Netlify Pretty URLs safe)
+/software      /services/software-development   301!
+/software/     /services/software-development   301!
+/design        /services/graphic-design         301!
+/design/       /services/graphic-design         301!
+/marketing     /services/digital-marketing      301!
+/marketing/    /services/digital-marketing      301!
+/techsupport   /services/it-consulting          301!
+/techsupport/  /services/it-consulting          301!
+/outsourcing   /services                        301!
+/outsourcing/  /services                        301!
+
+# Retired UK subfolder -> global canonical root
+/uk            /                                301!
+/uk/*          /                                301!
+
+# Convenience shortcut aliases
+/branding      /services/branding               301!
+/ai            /services/ai-development         301!
+/erp           /products/erp                    301!
+/crm           /products/crm                    301!
+/privacy       /legal/privacy                   301!
+/terms         /legal/terms                     301!
