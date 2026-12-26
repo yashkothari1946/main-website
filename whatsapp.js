@@ -32,7 +32,7 @@
           </div>
           <div style="display:flex;gap:8px;margin-top:4px;">
             <a href="tel:+918000530501" style="flex:1;min-height:40px;border-radius:10px;background:#0A0C12;color:#FFFFFF;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;"><i class="fas fa-phone-alt"></i> Call Desk</a>
-            <a href="/contact#consultation" style="flex:1;min-height:40px;border-radius:10px;background:#FF4D2E;color:#FFFFFF;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;"><i class="fas fa-calendar-check"></i> Book Call</a>
+            <a href="/contact#consultation" style="flex:1;min-height:40px;border-radius:10px;background:#0052CC;color:#FFFFFF;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;"><i class="fas fa-calendar-check"></i> Book Call</a>
           </div>
         </div>
         <div class="chat-footer">

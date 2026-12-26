@@ -53,7 +53,7 @@ const SEGMENT_HUB_MAP = {
 
 function getHeaderMarkup() {
   return `
-    <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#0A0C12]/95 text-[#FAF8F5] transition-all duration-300 header-main">
+    <header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-xl border-b border-white/10 bg-[#060B18]/95 text-[#F6F9FE] transition-all duration-300 header-main">
       <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-10 py-2.5 md:py-3.5 flex items-center justify-between gap-2 sm:gap-3">
         <a href="/" class="flex items-center shrink-0 bg-white px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl shadow-sm" aria-label="Vybtek Home">
           <img src="/images/logo.png" alt="Vybtek IT Solutions Logo" width="144" height="28" class="h-5 sm:h-6 md:h-7 w-auto object-contain" />
@@ -72,10 +72,10 @@ function getHeaderMarkup() {
             </span>
           </button>
           <button id="vt-global-btn-mob" type="button" data-vt-global-trigger="true" aria-haspopup="dialog" aria-expanded="false" aria-label="Language, Currency and Global Hubs" class="vt-hdr-control min-h-[44px] h-11 px-2.5 sm:px-3 rounded-full inline-flex items-center gap-1 font-mono text-[10px] font-bold uppercase tracking-wider transition-all whitespace-nowrap">
-            <i class="fas fa-globe text-[#FF4D2E] text-xs" aria-hidden="true"></i>
+            <i class="fas fa-globe text-[#00C8FF] text-xs" aria-hidden="true"></i>
             <span data-vt-global-badge>EN · $</span>
           </button>
-          <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="text-[#FAF8F5] hover:text-[#FF4D2E] text-xl sm:text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg focus:outline-none">
+          <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="text-[#F6F9FE] hover:text-[#00C8FF] text-xl sm:text-2xl min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg focus:outline-none">
             <i class="fas fa-bars" aria-hidden="true"></i>
           </button>
         </div>
@@ -83,25 +83,25 @@ function getHeaderMarkup() {
         <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-4 xl:gap-5 shrink-0">
           <ul class="flex gap-4 xl:gap-5 items-center text-[11px] font-bold uppercase tracking-wider text-slate-200 nav-list whitespace-nowrap font-mono">
             <li class="relative nav-dropdown-item shrink-0">
-              <a href="/services" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors nav-link whitespace-nowrap" aria-haspopup="true" aria-expanded="false">
+              <a href="/services" class="flex items-center gap-1.5 hover:text-[#00C8FF] transition-colors nav-link whitespace-nowrap" aria-haspopup="true" aria-expanded="false">
                 What We Do <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i>
               </a>
               <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-64 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden font-sans normal-case before:content-[''] before:absolute before:-top-[16px] before:left-0 before:w-full before:h-[20px]">
-                <a href="/services" class="block px-3.5 py-2.5 hover:bg-white/10 rounded-xl text-[#FF4D2E] font-extrabold text-xs tracking-wide uppercase transition-colors border-b border-white/10 mb-1">All Services Hub</a>
+                <a href="/services" class="block px-3.5 py-2.5 hover:bg-white/10 rounded-xl text-[#00C8FF] font-extrabold text-xs tracking-wide uppercase transition-colors border-b border-white/10 mb-1">All Services Hub</a>
                 <a href="/services/branding" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">Branding &amp; Creative Studio</a>
                 <a href="/services/digital-marketing" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">Digital Marketing &amp; GEO</a>
                 <a href="/services/ai-development" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">AI Agents &amp; Automation</a>
                 <a href="/services/website-development" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">Website Engineering</a>
                 <a href="/services/app-development" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">Mobile Apps</a>
                 <a href="/services/software-development" class="block px-3.5 py-2 hover:bg-white/10 rounded-xl text-white font-semibold text-sm transition-colors">Custom ERP &amp; Software</a>
-                <a href="/products" class="block px-3.5 py-2.5 hover:bg-white/10 rounded-xl text-[#00D2FF] font-extrabold text-xs tracking-wide uppercase transition-colors border-t border-white/10 mt-1">Vybtek Products</a>
+                <a href="/products" class="block px-3.5 py-2.5 hover:bg-white/10 rounded-xl text-[#00C8FF] font-extrabold text-xs tracking-wide uppercase transition-colors border-t border-white/10 mt-1">Vybtek Products</a>
               </div>
             </li>
 
-            <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#FF4D2E] transition-colors whitespace-nowrap">Industries</a></li>
+            <li class="shrink-0"><a href="/industries" class="nav-link hover:text-[#00C8FF] transition-colors whitespace-nowrap">Industries</a></li>
 
             <li class="relative nav-dropdown-item shrink-0">
-              <button type="button" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors cursor-pointer nav-link bg-transparent border-0 p-0 font-bold uppercase tracking-wider text-[11px] whitespace-nowrap font-mono" aria-haspopup="true" aria-expanded="false">
+              <button type="button" class="flex items-center gap-1.5 hover:text-[#00C8FF] transition-colors cursor-pointer nav-link bg-transparent border-0 p-0 font-bold uppercase tracking-wider text-[11px] whitespace-nowrap font-mono" aria-haspopup="true" aria-expanded="false">
                 Agency <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i>
               </button>
               <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-48 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden font-sans normal-case before:content-[''] before:absolute before:-top-[16px] before:left-0 before:w-full before:h-[20px]">
@@ -113,7 +113,7 @@ function getHeaderMarkup() {
             </li>
 
             <li class="relative nav-dropdown-item shrink-0">
-              <button type="button" class="flex items-center gap-1.5 hover:text-[#FF4D2E] transition-colors cursor-pointer nav-link bg-transparent border-0 p-0 font-bold uppercase tracking-wider text-[11px] whitespace-nowrap font-mono" aria-haspopup="true" aria-expanded="false">
+              <button type="button" class="flex items-center gap-1.5 hover:text-[#00C8FF] transition-colors cursor-pointer nav-link bg-transparent border-0 p-0 font-bold uppercase tracking-wider text-[11px] whitespace-nowrap font-mono" aria-haspopup="true" aria-expanded="false">
                 Insights <i class="fas fa-chevron-down text-[9px]" aria-hidden="true"></i>
               </button>
               <div class="nav-dropdown-panel absolute left-0 top-[calc(100%+12px)] w-52 bg-[#121622] border border-white/15 shadow-2xl rounded-2xl p-2.5 hidden font-sans normal-case before:content-[''] before:absolute before:-top-[16px] before:left-0 before:w-full before:h-[20px]">
@@ -123,8 +123,8 @@ function getHeaderMarkup() {
               </div>
             </li>
 
-            <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#FF4D2E] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
-            <li class="shrink-0"><a href="/contact#consultation" data-cta="header_consult" class="bg-[#FF4D2E] text-white px-4 xl:px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#2563EB] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
+            <li class="shrink-0"><a href="/contact" class="nav-link hover:text-[#00C8FF] transition-colors text-slate-200 font-bold whitespace-nowrap">Contact Us</a></li>
+            <li class="shrink-0"><a href="/contact#consultation" data-cta="header_consult" class="bg-[#0052CC] text-white px-4 xl:px-5 py-2.5 rounded-full font-extrabold text-[11px] uppercase tracking-wider hover:bg-[#003B99] transition-all shadow-lg inline-block whitespace-nowrap">Book Free Call</a></li>
           </ul>
 
           <!-- Desktop Theme & Global Language/Currency Cluster -->
@@ -140,7 +140,7 @@ function getHeaderMarkup() {
               </span>
             </button>
             <button id="vt-global-btn" type="button" data-vt-global-trigger="true" aria-haspopup="dialog" aria-expanded="false" aria-label="Global Language, Currency and Studios" class="vt-hdr-control h-11 px-3.5 rounded-full inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider transition-all whitespace-nowrap shrink-0">
-              <i class="fas fa-globe text-[#FF4D2E] text-xs" aria-hidden="true"></i>
+              <i class="fas fa-globe text-[#00C8FF] text-xs" aria-hidden="true"></i>
               <span data-vt-global-badge>EN · $</span>
               <i class="fas fa-chevron-down text-[9px] opacity-75" aria-hidden="true"></i>
             </button>
@@ -153,17 +153,17 @@ function getHeaderMarkup() {
 
 function getFooterMarkup() {
   return `
-    <footer class="bg-[#0A0C12] text-[#FAF8F5] relative overflow-hidden border-t border-white/10 pt-20">
+    <footer class="bg-[#060B18] text-[#F6F9FE] relative overflow-hidden border-t border-white/10 pt-20">
       <div class="max-w-7xl mx-auto px-6 md:px-10 mb-20 relative z-10">
         <div class="p-8 md:p-14 rounded-[32px] flex flex-col md:flex-row items-center justify-between gap-10 bg-[#121622] border border-white/15 relative overflow-hidden">
           <div class="relative z-10 text-center md:text-left">
-            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] block mb-3">Launch Your Growth Sprint</span>
-            <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#FF4D2E]">Attention?</span></h2>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] block mb-3">Launch Your Growth Sprint</span>
+            <h2 class="font-display text-3xl md:text-5xl font-extrabold mb-3 tracking-tight text-white">Ready to Command <span class="text-[#00C8FF]">Attention?</span></h2>
             <p class="text-slate-300 font-medium max-w-lg text-sm md:text-base">Partner with Vybtek brand strategists, growth marketers, and AI engineers to capture organic search, paid pipeline, and category authority.</p>
           </div>
           <div class="relative z-10 flex flex-wrap justify-center gap-3">
-            <a href="/contact#consultation" data-cta="footer_consult" class="bg-[#FF4D2E] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider hover:bg-[#2563EB] transition-all shadow-lg">Book Free Strategy Call</a>
-            <a href="/contact#quote" data-cta="footer_quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider hover:bg-white hover:text-[#0A0C12] transition-all">Request Quote</a>
+            <a href="/contact#consultation" data-cta="footer_consult" class="bg-[#0052CC] text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider hover:bg-[#003B99] transition-all shadow-lg">Book Free Strategy Call</a>
+            <a href="/contact#quote" data-cta="footer_quote" class="bg-white/10 border border-white/25 text-white px-7 py-4 rounded-full font-bold uppercase text-[11px] tracking-wider hover:bg-white hover:text-[#060B18] transition-all">Request Quote</a>
           </div>
         </div>
       </div>
@@ -177,16 +177,16 @@ function getFooterMarkup() {
             AI-first creative agency, full-funnel growth marketing partner, and custom software engineering studio building high-converting brands.
           </p>
           <div class="space-y-2.5 text-slate-300 text-xs font-medium">
-            <p class="flex items-start gap-3"><i class="fas fa-envelope text-[#FF4D2E] mt-0.5" aria-hidden="true"></i> <a href="mailto:support@vybtek.com" class="hover:text-white">support@vybtek.com</a></p>
-            <p class="flex items-start gap-3"><i class="fas fa-phone text-[#FF4D2E] mt-0.5" aria-hidden="true"></i> <a href="tel:+918000530501" class="hover:text-white">+91 80005 30501</a></p>
-            <p class="flex items-start gap-3"><i class="fas fa-location-dot text-[#FF4D2E] mt-0.5" aria-hidden="true"></i> <span>319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001</span></p>
-            <p class="flex items-start gap-3"><i class="fas fa-clock text-[#FF4D2E] mt-0.5" aria-hidden="true"></i> <span>Mon – Fri: 9:00 AM – 6:00 PM IST</span></p>
+            <p class="flex items-start gap-3"><i class="fas fa-envelope text-[#00C8FF] mt-0.5" aria-hidden="true"></i> <a href="mailto:support@vybtek.com" class="hover:text-white">support@vybtek.com</a></p>
+            <p class="flex items-start gap-3"><i class="fas fa-phone text-[#00C8FF] mt-0.5" aria-hidden="true"></i> <a href="tel:+918000530501" class="hover:text-white">+91 80005 30501</a></p>
+            <p class="flex items-start gap-3"><i class="fas fa-location-dot text-[#00C8FF] mt-0.5" aria-hidden="true"></i> <span>319, Amritshree, Ashok Nagar, Udaipur, Rajasthan 313001</span></p>
+            <p class="flex items-start gap-3"><i class="fas fa-clock text-[#00C8FF] mt-0.5" aria-hidden="true"></i> <span>Mon – Fri: 9:00 AM – 6:00 PM IST</span></p>
           </div>
           <form class="footer-subscribe-form pt-2 max-w-sm" novalidate>
-            <label for="footer-newsletter-email" class="block font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00D2FF] mb-2">Growth &amp; AI Playbook Briefing</label>
+            <label for="footer-newsletter-email" class="block font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-2">Growth &amp; AI Playbook Briefing</label>
             <div class="flex gap-2">
-              <input id="footer-newsletter-email" type="email" required placeholder="Work email address" class="flex-1 min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#121622] border border-white/20 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-[#FF4D2E]" />
-              <button type="submit" class="min-h-[44px] px-4 py-2.5 rounded-xl bg-[#2563EB] hover:bg-[#FF4D2E] text-white text-xs font-extrabold uppercase tracking-wider transition-colors shrink-0">Join</button>
+              <input id="footer-newsletter-email" type="email" required placeholder="Work email address" class="flex-1 min-w-0 min-h-[44px] px-3.5 py-2.5 rounded-xl bg-[#121622] border border-white/20 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-[#00C8FF]" />
+              <button type="submit" class="min-h-[44px] px-4 py-2.5 rounded-xl bg-[#0052CC] hover:bg-[#003B99] text-white text-xs font-extrabold uppercase tracking-wider transition-colors shrink-0">Join</button>
             </div>
             <p class="footer-subscribe-msg text-[11px] mt-1.5 text-slate-300 hidden" aria-live="polite"></p>
           </form>
@@ -194,7 +194,7 @@ function getFooterMarkup() {
 
         <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
           <div>
-            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-5">Agency</h3>
+            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-5">Agency</h3>
             <ul class="space-y-3">
               <li><a href="/about" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">About Us</a></li>
               <li><a href="/careers" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Careers</a></li>
@@ -205,7 +205,7 @@ function getFooterMarkup() {
           </div>
 
           <div>
-            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-5">Services</h3>
+            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-5">Services</h3>
             <ul class="space-y-3">
               <li><a href="/services/branding" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Branding Studio</a></li>
               <li><a href="/services/digital-marketing" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Marketing &amp; GEO</a></li>
@@ -219,7 +219,7 @@ function getFooterMarkup() {
           </div>
 
           <div>
-            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-5">Products</h3>
+            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-5">Products</h3>
             <ul class="space-y-3">
               <li><a href="/products" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">All Products</a></li>
               <li><a href="/products/erp" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">VybCore ERP</a></li>
@@ -231,7 +231,7 @@ function getFooterMarkup() {
           </div>
 
           <div>
-            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-5">Industries</h3>
+            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-5">Industries</h3>
             <ul class="space-y-3">
               <li><a href="/industries#healthcare" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Healthcare</a></li>
               <li><a href="/industries#education" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Education</a></li>
@@ -242,7 +242,7 @@ function getFooterMarkup() {
           </div>
 
           <div>
-            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#FF4D2E] mb-5">Resources</h3>
+            <h3 class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#00C8FF] mb-5">Resources</h3>
             <ul class="space-y-3">
               <li><a href="/blog" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">Insights Journal</a></li>
               <li><a href="/faq" class="footer-link text-slate-300 hover:text-white transition-colors text-xs font-semibold">FAQ</a></li>
@@ -257,7 +257,7 @@ function getFooterMarkup() {
       <div class="border-t border-white/10 py-5 bg-[#0D1018]">
         <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px] font-mono text-slate-300" data-no-i18n="true">
-            <span class="inline-flex items-center gap-1.5 text-[#00D2FF] font-bold uppercase tracking-wider">
+            <span class="inline-flex items-center gap-1.5 text-[#00C8FF] font-bold uppercase tracking-wider">
               <span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span> Global Delivery
             </span>
             <span>Udaipur <strong class="text-white vt-clock-val" data-vt-clock="ist">--:--</strong></span>
@@ -266,7 +266,7 @@ function getFooterMarkup() {
             <span>Dubai <strong class="text-white vt-clock-val" data-vt-clock="gst">--:--</strong></span>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <button type="button" data-vt-theme-btn="true" aria-label="Switch Day or Night Mode" aria-pressed="false" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full bg-white/10 border border-white/15 hover:border-[#FF4D2E] font-mono text-[10px] font-bold uppercase tracking-wider text-slate-200 min-h-[36px] transition-colors">
+            <button type="button" data-vt-theme-btn="true" aria-label="Switch Day or Night Mode" aria-pressed="false" class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full bg-white/10 border border-white/15 hover:border-[#00C8FF] font-mono text-[10px] font-bold uppercase tracking-wider text-slate-200 min-h-[36px] transition-colors">
               <span class="vt-sky-switch vt-sky-switch--mini" aria-hidden="true">
                 <span class="vt-sky-track">
                   <span class="vt-sky-stars"><i></i><i></i><i></i></span>
@@ -279,8 +279,8 @@ function getFooterMarkup() {
               </span>
               <span data-vt-theme-label>Day</span>
             </button>
-            <button type="button" data-vt-global-trigger="true" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 hover:border-[#FF4D2E] font-mono text-[10px] font-bold uppercase tracking-wider text-slate-200 min-h-[34px] transition-colors">
-              <i class="fas fa-globe text-[#FF4D2E]" aria-hidden="true"></i>
+            <button type="button" data-vt-global-trigger="true" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 hover:border-[#00C8FF] font-mono text-[10px] font-bold uppercase tracking-wider text-slate-200 min-h-[34px] transition-colors">
+              <i class="fas fa-globe text-[#00C8FF]" aria-hidden="true"></i>
               <span data-vt-global-badge>EN · $</span>
             </button>
           </div>
@@ -301,9 +301,9 @@ function getFooterMarkup() {
           </div>
 
           <div class="flex items-center gap-3">
-            <a href="https://www.linkedin.com/company/vybtek" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on LinkedIn" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#FF4D2E] hover:border-[#FF4D2E] transition-all text-slate-200 hover:text-white"><i class="fab fa-linkedin-in text-xs" aria-hidden="true"></i></a>
-            <a href="https://www.instagram.com/vybtek_it/" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on Instagram" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#FF4D2E] hover:border-[#FF4D2E] transition-all text-slate-200 hover:text-white"><i class="fab fa-instagram text-xs" aria-hidden="true"></i></a>
-            <a href="https://www.facebook.com/p/VybTek-It-Solutions-61572940687826/" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on Facebook" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#FF4D2E] hover:border-[#FF4D2E] transition-all text-slate-200 hover:text-white"><i class="fab fa-facebook-f text-xs" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/company/vybtek" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on LinkedIn" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#0052CC] hover:border-[#0052CC] transition-all text-slate-200 hover:text-white"><i class="fab fa-linkedin-in text-xs" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/vybtek_it/" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on Instagram" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#0052CC] hover:border-[#0052CC] transition-all text-slate-200 hover:text-white"><i class="fab fa-instagram text-xs" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/p/VybTek-It-Solutions-61572940687826/" target="_blank" rel="noopener noreferrer" aria-label="Vybtek on Facebook" class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-[#0052CC] hover:border-[#0052CC] transition-all text-slate-200 hover:text-white"><i class="fab fa-facebook-f text-xs" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -492,7 +492,7 @@ class SpecialHeader extends HTMLElement {
     mobileMenu.setAttribute("role", "dialog");
     mobileMenu.setAttribute("aria-modal", "true");
     mobileMenu.setAttribute("aria-label", "Smart Navigation Drawer");
-    mobileMenu.className = "fixed top-0 right-0 h-full w-[90vw] max-w-[390px] bg-[#0A0C12] text-[#FAF8F5] border-l border-white/15 shadow-2xl z-[250] translate-x-full transition-transform duration-300 ease-out flex flex-col";
+    mobileMenu.className = "fixed top-0 right-0 h-full w-[90vw] max-w-[390px] bg-[#060B18] text-[#F6F9FE] border-l border-white/15 shadow-2xl z-[250] translate-x-full transition-transform duration-300 ease-out flex flex-col";
     mobileMenu.innerHTML = `
       <!-- Top App Drawer Header -->
       <div class="px-5 pt-4 pb-3.5 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
@@ -504,7 +504,7 @@ class SpecialHeader extends HTMLElement {
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Studio Live
           </span>
         </div>
-        <button id="menu-close" type="button" aria-label="Close navigation menu" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 text-slate-200 hover:text-[#FF4D2E] hover:border-[#FF4D2E] inline-flex items-center justify-center transition-colors shrink-0">
+        <button id="menu-close" type="button" aria-label="Close navigation menu" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 text-slate-200 hover:text-[#00C8FF] hover:border-[#00C8FF] inline-flex items-center justify-center transition-colors shrink-0">
           <i class="fas fa-times text-base" aria-hidden="true"></i>
         </button>
       </div>
@@ -513,7 +513,7 @@ class SpecialHeader extends HTMLElement {
       <div class="px-5 pt-3.5 pb-3 border-b border-white/10 shrink-0 vt-drawer-search-wrap" data-no-i18n="true">
         <div class="relative">
           <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs pointer-events-none" aria-hidden="true"></i>
-          <input id="vt-drawer-search" type="search" placeholder="Find SEO, AEO, Ads, Yoga case, Web..." autocomplete="off" aria-label="Search Vybtek services and pages" class="w-full min-h-[44px] pl-9 pr-9 py-2.5 rounded-2xl bg-[#121622] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#FF4D2E]" />
+          <input id="vt-drawer-search" type="search" placeholder="Find SEO, AEO, Ads, Yoga case, Web..." autocomplete="off" aria-label="Search Vybtek services and pages" class="w-full min-h-[44px] pl-9 pr-9 py-2.5 rounded-2xl bg-[#121622] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#00C8FF]" />
           <button type="button" id="vt-drawer-search-clear" aria-label="Clear search" class="hidden absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full text-slate-400 hover:text-white inline-flex items-center justify-center">
             <i class="fas fa-times-circle text-sm" aria-hidden="true"></i>
           </button>
@@ -539,22 +539,22 @@ class SpecialHeader extends HTMLElement {
             <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2 vt-drawer-kicker">Start Fast</div>
             <div class="grid grid-cols-2 gap-2.5">
               <a href="/services/digital-marketing/seo" class="vt-drawer-tile vt-drawer-tile--accent">
-                <span class="vt-tile-icon text-[#FF4D2E]"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i></span>
+                <span class="vt-tile-icon text-[#00C8FF]"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i></span>
                 <span class="vt-tile-title">SEO · AEO · GEO</span>
                 <span class="vt-tile-sub">+ AIO &amp; SXO Ranking</span>
               </a>
               <a href="/services/digital-marketing" class="vt-drawer-tile">
-                <span class="vt-tile-icon text-[#00D2FF]"><i class="fas fa-rocket" aria-hidden="true"></i></span>
+                <span class="vt-tile-icon text-[#60A5FA]"><i class="fas fa-rocket" aria-hidden="true"></i></span>
                 <span class="vt-tile-title">Growth Ads</span>
                 <span class="vt-tile-sub">Google, Meta &amp; Reels</span>
               </a>
               <a href="/services/branding" class="vt-drawer-tile">
-                <span class="vt-tile-icon text-[#FF4D2E]"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                <span class="vt-tile-icon text-[#00C8FF]"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></span>
                 <span class="vt-tile-title">Brand Studio</span>
                 <span class="vt-tile-sub">Identity &amp; Creative</span>
               </a>
               <a href="/portfolio" class="vt-drawer-tile">
-                <span class="vt-tile-icon text-[#00D2FF]"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                <span class="vt-tile-icon text-[#60A5FA]"><i class="fas fa-trophy" aria-hidden="true"></i></span>
                 <span class="vt-tile-title">8 Case Studies</span>
                 <span class="vt-tile-sub">Sattva Yoga +40%</span>
               </a>
@@ -627,10 +627,10 @@ class SpecialHeader extends HTMLElement {
               <div class="vt-drawer-acc-body mobile-accordion-content hidden space-y-3 pt-2">
                 <div class="grid grid-cols-2 gap-2">
                   <button type="button" data-vt-set-theme="light" class="vt-pref-pill px-3 py-2 rounded-xl font-mono text-[11px] font-bold uppercase flex items-center justify-center gap-1.5 min-h-[40px]">
-                    <i class="fas fa-sun text-[#FF4D2E]" aria-hidden="true"></i> Day
+                    <i class="fas fa-sun text-[#0052CC]" aria-hidden="true"></i> Day
                   </button>
                   <button type="button" data-vt-set-theme="dark" class="vt-pref-pill px-3 py-2 rounded-xl font-mono text-[11px] font-bold uppercase flex items-center justify-center gap-1.5 min-h-[40px]">
-                    <i class="fas fa-moon text-[#00D2FF]" aria-hidden="true"></i> Night
+                    <i class="fas fa-moon text-[#00C8FF]" aria-hidden="true"></i> Night
                   </button>
                 </div>
                 <div class="grid grid-cols-4 gap-1.5">
@@ -658,11 +658,11 @@ class SpecialHeader extends HTMLElement {
       <!-- Sticky Bottom Drawer Conversion Bar -->
       <div class="px-5 py-4 border-t border-white/10 space-y-2.5 shrink-0">
         <div class="flex items-center gap-2">
-          <a href="/contact#consultation" class="flex-1 text-center bg-[#FF4D2E] text-white px-4 py-3 rounded-full font-extrabold text-xs uppercase tracking-wider hover:bg-[#2563EB] transition-colors shadow-lg min-h-[44px] inline-flex items-center justify-center gap-2">
+          <a href="/contact#consultation" class="flex-1 text-center bg-[#0052CC] text-white px-4 py-3 rounded-full font-extrabold text-xs uppercase tracking-wider hover:bg-[#003B99] transition-colors shadow-lg min-h-[44px] inline-flex items-center justify-center gap-2">
             <i class="fas fa-calendar-check" aria-hidden="true"></i>
             <span>Book Free Consultation</span>
           </a>
-          <a href="tel:+918000530501" aria-label="Call Vybtek Desk" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 text-white hover:border-[#00D2FF] inline-flex items-center justify-center shrink-0 vt-drawer-call">
+          <a href="tel:+918000530501" aria-label="Call Vybtek Desk" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 text-white hover:border-[#00C8FF] inline-flex items-center justify-center shrink-0 vt-drawer-call">
             <i class="fas fa-phone-alt text-xs" aria-hidden="true"></i>
           </a>
         </div>
@@ -710,10 +710,10 @@ class SpecialHeader extends HTMLElement {
       defaultBox.classList.add("hidden");
       resultsBox.classList.remove("hidden");
       if (!hits.length) {
-        resultsBox.innerHTML = `<div class="p-4 rounded-2xl border border-white/10 text-xs text-slate-300 vt-drawer-empty">No direct route found for "<strong>${q.replace(/</g, "&lt;")}</strong>". <a href="/contact#consultation" class="text-[#FF4D2E] font-bold underline ml-1">Ask our team &rarr;</a></div>`;
+        resultsBox.innerHTML = `<div class="p-4 rounded-2xl border border-white/10 text-xs text-slate-300 vt-drawer-empty">No direct route found for "<strong>${q.replace(/</g, "&lt;")}</strong>". <a href="/contact#consultation" class="text-[#00C8FF] font-bold underline ml-1">Ask our team &rarr;</a></div>`;
         return;
       }
-      resultsBox.innerHTML = `<div class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#00D2FF] mb-1">${hits.length} Matching Destination${hits.length > 1 ? "s" : ""}</div>` +
+      resultsBox.innerHTML = `<div class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#00C8FF] mb-1">${hits.length} Matching Destination${hits.length > 1 ? "s" : ""}</div>` +
         hits.slice(0, 7).map((item) => `
           <a href="${item.href}" class="vt-drawer-result">
             <div class="min-w-0">
@@ -804,7 +804,7 @@ class SpecialFooter extends HTMLElement {
       const href = link.getAttribute("href");
       if (!href) return;
       if (normalizePathKey(href) === currentKey) {
-        link.classList.add("active-footer-link", "text-[#FF4D2E]");
+        link.classList.add("active-footer-link", "text-[#00C8FF]");
       }
     });
   }
@@ -837,7 +837,7 @@ class SpecialFooter extends HTMLElement {
         if (res.ok || res.status === 409) {
           if (msg) {
             msg.textContent = res.status === 409 ? "You're already subscribed to Vybtek insights." : "Subscribed! Watch your inbox for our next briefing.";
-            msg.className = "footer-subscribe-msg text-[11px] mt-1.5 text-[#00D2FF]";
+            msg.className = "footer-subscribe-msg text-[11px] mt-1.5 text-[#00C8FF]";
           }
           if (input) input.value = "";
           window.vybtekTrack("newsletter_subscribe", { source: "footer", status: res.status });
@@ -871,15 +871,15 @@ class SpecialBreadcrumb extends HTMLElement {
       ? this.nextElementSibling
       : mainEl?.querySelector("section");
     const nextCls = nextSec ? nextSec.className : "";
-    const isLightHero = /\bs-cream\b|\bbg-\[#FAF8F5\]\b|\bbg-white\b|\bvt-hero\b(?!-obsidian)/.test(nextCls) &&
-      !/bg-\[#0A0C12\]|bg-\[#121622\]/.test(nextCls);
+    const isLightHero = /\bs-cream\b|\bbg-\[#F6F9FE\]\b|\bbg-\[#F6F9FE\]\b|\bbg-\[#EEF3FB\]\b|\bbg-white\b|\bvt-hero\b(?!-obsidian)/.test(nextCls) &&
+      !/bg-\[#060B18\]|bg-\[#060B18\]|bg-\[#121622\]/.test(nextCls);
 
     const segments = path.split("/").filter(Boolean);
     let html = `
       <div class="vt-bc-strip ${isLightHero ? "vt-bc-light" : "vt-bc-dark"} breadcrumb-container">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 w-full flex justify-start">
           <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center font-mono text-[11px] font-bold uppercase tracking-[0.14em] rounded-full breadcrumb-nav">
-            <a href="/" class="hover:text-[#FF4D2E] transition-colors inline-flex items-center gap-1.5 home-link"><i class="fas fa-house-chimney text-[10px]" aria-hidden="true"></i> Home</a>
+            <a href="/" class="hover:text-[#0052CC] transition-colors inline-flex items-center gap-1.5 home-link"><i class="fas fa-house-chimney text-[10px]" aria-hidden="true"></i> Home</a>
     `;
 
     let accum = "";
@@ -896,10 +896,10 @@ class SpecialBreadcrumb extends HTMLElement {
       } else if (Object.prototype.hasOwnProperty.call(SEGMENT_HUB_MAP, seg)) {
         const mapped = SEGMENT_HUB_MAP[seg];
         html += mapped
-          ? `<a href="${mapped}" class="hover:text-[#FF4D2E] transition-colors">${label}</a>`
+          ? `<a href="${mapped}" class="hover:text-[#0052CC] transition-colors">${label}</a>`
           : `<span>${label}</span>`;
       } else {
-        html += `<a href="${accum}" class="hover:text-[#FF4D2E] transition-colors">${label}</a>`;
+        html += `<a href="${accum}" class="hover:text-[#0052CC] transition-colors">${label}</a>`;
       }
     });
 

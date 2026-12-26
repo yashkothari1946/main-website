@@ -348,7 +348,7 @@
     document.documentElement.style.colorScheme = resolved;
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute("content", resolved === "dark" ? "#0A0C12" : "#FAF8F5");
+      metaTheme.setAttribute("content", resolved === "dark" ? "#060B18" : "#F6F9FE");
     }
     setStored(STORAGE.theme, resolved);
     syncControlsUI();
@@ -656,7 +656,7 @@
     document.querySelectorAll("[data-vt-theme-btn]").forEach((btn) => {
       const icon = btn.querySelector("i.fas");
       if (icon) {
-        icon.className = theme === "dark" ? "fas fa-sun text-[#FF4D2E] text-sm" : "fas fa-moon text-[#00D2FF] text-sm";
+        icon.className = theme === "dark" ? "fas fa-sun text-[#00C8FF] text-sm" : "fas fa-moon text-[#00C8FF] text-sm";
       }
       const lbl = btn.querySelector("[data-vt-theme-label]");
       if (lbl) {
@@ -783,10 +783,10 @@
         </div>
         <div class="inline-flex rounded-full p-0.5 vt-popover-segment">
           <button type="button" data-vt-set-theme="light" class="px-2.5 py-1 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider transition-all vt-pref-pill flex items-center gap-1.5 min-h-[30px]">
-            <i class="fas fa-sun text-[#FF4D2E]" aria-hidden="true"></i> Light
+            <i class="fas fa-sun text-[#0052CC]" aria-hidden="true"></i> Light
           </button>
           <button type="button" data-vt-set-theme="dark" class="px-2.5 py-1 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider transition-all vt-pref-pill flex items-center gap-1.5 min-h-[30px]">
-            <i class="fas fa-moon text-[#00D2FF]" aria-hidden="true"></i> Dark
+            <i class="fas fa-moon text-[#00C8FF]" aria-hidden="true"></i> Dark
           </button>
         </div>
       </div>
